@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NAM4\\Web\\QuanLyNhanSu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|solutionrelative:quanlynhansu.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.web\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|solutionrelative:quanlynhansu.web\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|solutionrelative:quanlynhansu.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|solutionrelative:quanlynhansu.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|solutionrelative:quanlynhansu.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98914D6-1FC1-4435-9ED2-3C0FD6C98858}|QuanLyNhanSu.DAL\\QuanLyNhanSu.DAL.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.dal\\departmentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98914D6-1FC1-4435-9ED2-3C0FD6C98858}|QuanLyNhanSu.DAL\\QuanLyNhanSu.DAL.csproj|solutionrelative:quanlynhansu.dal\\departmentdal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98914D6-1FC1-4435-9ED2-3C0FD6C98858}|QuanLyNhanSu.DAL\\QuanLyNhanSu.DAL.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.dal\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98914D6-1FC1-4435-9ED2-3C0FD6C98858}|QuanLyNhanSu.DAL\\QuanLyNhanSu.DAL.csproj|solutionrelative:quanlynhansu.dal\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.web\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|solutionrelative:quanlynhansu.web\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|solutionrelative:quanlynhansu.web\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36CCE63C-9860-4C24-BA5E-2A4BAC52A1B2}|QuanLyNhanSu.Web\\QuanLyNhanSu.Web.csproj|solutionrelative:quanlynhansu.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98914D6-1FC1-4435-9ED2-3C0FD6C98858}|QuanLyNhanSu.DAL\\QuanLyNhanSu.DAL.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.dal\\employeedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98914D6-1FC1-4435-9ED2-3C0FD6C98858}|QuanLyNhanSu.DAL\\QuanLyNhanSu.DAL.csproj|solutionrelative:quanlynhansu.dal\\employeedal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{670B6505-5CD1-4980-B088-3146E256BF7A}|QuanLyNhanSu.BLL\\QuanLyNhanSu.BLL.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.bll\\employeebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{670B6505-5CD1-4980-B088-3146E256BF7A}|QuanLyNhanSu.BLL\\QuanLyNhanSu.BLL.csproj|solutionrelative:quanlynhansu.bll\\employeebll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{670B6505-5CD1-4980-B088-3146E256BF7A}|QuanLyNhanSu.BLL\\QuanLyNhanSu.BLL.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.bll\\departmentbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{670B6505-5CD1-4980-B088-3146E256BF7A}|QuanLyNhanSu.BLL\\QuanLyNhanSu.BLL.csproj|solutionrelative:quanlynhansu.bll\\departmentbll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B5FB50-10D8-468A-9CBF-E781DB781070}|QuanLyNhanSu.Models\\QuanLyNhanSu.Models.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B5FB50-10D8-468A-9CBF-E781DB781070}|QuanLyNhanSu.Models\\QuanLyNhanSu.Models.csproj|solutionrelative:quanlynhansu.models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{17B5FB50-10D8-468A-9CBF-E781DB781070}|QuanLyNhanSu.Models\\QuanLyNhanSu.Models.csproj|d:\\nam4\\web\\quanlynhansu\\quanlynhansu.models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{17B5FB50-10D8-468A-9CBF-E781DB781070}|QuanLyNhanSu.Models\\QuanLyNhanSu.Models.csproj|solutionrelative:quanlynhansu.models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuanLyNhanSu.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T09:05:17.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Web\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "QuanLyNhanSu.Web\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T09:01:26.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Web\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "QuanLyNhanSu.Web\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-23T08:51:37.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuanLyNhanSu.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:31:42.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Web\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "QuanLyNhanSu.Web\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:47:30.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Web\\Models\\ErrorViewModel.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "QuanLyNhanSu.Web\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:49:27.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Web\\Program.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\Program.cs",
+              "RelativeToolTip": "QuanLyNhanSu.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:42:18.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Web\\appsettings.json",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Web\\appsettings.json",
+              "RelativeToolTip": "QuanLyNhanSu.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-09-23T08:40:40.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.DAL\\DbHelper.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.DAL\\DbHelper.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.DAL\\DbHelper.cs",
+              "RelativeToolTip": "QuanLyNhanSu.DAL\\DbHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:14:37.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartmentDAL.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.DAL\\DepartmentDAL.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.DAL\\DepartmentDAL.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.DAL\\DepartmentDAL.cs",
+              "RelativeToolTip": "QuanLyNhanSu.DAL\\DepartmentDAL.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAkwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:18:40.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeDAL.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.DAL\\EmployeeDAL.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.DAL\\EmployeeDAL.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.DAL\\EmployeeDAL.cs",
+              "RelativeToolTip": "QuanLyNhanSu.DAL\\EmployeeDAL.cs",
+              "ViewState": "AgIAAHMAAAAAAAAAAADwv3cAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:19:29.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeBLL.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.BLL\\EmployeeBLL.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.BLL\\EmployeeBLL.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.BLL\\EmployeeBLL.cs",
+              "RelativeToolTip": "QuanLyNhanSu.BLL\\EmployeeBLL.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAQwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:21:31.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DepartmentBLL.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.BLL\\DepartmentBLL.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.BLL\\DepartmentBLL.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.BLL\\DepartmentBLL.cs",
+              "RelativeToolTip": "QuanLyNhanSu.BLL\\DepartmentBLL.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:20:43.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Models\\Employee.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Models\\Employee.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Models\\Employee.cs",
+              "RelativeToolTip": "QuanLyNhanSu.Models\\Employee.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:09:56.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Models\\Department.cs",
+              "RelativeDocumentMoniker": "QuanLyNhanSu.Models\\Department.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QuanLyNhanSu\\QuanLyNhanSu.Models\\Department.cs",
+              "RelativeToolTip": "QuanLyNhanSu.Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-23T08:07:45.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

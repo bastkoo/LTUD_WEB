@@ -1,0 +1,15 @@
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\bin\Debug\net8.0\QuanLyNhanSu.DAL.deps.json
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\bin\Debug\net8.0\QuanLyNhanSu.DAL.dll
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\bin\Debug\net8.0\QuanLyNhanSu.DAL.pdb
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\bin\Debug\net8.0\QuanLyNhanSu.Models.dll
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\bin\Debug\net8.0\QuanLyNhanSu.Models.pdb
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\QuanLyNhanSu.DAL.csproj.AssemblyReference.cache
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\QuanLyNhanSu.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\QuanLyNhanSu.DAL.AssemblyInfoInputs.cache
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\QuanLyNhanSu.DAL.AssemblyInfo.cs
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\QuanLyNhanSu.DAL.csproj.CoreCompileInputs.cache
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\QuanLyNh.5D9F21E0.Up2Date
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\QuanLyNhanSu.DAL.dll
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\refint\QuanLyNhanSu.DAL.dll
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\QuanLyNhanSu.DAL.pdb
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.DAL\obj\Debug\net8.0\ref\QuanLyNhanSu.DAL.dll

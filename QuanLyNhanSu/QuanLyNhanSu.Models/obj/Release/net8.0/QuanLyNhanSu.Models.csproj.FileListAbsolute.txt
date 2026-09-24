@@ -1,0 +1,11 @@
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\bin\Release\net8.0\QuanLyNhanSu.Models.deps.json
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\bin\Release\net8.0\QuanLyNhanSu.Models.dll
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\bin\Release\net8.0\QuanLyNhanSu.Models.pdb
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\obj\Release\net8.0\QuanLyNhanSu.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\obj\Release\net8.0\QuanLyNhanSu.Models.AssemblyInfoInputs.cache
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\obj\Release\net8.0\QuanLyNhanSu.Models.AssemblyInfo.cs
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\obj\Release\net8.0\QuanLyNhanSu.Models.csproj.CoreCompileInputs.cache
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\obj\Release\net8.0\QuanLyNhanSu.Models.dll
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\obj\Release\net8.0\refint\QuanLyNhanSu.Models.dll
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\obj\Release\net8.0\QuanLyNhanSu.Models.pdb
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Models\obj\Release\net8.0\ref\QuanLyNhanSu.Models.dll
