@@ -1,0 +1,60 @@
+@model SLib23T1080004.Models.Entities.Author
+
+@{
+    ViewData["Title"] = "Xác nhận xóa Tác giả";
+    bool inUse = ViewBag.InUse is bool b && b;
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-7">
+        <div class="academic-card border-danger">
+            <div class="academic-card-header bg-danger bg-opacity-10">
+                <div class="d-flex align-items-center gap-2 text-danger">
+                    <i class="bi bi-exclamation-triangle-fill fs-4"></i>
+                    <h1 class="academic-card-title text-danger">Xác nhận xóa Tác giả</h1>
+                </div>
+                <a asp-action="Index" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Hủy</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                @if (inUse)
+                {
+                    <div class="alert alert-warning d-flex align-items-center gap-3 mb-4">
+                        <i class="bi bi-shield-lock-fill fs-3 text-warning"></i>
+                        <div>
+                            <strong>Cảnh báo ràng buộc dữ liệu:</strong>
+                            Tác giả này đang được liên kết với các đầu sách trong thư viện. Bạn <strong>không thể xóa</strong> bản ghi này nếu chưa gỡ bỏ liên kết sách.
+                        </div>
+                    </div>
+                }
+                else
+                {
+                    <p class="text-slate-700 mb-4">
+                        Bạn có chắc chắn muốn xóa tác giả dưới đây khỏi cơ sở dữ liệu hệ thống? Hành động này không thể hoàn tác.
+                    </p>
+                }
+
+                <div class="bg-light p-3 rounded mb-4 border">
+                    <div class="mb-2"><strong>Mã tác giả:</strong> <span class="code-tag">#@Model.AuthorId</span></div>
+                    <div class="mb-2"><strong>Họ và tên:</strong> <span class="fw-bold">@Model.AuthorName</span></div>
+                    <div><strong>Năm sinh:</strong> @(Model.BirthDate?.ToString("dd/MM/yyyy") ?? "—")</div>
+                </div>
+
+                <form asp-action="Delete" method="post" class="d-flex justify-content-end gap-2">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="AuthorId" />
+                    <a asp-action="Index" class="btn-academic-secondary">Quay lại danh sách</a>
+                    @if (!inUse)
+                    {
+                        <button type="submit" class="btn btn-danger px-4">
+                            <i class="bi bi-trash me-1"></i> Xóa vĩnh viễn
+                        </button>
+                    }
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

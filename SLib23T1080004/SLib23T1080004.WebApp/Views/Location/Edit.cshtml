@@ -1,0 +1,82 @@
+@using SLib23T1080004.BussinesLayer
+@model SLib23T1080004.Models.Entities.Location
+
+@{
+    ViewData["Title"] = "Chỉnh sửa Vị trí Lưu trữ";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Chỉnh sửa vị trí lưu kho</h1>
+                    <span class="code-tag">#@Model.LocationId</span>
+                </div>
+                <a asp-action="Index" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <form asp-action="Edit" asp-route-id="@Model.LocationId" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="LocationId" />
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-4">
+                            <label asp-for="LocationCode" class="academic-form-label">Mã vị trí (Code) <span class="text-danger">*</span></label>
+                            <input asp-for="LocationCode" pattern="[A-Za-z0-9_-]+" title="Chữ cái không dấu, số, gạch ngang hoặc gạch dưới" maxlength="@LocationService.LocationCodeMaxLength" class="academic-form-control" required />
+                            <span asp-validation-for="LocationCode" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-8">
+                            <label asp-for="LocationName" class="academic-form-label">Tên vị trí <span class="text-danger">*</span></label>
+                            <input asp-for="LocationName" maxlength="@LocationService.NameMaxLength" class="academic-form-control" required />
+                            <span asp-validation-for="LocationName" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-4">
+                            <label asp-for="Floor" class="academic-form-label">Tầng</label>
+                            <input asp-for="Floor" maxlength="@LocationService.LocationPartMaxLength" class="academic-form-control" />
+                            <span asp-validation-for="Floor" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="Room" class="academic-form-label">Phòng</label>
+                            <input asp-for="Room" maxlength="@LocationService.LocationPartMaxLength" class="academic-form-control" />
+                            <span asp-validation-for="Room" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="Shelf" class="academic-form-label">Kệ</label>
+                            <input asp-for="Shelf" maxlength="@LocationService.LocationPartMaxLength" class="academic-form-control" />
+                            <span asp-validation-for="Shelf" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Description" class="academic-form-label">Ghi chú bổ sung</label>
+                        <textarea asp-for="Description" maxlength="@LocationService.DescriptionMaxLength" rows="3" class="academic-form-control"></textarea>
+                        <span asp-validation-for="Description" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-check form-switch mb-4">
+                        <input class="form-check-input" type="checkbox" role="switch" asp-for="IsActive" id="IsActiveLoc">
+                        <label class="form-check-label fw-semibold text-slate-700" for="IsActiveLoc">Sẵn sàng lưu trữ (Kích hoạt)</label>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Cập nhật vị trí</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

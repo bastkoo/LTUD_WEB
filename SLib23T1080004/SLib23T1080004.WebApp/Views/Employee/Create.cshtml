@@ -1,0 +1,84 @@
+@model SLib23T1080004.Models.Entities.Employee
+
+@{
+    ViewData["Title"] = "Thêm Nhân viên mới";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Thêm hồ sơ nhân viên mới</h1>
+                </div>
+                <a asp-action="Index" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <form asp-action="Create" method="post">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="LastName" class="academic-form-label">Họ và tên đệm <span class="text-danger">*</span></label>
+                            <input asp-for="LastName" maxlength="100" class="academic-form-control" placeholder="Nguyễn Văn" autofocus required />
+                            <span asp-validation-for="LastName" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="FirstName" class="academic-form-label">Tên nhân viên <span class="text-danger">*</span></label>
+                            <input asp-for="FirstName" maxlength="100" class="academic-form-control" placeholder="A" required />
+                            <span asp-validation-for="FirstName" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="Email" class="academic-form-label">Email cơ quan / liên hệ <span class="text-danger">*</span></label>
+                            <input asp-for="Email" maxlength="254" type="email" class="academic-form-control" placeholder="librarian@slib.edu.vn" required />
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="Phone" class="academic-form-label">Số điện thoại</label>
+                            <input asp-for="Phone" maxlength="30" type="tel" class="academic-form-control" placeholder="0901 234 567" />
+                            <span asp-validation-for="Phone" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="DateOfBirth" class="academic-form-label">Ngày sinh</label>
+                            <input asp-for="DateOfBirth" type="date" max="@DateTime.Today.ToString("yyyy-MM-dd")" class="academic-form-control" />
+                            <span asp-validation-for="DateOfBirth" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="Password" class="academic-form-label">Mật khẩu ban đầu (có thể cấp sau)</label>
+                            <input asp-for="Password" type="password" minlength="8" maxlength="128" autocomplete="new-password" class="academic-form-control" placeholder="••••••••" />
+                            <span asp-validation-for="Password" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Address" class="academic-form-label">Địa chỉ nơi ở</label>
+                        <input asp-for="Address" maxlength="500" class="academic-form-control" placeholder="Số nhà, đường, phường/xã, quận/huyện..." />
+                        <span asp-validation-for="Address" class="text-danger small"></span>
+                    </div>
+
+                    <p class="small text-muted">Trạng thái làm việc được quản lý bằng chức năng Nghỉ việc/Khôi phục làm việc trên danh sách.</p>
+
+                    <div class="d-flex align-items-center justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Lưu nhân viên</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

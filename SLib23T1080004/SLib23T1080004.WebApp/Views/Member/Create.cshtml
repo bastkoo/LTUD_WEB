@@ -1,0 +1,108 @@
+@model SLib23T1080004.Models.Entities.Member
+
+@{
+    ViewData["Title"] = "Cấp thẻ Độc giả mới";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-9">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Cấp thẻ độc giả mới</h1>
+                </div>
+                <a asp-action="Index" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <form asp-action="Create" method="post">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+                    <div class="alert alert-info mb-4">Thẻ mới được kích hoạt khi cấp, có thời hạn mặc định <strong>1 năm</strong> từ ngày đăng ký.</div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-4">
+                            <label asp-for="MemberCode" class="academic-form-label">Mã thẻ thư viện <span class="text-danger">*</span></label>
+                            <input asp-for="MemberCode" maxlength="50" pattern="[A-Za-z0-9_-]+" title="Chữ cái không dấu, chữ số, gạch ngang hoặc gạch dưới" class="academic-form-control" placeholder="DG2026-001" autofocus required />
+                            <span asp-validation-for="MemberCode" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-5">
+                            <label asp-for="FullName" class="academic-form-label">Họ và tên độc giả <span class="text-danger">*</span></label>
+                            <input asp-for="FullName" maxlength="200" class="academic-form-control" placeholder="Nguyễn Văn A" required />
+                            <span asp-validation-for="FullName" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-3">
+                            <label asp-for="Gender" class="academic-form-label">Giới tính</label>
+                            <select asp-for="Gender" class="form-select academic-form-control">
+                                <option value="Male">Nam</option>
+                                <option value="Female">Nữ</option>
+                                <option value="Other">Khác</option>
+                            </select>
+                            <span asp-validation-for="Gender" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="MemberTypeId" class="academic-form-label">Loại độc giả / Chính sách <span class="text-danger">*</span></label>
+                            <select asp-for="MemberTypeId" asp-items="ViewBag.MemberTypes" class="form-select academic-form-control" required>
+                                <option value="">-- Chọn Loại độc giả --</option>
+                            </select>
+                            <span asp-validation-for="MemberTypeId" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="DateOfBirth" class="academic-form-label">Ngày sinh</label>
+                            <input asp-for="DateOfBirth" type="date" max="@DateTime.Today.ToString("yyyy-MM-dd")" class="academic-form-control" />
+                            <span asp-validation-for="DateOfBirth" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="Email" class="academic-form-label">Địa chỉ Email</label>
+                            <input asp-for="Email" maxlength="254" type="email" class="academic-form-control" placeholder="reader@university.edu.vn" />
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="Phone" class="academic-form-label">Số điện thoại</label>
+                            <input asp-for="Phone" maxlength="30" type="tel" class="academic-form-control" placeholder="0912 345 678" />
+                            <span asp-validation-for="Phone" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="Organization" class="academic-form-label">Lớp học / Khoa / Đơn vị công tác</label>
+                            <input asp-for="Organization" maxlength="200" class="academic-form-control" placeholder="Ví dụ: K44 - CNTT, Khoa Luật..." />
+                            <span asp-validation-for="Organization" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Address" class="academic-form-label">Địa chỉ liên hệ</label>
+                        <input asp-for="Address" maxlength="500" class="academic-form-control" placeholder="Địa chỉ thường trú hoặc tạm trú..." />
+                        <span asp-validation-for="Address" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Notes" class="academic-form-label">Ghi chú bổ sung</label>
+                        <textarea asp-for="Notes" maxlength="2000" rows="2" class="academic-form-control" placeholder="Ghi chú về tiền cọc thẻ, miễn giảm..."></textarea>
+                        <span asp-validation-for="Notes" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Cấp thẻ độc giả</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

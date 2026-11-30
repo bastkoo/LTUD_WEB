@@ -1,0 +1,162 @@
+
+<aside class="app-sidebar slib-sidebar shadow-lg" data-bs-theme="dark">
+
+    <!-- LOGO -->
+    <div class="sidebar-brand slib-brand">
+        <a href="/" class="brand-link slib-brand-link">
+            <div class="slib-logo">
+                <i class="bi bi-book-half"></i>
+            </div>
+
+            <div class="slib-brand-text">
+                <strong>SLib</strong>
+                <small>THƯ VIỆN SỐ</small>
+            </div>
+        </a>
+    </div>
+
+    <!-- SIDEBAR MENU -->
+    <div class="sidebar-wrapper slib-wrapper">
+        <nav class="mt-3">
+            <ul class="nav flex-column slib-menu">
+
+                <!-- TRANG CHỦ -->
+                <li class="nav-item">
+                    <a href="/" class="nav-link">
+                        <i class="bi bi-house-door-fill"></i>
+                        <p>Trang chủ</p>
+                    </a>
+                </li>
+
+                <!-- DANH MỤC -->
+                <li class="nav-header">QUẢN LÝ DANH MỤC</li>
+
+                <li class="nav-item">
+
+                    <!-- MENU CHA -->
+                    <a href="#dataMenu"
+                       class="nav-link slib-menu-title"
+                       data-bs-toggle="collapse"
+                       role="button"
+                       aria-expanded="true"
+                       aria-controls="dataMenu">
+
+                        <i class="bi bi-database-fill"></i>
+                        <p>Danh mục dữ liệu</p>
+                        <i class="bi bi-chevron-down slib-arrow"></i>
+                    </a>
+
+                    <!-- MENU CON -->
+                    <ul class="nav flex-column slib-submenu collapse show"
+                        id="dataMenu">
+
+                        <li class="nav-item">
+                            <a href="~/Publisher" class="nav-link">
+                                <i class="bi bi-building"></i>
+                                <p>Nhà xuất bản</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/Author" class="nav-link">
+                                <i class="bi bi-person-fill"></i>
+                                <p>Tác giả</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/Categories" class="nav-link">
+                                <i class="bi bi-tags-fill"></i>
+                                <p>Phân loại sách</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/Language" class="nav-link">
+                                <i class="bi bi-translate"></i>
+                                <p>Ngôn ngữ</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/MemberType" class="nav-link">
+                                <i class="bi bi-people-fill"></i>
+                                <p>Phân loại độc giả</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/Location" class="nav-link">
+                                <i class="bi bi-geo-alt-fill"></i>
+                                <p>Nơi lưu trữ sách</p>
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+
+                <!-- NGHIỆP VỤ -->
+                <li class="nav-header">NGHIỆP VỤ THƯ VIỆN</li>
+
+                <li class="nav-item">
+
+                    <!-- MENU CHA -->
+                    <a href="#businessMenu"
+                       class="nav-link slib-menu-title"
+                       data-bs-toggle="collapse"
+                       role="button"
+                       aria-expanded="true"
+                       aria-controls="businessMenu">
+
+                        <i class="bi bi-gear-fill"></i>
+                        <p>Nghiệp vụ thư viện</p>
+                        <i class="bi bi-chevron-down slib-arrow"></i>
+                    </a>
+
+                    <!-- MENU CON -->
+                    <ul class="nav flex-column slib-submenu collapse show"
+                        id="businessMenu">
+
+                        <li class="nav-item">
+                            <a href="~/Book" class="nav-link">
+                                <i class="bi bi-book-fill"></i>
+                                <p>Quản lý sách</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/Member" class="nav-link">
+                                <i class="bi bi-people-fill" aria-hidden="true"></i>
+                                <p>Quản lý độc giả</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/Employee" class="nav-link">
+                                <i class="bi bi-person-badge-fill"></i>
+                                <p>Quản lý nhân viên</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/Borrowing" class="nav-link">
+                                <i class="bi bi-journal-arrow-up"></i>
+                                <p>Quản lý mượn sách</p>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="~/Returns" class="nav-link">
+                                <i class="bi bi-journal-check"></i>
+                                <p>Quản lý trả sách</p>
+                            </a>
+                        </li>
+
+                    </ul>
+                </li>
+
+            </ul>
+        </nav>
+    </div>
+
+</aside>

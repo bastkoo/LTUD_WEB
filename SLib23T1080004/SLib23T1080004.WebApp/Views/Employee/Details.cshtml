@@ -1,0 +1,67 @@
+@model SLib23T1080004.Models.Entities.Employee
+
+@{
+    ViewData["Title"] = "Chi tiết Nhân viên";
+    var fullName = $"{Model.LastName} {Model.FirstName}".Trim();
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Hồ sơ Nhân viên</h1>
+                    <span class="code-tag">#@Model.EmployeeId</span>
+                </div>
+                <div class="d-flex gap-2">
+                    <a asp-action="Edit" asp-route-id="@Model.EmployeeId" class="btn-academic-primary">
+                        <i class="bi bi-pencil"></i>
+                        <span>Chỉnh sửa</span>
+                    </a>
+                    <a asp-action="Index" class="btn-academic-secondary">
+                        <i class="bi bi-arrow-left"></i>
+                        <span>Quay lại</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="p-4">
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Họ và tên:</div>
+                    <div class="col-sm-9 fw-bold text-slate-900 fs-5">@fullName</div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Ngày sinh:</div>
+                    <div class="col-sm-9 text-slate-800">
+                        @(Model.DateOfBirth?.ToString("dd/MM/yyyy") ?? "Chưa cập nhật")
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Thông tin liên lạc:</div>
+                    <div class="col-sm-9 text-slate-800">
+                        <div><strong>Email:</strong> @Model.Email</div>
+                        <div><strong>Số điện thoại:</strong> @(Model.Phone ?? "—")</div>
+                        <div><strong>Địa chỉ:</strong> @(Model.Address ?? "—")</div>
+                    </div>
+                </div>
+
+                <div class="row mb-3">
+                    <div class="col-sm-3 text-muted fw-semibold">Tình trạng công tác:</div>
+                    <div class="col-sm-9">
+                        @if (Model.IsWorking)
+                        {
+                            <span class="status-pill status-active">Đang làm việc tại thư viện</span>
+                        }
+                        else
+                        {
+                            <span class="status-pill status-inactive">Đã thôi việc / Tạm nghỉ</span>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

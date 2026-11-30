@@ -1,0 +1,31 @@
+@model ManagementPaginationViewModel
+@{
+    Dictionary<string,string> Route(int page)
+    {
+        var values=new Dictionary<string,string>(Model.Filters);
+        values["page"]=page.ToString(); values["pageSize"]=Model.PageSize.ToString(); return values;
+    }
+}
+@if(Model.TotalCount>0)
+{
+<div class="p-4 d-flex flex-wrap justify-content-between gap-3 align-items-center border-top">
+    <span class="small text-muted">@Model.TotalCount kết quả · Trang @Model.Page/@Model.TotalPages</span>
+    <nav aria-label="Phân trang"><ul class="pagination mb-0 flex-wrap">
+        @if(Model.Page>1)
+        {
+            <li class="page-item"><a asp-action="Index" asp-all-route-data="@Route(1)" class="page-link" aria-label="Trang đầu">«</a></li>
+            <li class="page-item"><a asp-action="Index" asp-all-route-data="@Route(Model.Page-1)" class="page-link">Trước</a></li>
+        }
+        @for(var number=Math.Max(1,Model.Page-2);number<=Math.Min(Model.TotalPages,Model.Page+2);number++)
+        {
+            if(number==Model.Page){<li class="page-item active"><span class="page-link" aria-current="page">@number</span></li>}
+            else{<li class="page-item"><a asp-action="Index" asp-all-route-data="@Route(number)" class="page-link">@number</a></li>}
+        }
+        @if(Model.Page<Model.TotalPages)
+        {
+            <li class="page-item"><a asp-action="Index" asp-all-route-data="@Route(Model.Page+1)" class="page-link">Sau</a></li>
+            <li class="page-item"><a asp-action="Index" asp-all-route-data="@Route(Model.TotalPages)" class="page-link" aria-label="Trang cuối">»</a></li>
+        }
+    </ul></nav>
+</div>
+}

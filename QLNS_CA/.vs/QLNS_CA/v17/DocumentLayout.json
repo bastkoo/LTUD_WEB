@@ -1,0 +1,380 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\NAM4\\Web\\QLNS_CA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\qlns_ca.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\qlns_ca.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{671C381B-E05D-402B-84C3-07D6ABE054B6}|Domain\\QLNS_CA.Domain.csproj|d:\\nam4\\web\\qlns_ca\\domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{671C381B-E05D-402B-84C3-07D6ABE054B6}|Domain\\QLNS_CA.Domain.csproj|solutionrelative:domain\\entities\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|solutionrelative:qlns_ca.web\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\services\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\services\\idepartmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\interfaces\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\interfaces\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\dtos\\employeelistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\dtos\\employeelistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E55037F-6C31-46E7-B876-4C52CB048E93}|QLNS_CA.Infrastructure\\QLNS_CA.Infrastructure.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.infrastructure\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E55037F-6C31-46E7-B876-4C52CB048E93}|QLNS_CA.Infrastructure\\QLNS_CA.Infrastructure.csproj|solutionrelative:qlns_ca.infrastructure\\repositories\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\services\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E55037F-6C31-46E7-B876-4C52CB048E93}|QLNS_CA.Infrastructure\\QLNS_CA.Infrastructure.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E55037F-6C31-46E7-B876-4C52CB048E93}|QLNS_CA.Infrastructure\\QLNS_CA.Infrastructure.csproj|solutionrelative:qlns_ca.infrastructure\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|solutionrelative:qlns_ca.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E55037F-6C31-46E7-B876-4C52CB048E93}|QLNS_CA.Infrastructure\\QLNS_CA.Infrastructure.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E55037F-6C31-46E7-B876-4C52CB048E93}|QLNS_CA.Infrastructure\\QLNS_CA.Infrastructure.csproj|solutionrelative:qlns_ca.infrastructure\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.web\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|solutionrelative:qlns_ca.web\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.web\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|solutionrelative:qlns_ca.web\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.web\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|solutionrelative:qlns_ca.web\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.web\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{18CAC5D0-9E07-4F5B-B371-02010EFF46A4}|QLNS_CA.Web\\QLNS_CA.Web.csproj|solutionrelative:qlns_ca.web\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E55037F-6C31-46E7-B876-4C52CB048E93}|QLNS_CA.Infrastructure\\QLNS_CA.Infrastructure.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.infrastructure\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E55037F-6C31-46E7-B876-4C52CB048E93}|QLNS_CA.Infrastructure\\QLNS_CA.Infrastructure.csproj|solutionrelative:qlns_ca.infrastructure\\sqlconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|d:\\nam4\\web\\qlns_ca\\qlns_ca.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C6B25E5-C20A-4EDA-9BB3-B782B67D9231}|QLNS_CA.Application\\QLNS_CA.Application.csproj|solutionrelative:qlns_ca.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{671C381B-E05D-402B-84C3-07D6ABE054B6}|Domain\\QLNS_CA.Domain.csproj|d:\\nam4\\web\\qlns_ca\\domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{671C381B-E05D-402B-84C3-07D6ABE054B6}|Domain\\QLNS_CA.Domain.csproj|solutionrelative:domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SqlConnectionFactory.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Infrastructure\\SqlConnectionFactory.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Infrastructure\\SqlConnectionFactory.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Infrastructure\\SqlConnectionFactory.cs",
+              "RelativeToolTip": "QLNS_CA.Infrastructure\\SqlConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T15:04:57.517Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QLNS_CA.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T16:39:44.499Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\Services\\DepartmentService.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "QLNS_CA.Application\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwBsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T15:03:23.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\Services\\EmployeeService.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "QLNS_CA.Application\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T15:04:11.929Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Web\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "QLNS_CA.Web\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T07:13:06.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QLNS_CA.Application.csproj",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\QLNS_CA.Application.csproj",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\QLNS_CA.Application.csproj",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\QLNS_CA.Application.csproj",
+              "RelativeToolTip": "QLNS_CA.Application\\QLNS_CA.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-29T14:57:52.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\Domain\\Entities\\Department.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Department.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\Domain\\Entities\\Department.cs",
+              "RelativeToolTip": "Domain\\Entities\\Department.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T07:31:00.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IDepartmentService.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Services\\IDepartmentService.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\Services\\IDepartmentService.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Services\\IDepartmentService.cs",
+              "RelativeToolTip": "QLNS_CA.Application\\Services\\IDepartmentService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T06:32:10.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Interfaces\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\Interfaces\\IDepartmentRepository.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Interfaces\\IDepartmentRepository.cs",
+              "RelativeToolTip": "QLNS_CA.Application\\Interfaces\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T07:33:24.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EmployeeListItemDto.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\DTOs\\EmployeeListItemDto.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\DTOs\\EmployeeListItemDto.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\DTOs\\EmployeeListItemDto.cs",
+              "RelativeToolTip": "QLNS_CA.Application\\DTOs\\EmployeeListItemDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T07:36:00.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\Interfaces\\IEmployeeRepository.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Interfaces\\IEmployeeRepository.cs",
+              "RelativeToolTip": "QLNS_CA.Application\\Interfaces\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T15:02:12.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "RelativeToolTip": "QLNS_CA.Infrastructure\\Repositories\\DepartmentRepository.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAA5wEAAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T06:30:10.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Services\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\Services\\IEmployeeService.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Services\\IEmployeeService.cs",
+              "RelativeToolTip": "QLNS_CA.Application\\Services\\IEmployeeService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T15:03:51.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "QLNS_CA.Infrastructure\\Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-30T06:31:39.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Infrastructure\\Class1.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Infrastructure\\Class1.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Infrastructure\\Class1.cs",
+              "RelativeToolTip": "QLNS_CA.Infrastructure\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T14:53:14.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "QLNS_CA.Web\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "QLNS_CA.Web\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAABoAAAAAAAAAAAAQwC8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-30T07:16:10.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "QLNS_CA.Web\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "QLNS_CA.Web\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-30T07:19:35.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "QLNS_CA.Web\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "QLNS_CA.Web\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-30T07:13:57.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "QLNS_CA.Web\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Web\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "QLNS_CA.Web\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-30T07:13:34.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Class1.cs",
+              "RelativeDocumentMoniker": "QLNS_CA.Application\\Class1.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\QLNS_CA.Application\\Class1.cs",
+              "RelativeToolTip": "QLNS_CA.Application\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T14:52:17.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\QLNS_CA\\Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "Domain\\Class1.cs",
+              "ToolTip": "D:\\NAM4\\Web\\QLNS_CA\\Domain\\Class1.cs",
+              "RelativeToolTip": "Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-29T14:49:43.7Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

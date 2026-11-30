@@ -1,0 +1,25 @@
+@using SLib23T1080004.BussinesLayer
+@model MemberStatusViewModel
+@{
+    ViewData["Title"] = Model.Locked ? "Khóa độc giả" : "Mở khóa độc giả";
+}
+<div class="row justify-content-center"><div class="col-lg-7"><div class="academic-card">
+    <div class="academic-card-header"><h1 class="academic-card-title">@ViewData["Title"]</h1></div>
+    <div class="p-4">
+        <p>Độc giả: <strong>@Model.Member.FullName</strong> · Mã thẻ: <strong>@Model.Member.MemberCode</strong></p>
+        <p>Trạng thái hiện tại: @MemberService.Statuses.GetValueOrDefault(Model.Member.MemberStatus, "Không xác định")</p>
+        @if (Model.Locked)
+        {
+            <p>Khóa thẻ sẽ tạm ngừng sử dụng thẻ của độc giả này.</p>
+        }
+        else
+        {
+            <p>Mở khóa không gia hạn thẻ. Nếu thẻ đã hết hạn, hãy thực hiện gia hạn để sử dụng lại.</p>
+        }
+        <form asp-action="ChangeStatus" asp-route-id="@Model.Member.MemberId" method="post" class="d-flex justify-content-end gap-2">
+            <input type="hidden" name="locked" value="@Model.Locked.ToString().ToLowerInvariant()" />
+            <a asp-action="Index" class="btn-academic-secondary">Hủy bỏ</a>
+            <button type="submit" class="btn-academic-primary">Xác nhận @(Model.Locked ? "khóa" : "mở khóa")</button>
+        </form>
+    </div>
+</div></div></div>

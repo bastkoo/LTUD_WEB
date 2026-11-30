@@ -1,0 +1,106 @@
+@model IEnumerable<SLib23T1080004.Models.Entities.Location>
+
+@{
+    ViewData["Title"] = "Vị trí Lưu trữ Kho sách";
+    var locList = Model?.ToList() ?? new List<SLib23T1080004.Models.Entities.Location>();
+}
+
+<div class="academic-card">
+    <div class="academic-card-header">
+        <div class="d-flex align-items-center gap-2">
+            <h1 class="academic-card-title">Vị trí Lưu trữ Kho sách</h1>
+            <span class="academic-badge-count" id="table-loc-count">@locList.Count</span>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+            <div class="table-search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" placeholder="Tìm theo mã vị trí, tên kệ, phòng..." data-table-search="table-locations" />
+            </div>
+
+            <a asp-action="Create" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm vị trí</span>
+            </a>
+        </div>
+    </div>
+
+    @if (!locList.Any())
+    {
+        <div class="empty-state-box">
+            <div class="empty-state-icon">
+                <i class="bi bi-geo-alt"></i>
+            </div>
+            <div class="empty-state-title">Chưa có vị trí lưu trữ</div>
+            <div class="empty-state-desc">Định nghĩa sơ đồ vị trí lưu trữ sách (Tầng, Phòng đọc, Dãy kệ) để bạn đọc và thủ thư dễ dàng định vị sách.</div>
+            <a asp-action="Create" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm vị trí đầu tiên</span>
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="academic-table" id="table-locations">
+                <thead>
+                    <tr>
+                        <th style="width: 100px;">Mã</th>
+                        <th>Mã định danh</th>
+                        <th>Tên vị trí</th>
+                        <th>Chi tiết phân bổ (Tầng / Phòng / Kệ)</th>
+                        <th>Trạng thái</th>
+                        <th style="width: 140px; text-align: right;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var loc in locList)
+                    {
+                        <tr>
+                            <td>
+                                <span class="code-tag">#@loc.LocationId</span>
+                            </td>
+                            <td>
+                                <span class="badge bg-secondary-subtle text-secondary-emphasis border fw-bold">@loc.LocationCode</span>
+                            </td>
+                            <td>
+                                <div class="fw-semibold text-slate-900">@loc.LocationName</div>
+                                @if (!string.IsNullOrEmpty(loc.Description))
+                                {
+                                    <div class="small text-muted">@loc.Description</div>
+                                }
+                            </td>
+                            <td>
+                                <span class="small text-slate-700">
+                                    <i class="bi bi-layers me-1 text-muted"></i>Tầng: @(loc.Floor ?? "—") &bull;
+                                    <i class="bi bi-door-open me-1 text-muted"></i>Phòng: @(loc.Room ?? "—") &bull;
+                                    <i class="bi bi-grid-3x3 me-1 text-muted"></i>Kệ: @(loc.Shelf ?? "—")
+                                </span>
+                            </td>
+                            <td>
+                                @if (loc.IsActive)
+                                {
+                                    <span class="status-pill status-active">Hoạt động</span>
+                                }
+                                else
+                                {
+                                    <span class="status-pill status-inactive">Đầy / Khóa</span>
+                                }
+                            </td>
+                            <td style="text-align: right;">
+                                <div class="action-group">
+                                    <a asp-action="Edit" asp-route-id="@loc.LocationId" class="btn-action btn-action-edit" title="Chỉnh sửa">
+                                        <i class="bi bi-pencil"></i>
+                                    </a>
+                                    <a asp-action="Delete" asp-route-id="@loc.LocationId" class="btn-action btn-action-delete" title="Xóa">
+                                        <i class="bi bi-trash"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

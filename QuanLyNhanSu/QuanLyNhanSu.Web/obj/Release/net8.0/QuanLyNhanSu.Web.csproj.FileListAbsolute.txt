@@ -81,3 +81,4 @@ D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Web\obj\Release\net8.0\refint\QuanLyNhanSu
 D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Web\obj\Release\net8.0\QuanLyNhanSu.Web.pdb
 D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Web\obj\Release\net8.0\QuanLyNhanSu.Web.genruntimeconfig.cache
 D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Web\obj\Release\net8.0\ref\QuanLyNhanSu.Web.dll
+D:\NAM4\Web\QuanLyNhanSu\QuanLyNhanSu.Web\obj\Release\net8.0\QuanLyNhanSu.Web.sourcelink.json

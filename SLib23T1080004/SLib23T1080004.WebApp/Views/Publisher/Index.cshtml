@@ -1,0 +1,117 @@
+@model IEnumerable<SLib23T1080004.Models.Entities.Publisher>
+
+@{
+    ViewData["Title"] = "Danh mục Nhà xuất bản";
+    var pubList = Model?.ToList() ?? new List<SLib23T1080004.Models.Entities.Publisher>();
+}
+
+<div class="academic-card">
+    <div class="academic-card-header">
+        <div class="d-flex align-items-center gap-2">
+            <h1 class="academic-card-title">Danh mục Nhà xuất bản</h1>
+            <span class="academic-badge-count" id="table-pub-count">@pubList.Count</span>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+            <div class="table-search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" placeholder="Tìm theo tên NXB, email, website..." data-table-search="table-publishers" />
+            </div>
+
+            <a asp-action="Create" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm NXB</span>
+            </a>
+        </div>
+    </div>
+
+    @if (!pubList.Any())
+    {
+        <div class="empty-state-box">
+            <div class="empty-state-icon">
+                <i class="bi bi-buildings"></i>
+            </div>
+            <div class="empty-state-title">Chưa có dữ liệu nhà xuất bản</div>
+            <div class="empty-state-desc">Thêm các nhà xuất bản uy tín (NXB Trẻ, NXB Kim Đồng, Oxford...) để quản lý bản quyền ấn phẩm.</div>
+            <a asp-action="Create" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm NXB đầu tiên</span>
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="academic-table" id="table-publishers">
+                <thead>
+                    <tr>
+                        <th style="width: 100px;">Mã</th>
+                        <th>Tên nhà xuất bản</th>
+                        <th>Liên hệ</th>
+                        <th>Địa chỉ</th>
+                        <th>Trạng thái</th>
+                        <th style="width: 140px; text-align: right;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var pub in pubList)
+                    {
+                        <tr>
+                            <td>
+                                <span class="code-tag">#@pub.PublisherId</span>
+                            </td>
+                            <td>
+                                <div class="fw-semibold text-slate-900">@pub.PublisherName</div>
+                                @if (!string.IsNullOrEmpty(pub.Website))
+                                {
+                                    <div class="small">
+                                        <a href="@pub.Website" target="_blank" rel="noopener noreferrer" class="text-primary text-decoration-none">
+                                            <i class="bi bi-globe me-1"></i>@pub.Website
+                                        </a>
+                                    </div>
+                                }
+                            </td>
+                            <td>
+                                @if (!string.IsNullOrEmpty(pub.Email))
+                                {
+                                    <div><i class="bi bi-envelope text-muted me-1"></i>@pub.Email</div>
+                                }
+                                @if (!string.IsNullOrEmpty(pub.Phone))
+                                {
+                                    <div class="small text-muted"><i class="bi bi-telephone me-1"></i>@pub.Phone</div>
+                                }
+                                @if (string.IsNullOrEmpty(pub.Email) && string.IsNullOrEmpty(pub.Phone))
+                                {
+                                    <span class="text-muted">—</span>
+                                }
+                            </td>
+                            <td>
+                                <span class="text-muted small">@(string.IsNullOrWhiteSpace(pub.Address) ? "—" : pub.Address)</span>
+                            </td>
+                            <td>
+                                @if (pub.IsActive)
+                                {
+                                    <span class="status-pill status-active">Hoạt động</span>
+                                }
+                                else
+                                {
+                                    <span class="status-pill status-inactive">Ngừng</span>
+                                }
+                            </td>
+                            <td style="text-align: right;">
+                                <div class="action-group">
+                                    <a asp-action="Edit" asp-route-id="@pub.PublisherId" class="btn-action btn-action-edit" title="Chỉnh sửa">
+                                        <i class="bi bi-pencil"></i>
+                                    </a>
+                                    <a asp-action="Delete" asp-route-id="@pub.PublisherId" class="btn-action btn-action-delete" title="Xóa">
+                                        <i class="bi bi-trash"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

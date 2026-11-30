@@ -1,0 +1,94 @@
+@model IEnumerable<SLib23T1080004.Models.Entities.Language>
+
+@{
+    ViewData["Title"] = "Danh mục Ngôn ngữ";
+    var langList = Model?.ToList() ?? new List<SLib23T1080004.Models.Entities.Language>();
+}
+
+<div class="academic-card">
+    <div class="academic-card-header">
+        <div class="d-flex align-items-center gap-2">
+            <h1 class="academic-card-title">Danh mục Ngôn ngữ</h1>
+            <span class="academic-badge-count" id="table-lang-count">@langList.Count</span>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+            <div class="table-search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" placeholder="Tìm theo tên ngôn ngữ, mã viết tắt..." data-table-search="table-languages" />
+            </div>
+
+            <a asp-action="Create" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm ngôn ngữ</span>
+            </a>
+        </div>
+    </div>
+
+    @if (!langList.Any())
+    {
+        <div class="empty-state-box">
+            <div class="empty-state-icon">
+                <i class="bi bi-translate"></i>
+            </div>
+            <div class="empty-state-title">Chưa có danh mục ngôn ngữ</div>
+            <div class="empty-state-desc">Thêm các ngôn ngữ ấn phẩm (Tiếng Việt, English, Français, 日本語...) để phục vụ bạn đọc đa ngữ.</div>
+            <a asp-action="Create" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm ngôn ngữ mới</span>
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="academic-table" id="table-languages">
+                <thead>
+                    <tr>
+                        <th style="width: 100px;">Mã</th>
+                        <th>Mã chuẩn (ISO)</th>
+                        <th>Tên ngôn ngữ</th>
+                        <th>Trạng thái</th>
+                        <th style="width: 140px; text-align: right;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var lang in langList)
+                    {
+                        <tr>
+                            <td>
+                                <span class="code-tag">#@lang.LanguageId</span>
+                            </td>
+                            <td>
+                                <span class="badge bg-primary bg-opacity-10 text-primary border border-primary-subtle fw-bold">@lang.LanguageCode</span>
+                            </td>
+                            <td>
+                                <div class="fw-semibold text-slate-900">@lang.LanguageName</div>
+                            </td>
+                            <td>
+                                @if (lang.IsActive)
+                                {
+                                    <span class="status-pill status-active">Hoạt động</span>
+                                }
+                                else
+                                {
+                                    <span class="status-pill status-inactive">Ngừng</span>
+                                }
+                            </td>
+                            <td style="text-align: right;">
+                                <div class="action-group">
+                                    <a asp-action="Edit" asp-route-id="@lang.LanguageId" class="btn-action btn-action-edit" title="Chỉnh sửa">
+                                        <i class="bi bi-pencil"></i>
+                                    </a>
+                                    <a asp-action="Delete" asp-route-id="@lang.LanguageId" class="btn-action btn-action-delete" title="Xóa">
+                                        <i class="bi bi-trash"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

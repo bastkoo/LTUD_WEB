@@ -1,0 +1,63 @@
+@using SLib23T1080004.BussinesLayer
+@model SLib23T1080004.Models.Entities.Category
+
+@{
+    ViewData["Title"] = "Thêm Thể loại mới";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Thêm thể loại sách</h1>
+                </div>
+                <a asp-action="Index" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <form asp-action="Create" method="post">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="CategoryName" class="academic-form-label">Tên thể loại <span class="text-danger">*</span></label>
+                        <input asp-for="CategoryName" maxlength="@CategoryService.ShortNameMaxLength" class="academic-form-control" placeholder="Ví dụ: Khoa học công nghệ, Văn học hiện đại..." autofocus required />
+                        <span asp-validation-for="CategoryName" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="ParentCategoryId" class="academic-form-label">Thuộc thể loại cha (nếu có)</label>
+                        <select asp-for="ParentCategoryId" asp-items="ViewBag.ParentCategories" class="form-select academic-form-control">
+                            <option value="">-- Là thể loại gốc (Cấp cao nhất) --</option>
+                        </select>
+                        <span asp-validation-for="ParentCategoryId" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Description" class="academic-form-label">Mô tả thể loại</label>
+                        <textarea asp-for="Description" maxlength="@CategoryService.DescriptionMaxLength" rows="3" class="academic-form-control" placeholder="Mô tả phạm vi các sách thuộc thể loại này..."></textarea>
+                        <span asp-validation-for="Description" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-check form-switch mb-4">
+                        <input class="form-check-input" type="checkbox" role="switch" asp-for="IsActive" id="IsActiveCat">
+                        <label class="form-check-label fw-semibold text-slate-700" for="IsActiveCat">Kích hoạt thể loại</label>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Lưu thể loại</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

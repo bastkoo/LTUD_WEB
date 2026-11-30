@@ -1,0 +1,104 @@
+@model SLib23T1080004.Models.DTOs.BookDTO
+
+@{
+    ViewData["Title"] = "Thêm Đầu sách mới";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-9">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Thêm đầu sách vào kho lưu trữ</h1>
+                </div>
+                <a asp-action="Index" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <form asp-action="Create" method="post">
+                    @Html.AntiForgeryToken()
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-8">
+                            <label asp-for="Title" class="academic-form-label">Tựa đề sách chính <span class="text-danger">*</span></label>
+                            <input asp-for="Title" maxlength="300" class="academic-form-control" placeholder="Ví dụ: Lập trình C# nâng cao, Giải tích toán học..." autofocus required />
+                            <span asp-validation-for="Title" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="ISBN" class="academic-form-label">Mã ISBN quốc tế</label>
+                            <input asp-for="ISBN" maxlength="32" class="academic-form-control" placeholder="978-604-0-12345-6" />
+                            <span asp-validation-for="ISBN" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Subtitle" class="academic-form-label">Phụ đề / Tập sách (nếu có)</label>
+                        <input asp-for="Subtitle" maxlength="300" class="academic-form-control" placeholder="Tập 1: Nền tảng và Thực hành..." />
+                        <span asp-validation-for="Subtitle" class="text-danger small"></span>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="PublisherId" class="academic-form-label">Nhà xuất bản</label>
+                            <select asp-for="PublisherId" asp-items="ViewBag.Publishers" class="form-select academic-form-control">
+                                <option value="">-- Chọn Nhà xuất bản --</option>
+                            </select>
+                            <span asp-validation-for="PublisherId" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="LanguageId" class="academic-form-label">Ngôn ngữ ấn phẩm</label>
+                            <select asp-for="LanguageId" asp-items="ViewBag.Languages" class="form-select academic-form-control">
+                                <option value="">-- Chọn Ngôn ngữ --</option>
+                            </select>
+                            <span asp-validation-for="LanguageId" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-4">
+                            <label asp-for="PublicationYear" class="academic-form-label">Năm xuất bản</label>
+                            <input asp-for="PublicationYear" type="number" min="1" max="@DateTime.Today.Year" class="academic-form-control" placeholder="2026" />
+                            <span asp-validation-for="PublicationYear" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="Edition" class="academic-form-label">Phiên bản / Tái bản</label>
+                            <input asp-for="Edition" maxlength="100" class="academic-form-control" placeholder="Lần thứ 3, Tái bản..." />
+                            <span asp-validation-for="Edition" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="PageCount" class="academic-form-label">Tổng số trang</label>
+                            <input asp-for="PageCount" type="number" min="1" class="academic-form-control" placeholder="350" />
+                            <span asp-validation-for="PageCount" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Description" class="academic-form-label">Tóm tắt nội dung tài liệu</label>
+                        <textarea asp-for="Description" maxlength="5000" rows="3" class="academic-form-control" placeholder="Tóm tắt ngắn gọn mục đích, đối tượng độc giả và nội dung cuốn sách..."></textarea>
+                        <span asp-validation-for="Description" class="text-danger small"></span>
+                    </div>
+
+                    <p class="small text-muted">Trạng thái sử dụng được quản lý bằng chức năng Kích hoạt/Ngừng sử dụng trên danh sách.</p>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6"><label asp-for="AuthorIds" class="academic-form-label">Tác giả</label><select asp-for="AuthorIds" asp-items="ViewBag.Authors" multiple size="5" class="form-select academic-form-control" aria-describedby="authors-help"></select><span asp-validation-for="AuthorIds" class="text-danger small"></span><div id="authors-help" class="small text-muted">Có thể chọn nhiều tác giả bằng Ctrl (Windows) hoặc Command (Mac).</div></div>
+                        <div class="col-md-6"><label asp-for="CategoryIds" class="academic-form-label">Thể loại</label><select asp-for="CategoryIds" asp-items="ViewBag.Categories" multiple size="5" class="form-select academic-form-control" aria-describedby="categories-help"></select><span asp-validation-for="CategoryIds" class="text-danger small"></span><div id="categories-help" class="small text-muted">Có thể chọn nhiều thể loại.</div></div>
+                    </div>
+                    <div class="mb-3"><label asp-for="CoverImagePath" class="academic-form-label">Đường dẫn ảnh bìa</label><input asp-for="CoverImagePath" maxlength="2048" class="academic-form-control" placeholder="/images/sach.jpg hoặc https://…" /><span asp-validation-for="CoverImagePath" class="text-danger small"></span></div>
+                    <div class="d-flex align-items-center justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Lưu đầu sách</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

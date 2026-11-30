@@ -1,0 +1,77 @@
+@using SLib23T1080004.BussinesLayer
+@model SLib23T1080004.Models.Entities.Publisher
+
+@{
+    ViewData["Title"] = "Chỉnh sửa Nhà xuất bản";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Chỉnh sửa nhà xuất bản</h1>
+                    <span class="code-tag">#@Model.PublisherId</span>
+                </div>
+                <a asp-action="Index" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <form asp-action="Edit" asp-route-id="@Model.PublisherId" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="PublisherId" />
+                    <input type="hidden" asp-for="CreatedAt" />
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="PublisherName" class="academic-form-label">Tên nhà xuất bản <span class="text-danger">*</span></label>
+                        <input asp-for="PublisherName" maxlength="@PublisherService.NameMaxLength" class="academic-form-control" required />
+                        <span asp-validation-for="PublisherName" class="text-danger small"></span>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="Email" class="academic-form-label">Email liên hệ</label>
+                            <input asp-for="Email" maxlength="@PublisherService.EmailMaxLength" type="email" class="academic-form-control" />
+                            <span asp-validation-for="Email" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="Phone" class="academic-form-label">Số điện thoại</label>
+                            <input asp-for="Phone" maxlength="@PublisherService.PhoneMaxLength" type="tel" class="academic-form-control" />
+                            <span asp-validation-for="Phone" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Website" class="academic-form-label">Website</label>
+                        <input asp-for="Website" maxlength="@PublisherService.WebsiteMaxLength" type="url" class="academic-form-control" />
+                        <span asp-validation-for="Website" class="text-danger small"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Address" class="academic-form-label">Địa chỉ trụ sở</label>
+                        <input asp-for="Address" maxlength="@PublisherService.AddressMaxLength" class="academic-form-control" />
+                        <span asp-validation-for="Address" class="text-danger small"></span>
+                    </div>
+
+                    <div class="form-check form-switch mb-4">
+                        <input class="form-check-input" type="checkbox" role="switch" asp-for="IsActive" id="IsActivePub">
+                        <label class="form-check-label fw-semibold text-slate-700" for="IsActivePub">Kích hoạt hoạt động</label>
+                    </div>
+
+                    <div class="d-flex align-items-center justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Cập nhật nhà xuất bản</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

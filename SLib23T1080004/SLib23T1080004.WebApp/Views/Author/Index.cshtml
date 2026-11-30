@@ -1,0 +1,102 @@
+@model IEnumerable<SLib23T1080004.Models.Entities.Author>
+
+@{
+    ViewData["Title"] = "Danh mục Tác giả";
+    var authorsList = Model?.ToList() ?? new List<SLib23T1080004.Models.Entities.Author>();
+}
+
+<div class="academic-card">
+    <div class="academic-card-header">
+        <div class="d-flex align-items-center gap-2">
+            <h1 class="academic-card-title">Danh mục Tác giả</h1>
+            <span class="academic-badge-count" id="table-authors-count">@authorsList.Count</span>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+            <div class="table-search-box">
+                <i class="bi bi-search"></i>
+                <input type="text" placeholder="Tìm theo tên tác giả, năm sinh..." data-table-search="table-authors" />
+            </div>
+
+            <a asp-action="Create" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm tác giả</span>
+            </a>
+        </div>
+    </div>
+
+    @if (!authorsList.Any())
+    {
+        <div class="empty-state-box">
+            <div class="empty-state-icon">
+                <i class="bi bi-person-slash"></i>
+            </div>
+            <div class="empty-state-title">Chưa có dữ liệu tác giả</div>
+            <div class="empty-state-desc">Hãy bắt đầu thêm tác giả đầu tiên để liên kết với kho sách trong thư viện.</div>
+            <a asp-action="Create" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm tác giả mới</span>
+            </a>
+        </div>
+    }
+    else
+    {
+        <div class="table-responsive">
+            <table class="academic-table" id="table-authors">
+                <thead>
+                    <tr>
+                        <th style="width: 100px;">Mã</th>
+                        <th>Họ và tên tác giả</th>
+                        <th>Ngày sinh</th>
+                        <th>Ngày mất</th>
+                        <th>Trạng thái</th>
+                        <th style="width: 140px; text-align: right;">Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var author in authorsList)
+                    {
+                        <tr>
+                            <td>
+                                <span class="code-tag">#@author.AuthorId</span>
+                            </td>
+                            <td>
+                                <div class="fw-semibold text-slate-900">@author.AuthorName</div>
+                                @if (!string.IsNullOrEmpty(author.Biography))
+                                {
+                                    <div class="small text-muted text-truncate" style="max-width: 320px;">@author.Biography</div>
+                                }
+                            </td>
+                            <td>
+                                @(author.BirthDate?.ToString("dd/MM/yyyy") ?? "—")
+                            </td>
+                            <td>
+                                @(author.DeathDate?.ToString("dd/MM/yyyy") ?? "—")
+                            </td>
+                            <td>
+                                @if (author.IsActive)
+                                {
+                                    <span class="status-pill status-active">Hoạt động</span>
+                                }
+                                else
+                                {
+                                    <span class="status-pill status-inactive">Ngừng</span>
+                                }
+                            </td>
+                            <td style="text-align: right;">
+                                <div class="action-group">
+                                    <a asp-action="Edit" asp-route-id="@author.AuthorId" class="btn-action btn-action-edit" title="Chỉnh sửa">
+                                        <i class="bi bi-pencil"></i>
+                                    </a>
+                                    <a asp-action="Delete" asp-route-id="@author.AuthorId" class="btn-action btn-action-delete" title="Xóa">
+                                        <i class="bi bi-trash"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+</div>

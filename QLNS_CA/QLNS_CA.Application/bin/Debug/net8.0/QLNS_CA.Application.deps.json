@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "QLNS_CA.Application/1.0.0": {
+        "dependencies": {
+          "QLNS_CA.Domain": "1.0.0"
+        },
+        "runtime": {
+          "QLNS_CA.Application.dll": {}
+        }
+      },
+      "QLNS_CA.Domain/1.0.0": {
+        "runtime": {
+          "QLNS_CA.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QLNS_CA.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "QLNS_CA.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

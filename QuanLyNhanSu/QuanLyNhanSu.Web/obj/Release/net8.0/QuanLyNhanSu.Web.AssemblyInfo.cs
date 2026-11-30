@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("QuanLyNhanSu.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38d700f5b02fa08adc6514a39c15bbbbe34b2d73")]
 [assembly: System.Reflection.AssemblyProductAttribute("QuanLyNhanSu.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("QuanLyNhanSu.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

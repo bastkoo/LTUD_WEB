@@ -1,0 +1,61 @@
+@model BookIndexViewModel
+@{
+    ViewData["Title"]="Quản lý sách";
+    var f=Model.Filter; var result=Model.Result;
+    var routes=new Dictionary<string,string>();
+    if(f.Keyword!=null)routes["keyword"]=f.Keyword;
+    if(f.PublisherId.HasValue)routes["publisherId"]=f.PublisherId.Value.ToString();
+    if(f.LanguageId.HasValue)routes["languageId"]=f.LanguageId.Value.ToString();
+    if(f.AuthorId.HasValue)routes["authorId"]=f.AuthorId.Value.ToString();
+    if(f.CategoryId.HasValue)routes["categoryId"]=f.CategoryId.Value.ToString();
+    if(f.IsActive.HasValue)routes["isActive"]=f.IsActive.Value.ToString().ToLowerInvariant();
+}
+<div class="academic-card">
+    <div class="academic-card-header flex-wrap gap-3">
+        <div class="d-flex gap-2 align-items-center"><h1 class="academic-card-title">Quản lý sách</h1><span class="academic-badge-count">@result.TotalCount</span></div>
+        <a asp-action="Create" class="btn-academic-primary"><i class="bi bi-plus-lg" aria-hidden="true"></i> Thêm đầu sách</a>
+    </div>
+    <div class="p-4 border-bottom">
+        <form asp-action="Index" method="get" class="row g-3 align-items-end">
+            <div class="col-lg-4 col-md-6"><label for="keyword" class="academic-form-label">Tên sách / ISBN</label><input name="keyword" id="keyword" value="@f.Keyword" maxlength="200" class="academic-form-control" placeholder="Nhập một phần tên hoặc ISBN…" /></div>
+            <div class="col-lg-4 col-md-6"><label for="publisherId" class="academic-form-label">Nhà xuất bản</label><select name="publisherId" id="publisherId" class="form-select academic-form-control"><option value="">Tất cả nhà xuất bản</option>
+                @foreach(var item in Model.Publishers){<option value="@item.PublisherId" selected="@(f.PublisherId==item.PublisherId)">@item.PublisherName</option>}
+            </select></div>
+            <div class="col-lg-4 col-md-6"><label for="languageId" class="academic-form-label">Ngôn ngữ</label><select name="languageId" id="languageId" class="form-select academic-form-control"><option value="">Tất cả ngôn ngữ</option>
+                @foreach(var item in Model.Languages){<option value="@item.LanguageId" selected="@(f.LanguageId==item.LanguageId)">@item.LanguageName</option>}
+            </select></div>
+            <div class="col-lg-4 col-md-6"><label for="authorId" class="academic-form-label">Tác giả</label><select name="authorId" id="authorId" class="form-select academic-form-control"><option value="">Tất cả tác giả</option>
+                @foreach(var item in Model.Authors){<option value="@item.AuthorId" selected="@(f.AuthorId==item.AuthorId)">@item.AuthorName</option>}
+            </select></div>
+            <div class="col-lg-4 col-md-6"><label for="categoryId" class="academic-form-label">Thể loại</label><select name="categoryId" id="categoryId" class="form-select academic-form-control"><option value="">Tất cả thể loại</option>
+                @foreach(var item in Model.Categories){<option value="@item.CategoryId" selected="@(f.CategoryId==item.CategoryId)">@item.CategoryName</option>}
+            </select></div>
+            <div class="col-lg-2 col-md-6"><label for="isActive" class="academic-form-label">Trạng thái</label><select name="isActive" id="isActive" class="form-select academic-form-control"><option value="">Tất cả trạng thái</option><option value="true" selected="@(f.IsActive==true)">Đang sử dụng</option><option value="false" selected="@(f.IsActive==false)">Ngừng sử dụng</option></select></div>
+            <div class="col-lg-2 col-md-6"><label for="pageSize" class="academic-form-label">Số dòng/trang</label><select name="pageSize" id="pageSize" class="form-select academic-form-control">@foreach(var size in new[]{10,20,50,100}){<option value="@size" selected="@(result.PageSize==size)">@size</option>}</select></div>
+            <div class="col-12 d-flex gap-2"><button type="submit" class="btn-academic-primary">Tìm kiếm / Lọc</button><a asp-action="Index" class="btn-academic-secondary">Xóa bộ lọc</a></div>
+        </form>
+        <div asp-validation-summary="All" class="alert alert-danger mt-3 mb-0" role="alert"></div>
+    </div>
+    @if(!result.Items.Any())
+    {<div class="empty-state-box"><div class="empty-state-title">Không tìm thấy sách</div><p class="empty-state-desc">Thay đổi bộ lọc hoặc thêm đầu sách mới.</p></div>}
+    else
+    {
+        <div class="table-responsive"><table class="academic-table"><caption class="visually-hidden">Danh sách sách, trang @result.Page</caption>
+            <thead><tr><th scope="col">Đầu sách</th><th scope="col">Tác giả / Thể loại</th><th scope="col">Xuất bản</th><th scope="col">Bản sao</th><th scope="col">Trạng thái</th><th scope="col">Thao tác</th></tr></thead>
+            <tbody>@foreach(var book in result.Items){<tr>
+                <td><div class="fw-semibold">@book.Title</div><div class="small text-muted">ISBN: @(book.ISBN??"Chưa có")</div></td>
+                <td><div>@(book.AuthorNames??"Chưa chọn tác giả")</div><div class="small text-muted">@(book.CategoryNames??"Chưa phân loại")</div></td>
+                <td><div>@(book.PublisherName??"Chưa chọn nhà xuất bản")</div><div class="small text-muted">@(book.LanguageName??"Chưa chọn ngôn ngữ") · @(book.PublicationYear?.ToString()??"Chưa rõ năm")</div></td>
+                <td><div>@book.CopyCount bản</div><div class="small text-muted">@book.AvailableCopyCount sẵn sàng</div></td>
+                <td><span class="status-pill @(book.IsActive?"status-active":"status-inactive")">@(book.IsActive?"Đang sử dụng":"Ngừng sử dụng")</span></td>
+                <td><div class="d-flex flex-wrap gap-2">
+                    <a asp-action="Details" asp-route-id="@book.BookId" class="btn-action btn-action-view" title="Chi tiết" aria-label="Chi tiết: @book.Title"><i class="bi bi-eye" aria-hidden="true"></i></a>
+                    <a asp-action="Edit" asp-route-id="@book.BookId" class="btn-action btn-action-edit" title="Chỉnh sửa" aria-label="Chỉnh sửa: @book.Title"><i class="bi bi-pencil" aria-hidden="true"></i></a>
+                    <a asp-action="ChangeStatus" asp-route-id="@book.BookId" asp-route-active="@(!book.IsActive)" class="btn-action btn-action-edit" title="@(book.IsActive ? "Ngừng sử dụng" : "Kích hoạt")" aria-label="@(book.IsActive ? "Ngừng sử dụng: " : "Kích hoạt: ")@book.Title"><i class="bi @(book.IsActive ? "bi-pause-circle" : "bi-play-circle")" aria-hidden="true"></i></a>
+                    <a asp-action="Delete" asp-route-id="@book.BookId" class="btn-action btn-action-delete" title="Xóa" aria-label="Xóa: @book.Title"><i class="bi bi-trash" aria-hidden="true"></i></a>
+                </div></td>
+            </tr>}</tbody>
+        </table></div>
+    }
+    @await Html.PartialAsync("_ManagementPagination",new ManagementPaginationViewModel{Page=result.Page,PageSize=result.PageSize,TotalPages=result.TotalPages,TotalCount=result.TotalCount,Filters=routes})
+</div>

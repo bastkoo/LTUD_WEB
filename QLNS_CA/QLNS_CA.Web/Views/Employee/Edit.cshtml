@@ -1,0 +1,48 @@
+﻿@model QLNS_CA.Domain.Entities.Employee
+@{
+    ViewData["Title"] = "Cập nhật nhân viên";
+}
+
+<h2>Cập nhật nhân viên</h2>
+
+<!-- 1. Kiểm tra asp-action phải là "Edit" -->
+<form asp-action="Edit" method="post">
+
+    <!-- 2. BẮT BUỘC PHẢI CÓ DÒNG NÀY: Giữ ID để biết đang sửa ai -->
+    <input type="hidden" asp-for="EmpId" />
+
+    <div asp-validation-summary="All" class="text-danger"></div>
+
+    <div class="mb-2">
+        <label>Họ</label>
+        <input asp-for="LastName" class="form-control" />
+    </div>
+    <div class="mb-2">
+        <label>Tên</label>
+        <input asp-for="FirstName" class="form-control" />
+    </div>
+    <div class="mb-2">
+        <label>Giới tính</label>
+        <select asp-for="Gender" class="form-control">
+            <option value="Nam">Nam</option>
+            <option value="Nữ">Nữ</option>
+        </select>
+    </div>
+    <div class="mb-2">
+        <label>Ngày sinh</label>
+        <input asp-for="Birthday" type="date" asp-format="{0:yyyy-MM-dd}" class="form-control" />
+    </div>
+    <div class="mb-2">
+        <label>Địa chỉ</label>
+        <input asp-for="Address" class="form-control" />
+    </div>
+    <div class="mb-2">
+        <label>Phòng ban</label>
+        <select asp-for="DeptId" asp-items="ViewBag.Departments" class="form-control">
+            <option value="">-- Chọn phòng ban --</option>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>

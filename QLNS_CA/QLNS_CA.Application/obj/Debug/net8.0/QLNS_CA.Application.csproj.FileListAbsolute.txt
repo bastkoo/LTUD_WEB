@@ -1,0 +1,16 @@
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\bin\Debug\net8.0\QLNS_CA.Application.deps.json
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\bin\Debug\net8.0\QLNS_CA.Application.dll
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\bin\Debug\net8.0\QLNS_CA.Application.pdb
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\bin\Debug\net8.0\QLNS_CA.Domain.dll
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\bin\Debug\net8.0\QLNS_CA.Domain.pdb
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA.Application.csproj.AssemblyReference.cache
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA.Application.AssemblyInfoInputs.cache
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA.Application.AssemblyInfo.cs
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA.Application.csproj.CoreCompileInputs.cache
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA.Application.sourcelink.json
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA..0C3A061E.Up2Date
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA.Application.dll
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\refint\QLNS_CA.Application.dll
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\QLNS_CA.Application.pdb
+D:\NAM4\Web\QLNS_CA\QLNS_CA.Application\obj\Debug\net8.0\ref\QLNS_CA.Application.dll

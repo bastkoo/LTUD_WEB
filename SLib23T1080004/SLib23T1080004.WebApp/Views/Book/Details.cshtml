@@ -1,0 +1,95 @@
+@model SLib23T1080004.Models.DTOs.BookDTO
+
+@{
+    ViewData["Title"] = "Chi tiết Đầu sách";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-9">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Hồ sơ Thông tin Đầu sách</h1>
+                    <span class="code-tag">#@Model.BookId</span>
+                </div>
+                <div class="d-flex gap-2">
+                    <a asp-action="Edit" asp-route-id="@Model.BookId" class="btn-academic-primary">
+                        <i class="bi bi-pencil"></i>
+                        <span>Chỉnh sửa</span>
+                    </a>
+                    <a asp-action="Index" class="btn-academic-secondary">
+                        <i class="bi bi-arrow-left"></i>
+                        <span>Quay lại</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="p-4">
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Tựa đề sách:</div>
+                    <div class="col-sm-9">
+                        <div class="fw-bold text-slate-900 fs-5">@Model.Title</div>
+                        @if (!string.IsNullOrEmpty(Model.Subtitle))
+                        {
+                            <div class="text-secondary small mt-1">@Model.Subtitle</div>
+                        }
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Mã ISBN chuẩn:</div>
+                    <div class="col-sm-9">
+                        <span class="code-tag fs-6 px-3 py-1" style="background:#eef2ff; color:#3730a3; border-color:#c7d2fe;">
+                            @(string.IsNullOrEmpty(Model.ISBN) ? "Chưa có ISBN" : Model.ISBN)
+                        </span>
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Xuất bản & Ngôn ngữ:</div>
+                    <div class="col-sm-9 text-slate-800">
+                        <div><strong>Nhà xuất bản:</strong> @(Model.PublisherName ?? "Chưa liên kết")</div>
+                        <div><strong>Tác giả:</strong> @(Model.AuthorNames ?? "Chưa chọn")</div><div><strong>Thể loại:</strong> @(Model.CategoryNames ?? "Chưa phân loại")</div><div><strong>Bản sao:</strong> @Model.CopyCount bản, @Model.AvailableCopyCount sẵn sàng</div><div><strong>Ngôn ngữ:</strong> @(Model.LanguageName ?? "Chưa rõ")</div>
+                        <div><strong>Năm xuất bản:</strong> @(Model.PublicationYear?.ToString() ?? "—")</div>
+                        <div><strong>Phiên bản:</strong> @(Model.Edition ?? "Bản tiêu chuẩn")</div>
+                        <div><strong>Số trang:</strong> @(Model.PageCount.HasValue ? $"{Model.PageCount} trang" : "—")</div>
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Trạng thái lưu thông:</div>
+                    <div class="col-sm-9">
+                        @if (Model.IsActive)
+                        {
+                            <span class="status-pill status-active">Đang sẵn sàng lưu thông</span>
+                        }
+                        else
+                        {
+                            <span class="status-pill status-inactive">Tạm ngừng lưu thông</span>
+                        }
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Tóm tắt nội dung:</div>
+                    <div class="col-sm-9 text-slate-800" style="white-space: pre-line;">
+                        @(string.IsNullOrWhiteSpace(Model.Description) ? "Chưa có tóm tắt nội dung." : Model.Description)
+                    </div>
+                </div>
+
+                <div class="row text-muted small">
+                    <div class="col-sm-6">
+                        Ngày tạo hồ sơ: @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")
+                    </div>
+                    @if (Model.UpdatedAt.HasValue)
+                    {
+                        <div class="col-sm-6 text-sm-end">
+                            Cập nhật gần nhất: @Model.UpdatedAt.Value.ToString("dd/MM/yyyy HH:mm")
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

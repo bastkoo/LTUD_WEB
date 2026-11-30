@@ -1,0 +1,93 @@
+@model SLib23T1080004.Models.DTOs.MemberDTO
+
+@{
+    ViewData["Title"] = "Hồ sơ Độc giả Chi tiết";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-9">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div class="d-flex align-items-center gap-2">
+                    <h1 class="academic-card-title">Hồ sơ Thẻ Thư viện</h1>
+                    <span class="code-tag" style="background:#fef3c7; color:#92400e; border-color:#fde68a;">
+                        <i class="bi bi-credit-card-2-front me-1"></i>@Model.MemberCode
+                    </span>
+                </div>
+                <div class="d-flex gap-2">
+                    <a asp-action="Edit" asp-route-id="@Model.MemberId" class="btn-academic-primary">
+                        <i class="bi bi-pencil"></i>
+                        <span>Chỉnh sửa</span>
+                    </a>
+                    <a asp-action="Index" class="btn-academic-secondary">
+                        <i class="bi bi-arrow-left"></i>
+                        <span>Quay lại</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="p-4">
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Họ và tên bạn đọc:</div>
+                    <div class="col-sm-9">
+                        <div class="fw-bold text-slate-900 fs-5">@Model.FullName</div>
+                        <div class="small text-muted mt-1">Giới tính: @(Model.Gender == "Male" ? "Nam" : (Model.Gender == "Female" ? "Nữ" : "Khác")) &bull; Ngày sinh: @(Model.DateOfBirth?.ToString("dd/MM/yyyy") ?? "—")</div>
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Phân loại & Định mức:</div>
+                    <div class="col-sm-9">
+                        <span class="badge bg-primary bg-opacity-10 text-primary border border-primary-subtle fs-6 px-3 py-1">
+                            @Model.TypeName
+                        </span>
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Thông tin liên hệ:</div>
+                    <div class="col-sm-9 text-slate-800">
+                        <div><strong>Email:</strong> @(Model.Email ?? "—")</div>
+                        <div><strong>Số điện thoại:</strong> @(Model.Phone ?? "—")</div>
+                        <div><strong>Đơn vị / Khoa / Lớp:</strong> @(Model.Organization ?? "—")</div>
+                        <div><strong>Địa chỉ:</strong> @(Model.Address ?? "—")</div>
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Thời hạn thẻ:</div>
+                    <div class="col-sm-9 text-slate-800">
+                        <div>Ngày đăng ký phát hành: @Model.RegisteredAt.ToString("dd/MM/yyyy HH:mm")</div>
+                        <div>Ngày hết hạn hiệu lực: <strong>@(Model.ExpiredAt?.ToString("dd/MM/yyyy") ?? "Vô thời hạn")</strong></div>
+                    </div>
+                </div>
+
+                <div class="row mb-3 pb-3 border-bottom">
+                    <div class="col-sm-3 text-muted fw-semibold">Trạng thái thẻ:</div>
+                    <div class="col-sm-9">
+                        @if (Model.MemberStatus == "Active")
+                        {
+                            <span class="status-pill status-active">Đang hiệu lực - Cho phép mượn sách</span>
+                        }
+                        else if (Model.MemberStatus == "Suspended")
+                        {
+                            <span class="status-pill" style="background:#fffbeb; color:#b45309; border: 1px solid rgba(180,83,9,0.2);">Đang tạm khóa</span>
+                        }
+                        else
+                        {
+                            <span class="status-pill status-inactive">@SLib23T1080004.BussinesLayer.MemberService.Statuses.GetValueOrDefault(Model.MemberStatus, "Không xác định")</span>
+                        }
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-sm-3 text-muted fw-semibold">Ghi chú thẻ:</div>
+                    <div class="col-sm-9 text-slate-800">
+                        @(string.IsNullOrWhiteSpace(Model.Notes) ? "Không có ghi chú thêm." : Model.Notes)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
