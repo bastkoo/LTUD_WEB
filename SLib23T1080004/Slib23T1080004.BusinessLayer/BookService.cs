@@ -18,7 +18,7 @@ public class BookService
         _authors = authors;
         _categories = categories;
     }
-    public async Task<PagedResult<BookDTO>> SearchAsync(BookSearchFilter filter)
+    public async Task<PagedResult<BookDTO>> SearchAsync(BookSearchFilterDTO filter)
     {
         filter.Keyword = Clean(filter.Keyword);
         if (filter.Keyword?.Length > 200)

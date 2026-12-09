@@ -9,6 +9,49 @@ public class EmployeeService
 {
     private readonly IEmployeeRepository _employees;
     public EmployeeService(IEmployeeRepository employees) => _employees = employees;
+    public async Task<EmployeeDTO?> AuthenticateAsync(string? email, string? password)
+    {
+        if (string.IsNullOrWhiteSpace(email) || email.Trim().Length > 254 ||
+            string.IsNullOrEmpty(password) || password.Length > 128)
+            return null;
+        var employee = await _employees.FindByEmailAsync(email.Trim());
+        if (employee == null || !employee.IsWorking || employee.Role is not (0 or 1) ||
+            !VerifyPassword(password, employee.Password))
+            return null;
+        // Upgrade legacy plain-text passwords only after successful verification.
+        if (!employee.Password!.StartsWith("PBKDF2$", StringComparison.Ordinal) &&
+            !await _employees.ChangePasswordAsync(employee.EmployeeId, HashPassword(password)))
+            return null;
+        return new EmployeeDTO
+        {
+            EmployeeId = employee.EmployeeId, FirstName = employee.FirstName,
+            LastName = employee.LastName, Email = employee.Email,
+            IsWorking = employee.IsWorking, Role = employee.Role
+        };
+    }
+    private static bool VerifyPassword(string password, string? storedHash)
+    {
+        if (string.IsNullOrEmpty(storedHash)) return false;
+        if (!storedHash.StartsWith("PBKDF2$", StringComparison.Ordinal))
+        {
+            var supplied = SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(password));
+            var stored = SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(storedHash));
+            return CryptographicOperations.FixedTimeEquals(supplied, stored);
+        }
+        var parts = storedHash.Split('$');
+        if (parts.Length != 4 || parts[0] != "PBKDF2" ||
+            !int.TryParse(parts[1], out var iterations) || iterations < 1 || iterations > 1000000)
+            return false;
+        try
+        {
+            var salt = Convert.FromBase64String(parts[2]);
+            var expected = Convert.FromBase64String(parts[3]);
+            if (salt.Length != 16 || expected.Length != 32) return false;
+            var actual = Rfc2898DeriveBytes.Pbkdf2(password, salt, iterations, HashAlgorithmName.SHA256, 32);
+            return CryptographicOperations.FixedTimeEquals(actual, expected);
+        }
+        catch (FormatException) { return false; }
+    }
     public async Task<PagedResult<EmployeeDTO>> SearchAsync(string? keyword = null, bool? isWorking = null, int page = 1, int pageSize = 10)
     {
         keyword = Clean(keyword);
@@ -32,6 +75,7 @@ public class EmployeeService
         if (await _employees.EmailExistsAsync(employee.Email))
             throw FieldError("Email", "Email nhân viên đã tồn tại.");
         employee.IsWorking = true;
+        employee.Role = 0;
         employee.Password = employee.Password == null ? null : HashPassword(employee.Password);
         var id = await _employees.AddAsync(employee);
         if (id <= 0)
@@ -45,6 +89,7 @@ public class EmployeeService
         if (await _employees.EmailExistsAsync(employee.Email, employee.EmployeeId))
             throw FieldError("Email", "Email nhân viên đã tồn tại.");
         employee.IsWorking = saved.IsWorking;
+        employee.Role = saved.Role;
         employee.Password = null;
         if (!await _employees.UpdateAsync(employee))
             throw new InvalidOperationException("Không thể cập nhật hồ sơ nhân viên.");

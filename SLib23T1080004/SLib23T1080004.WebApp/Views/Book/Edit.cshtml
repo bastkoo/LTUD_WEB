@@ -1,25 +1,46 @@
 @model SLib23T1080004.Models.DTOs.BookDTO
+@using SLib23T1080004.Models.Entities
 
 @{
     ViewData["Title"] = "Chỉnh sửa Đầu sách";
+    var allAuthors = ViewBag.AllAuthors as List<Author> ?? new List<Author>();
+    var allCategories = ViewBag.AllCategories as List<Category> ?? new List<Category>();
+    var selectedAuthorSet = new HashSet<int>(Model.AuthorIds ?? Array.Empty<int>());
+    var selectedCategorySet = new HashSet<int>(Model.CategoryIds ?? Array.Empty<int>());
+    var selectedAuthors = (Model.AuthorIds ?? Array.Empty<int>())
+        .Select(id => allAuthors.FirstOrDefault(a => a.AuthorId == id))
+        .Where(a => a != null)
+        .Cast<Author>()
+        .ToList();
+    var selectedCategories = (Model.CategoryIds ?? Array.Empty<int>())
+        .Select(id => allCategories.FirstOrDefault(c => c.CategoryId == id))
+        .Where(c => c != null)
+        .Cast<Category>()
+        .ToList();
 }
 
 <div class="row justify-content-center">
-    <div class="col-lg-9">
+    <div class="col-lg-10">
         <div class="academic-card">
-            <div class="academic-card-header">
+            <div class="academic-card-header flex-wrap gap-2">
                 <div class="d-flex align-items-center gap-2">
-                    <h1 class="academic-card-title">Chỉnh sửa thông tin sách</h1>
+                    <h1 class="academic-card-title mb-0">Cập nhật thông tin đầu sách</h1>
                     <span class="code-tag">#@Model.BookId</span>
                 </div>
-                <a asp-action="Index" class="btn-academic-secondary">
-                    <i class="bi bi-arrow-left"></i>
-                    <span>Danh sách</span>
-                </a>
+                <div class="d-flex gap-2">
+                    <a asp-controller="BookCopy" asp-action="Index" asp-route-bookId="@Model.BookId" class="btn-academic-secondary">
+                        <i class="bi bi-collection"></i>
+                        <span>Quản lý bản sao (@Model.CopyCount)</span>
+                    </a>
+                    <a asp-action="Index" class="btn-academic-secondary">
+                        <i class="bi bi-arrow-left"></i>
+                        <span>Danh sách</span>
+                    </a>
+                </div>
             </div>
 
             <div class="p-4">
-                <form asp-action="Edit" asp-route-id="@Model.BookId" method="post">
+                <form id="bookEditForm" asp-action="Edit" asp-route-id="@Model.BookId" method="post" enctype="multipart/form-data">
                     @Html.AntiForgeryToken()
                     <input type="hidden" asp-for="BookId" />
                     <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
@@ -32,7 +53,7 @@
                         </div>
                         <div class="col-md-4">
                             <label asp-for="ISBN" class="academic-form-label">Mã ISBN quốc tế</label>
-                            <input asp-for="ISBN" maxlength="32" class="academic-form-control" />
+                            <input asp-for="ISBN" maxlength="32" class="academic-form-control" placeholder="978-604-0-12345-6" />
                             <span asp-validation-for="ISBN" class="text-danger small"></span>
                         </div>
                     </div>
@@ -84,13 +105,114 @@
                         <span asp-validation-for="Description" class="text-danger small"></span>
                     </div>
 
-                    <p class="small text-muted">Trạng thái sử dụng được quản lý bằng chức năng Kích hoạt/Ngừng sử dụng trên danh sách.</p>
-
-                    <div class="row g-3 mb-3">
-                        <div class="col-md-6"><label asp-for="AuthorIds" class="academic-form-label">Tác giả</label><select asp-for="AuthorIds" asp-items="ViewBag.Authors" multiple size="5" class="form-select academic-form-control" aria-describedby="authors-help"></select><span asp-validation-for="AuthorIds" class="text-danger small"></span><div id="authors-help" class="small text-muted">Có thể chọn nhiều tác giả bằng Ctrl (Windows) hoặc Command (Mac).</div></div>
-                        <div class="col-md-6"><label asp-for="CategoryIds" class="academic-form-label">Thể loại</label><select asp-for="CategoryIds" asp-items="ViewBag.Categories" multiple size="5" class="form-select academic-form-control" aria-describedby="categories-help"></select><span asp-validation-for="CategoryIds" class="text-danger small"></span><div id="categories-help" class="small text-muted">Có thể chọn nhiều thể loại.</div></div>
+                    <div class="mb-4">
+                        <label for="coverImageFile" class="academic-form-label">Ảnh bìa sách (tải lên từ máy tính)</label>
+                        <input type="hidden" asp-for="CoverImagePath" />
+                        <div class="d-flex flex-wrap align-items-start gap-3">
+                            <div class="border rounded bg-light d-flex align-items-center justify-content-center overflow-hidden" style="width: 100px; height: 136px; flex-shrink: 0;">
+                                <img id="coverPreviewImg"
+                                     src="@(string.IsNullOrWhiteSpace(Model.CoverImagePath) ? "" : Model.CoverImagePath)"
+                                     alt="Ảnh bìa"
+                                     style="max-width: 100%; max-height: 100%; object-fit: cover; @(string.IsNullOrWhiteSpace(Model.CoverImagePath) ? "display:none;" : "")" />
+                                <span id="coverPreviewEmpty" class="small text-muted text-center px-2" style="@(string.IsNullOrWhiteSpace(Model.CoverImagePath) ? "" : "display:none;")">Chưa có ảnh</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <input type="file" name="coverImageFile" id="coverImageFile" accept=".jpg,.jpeg,.png,.webp,.gif" class="form-control academic-form-control" />
+                                <div class="small text-muted mt-1">Hỗ trợ định dạng JPG, PNG, WEBP, GIF (tối đa 5 MB).</div>
+                                @if (!string.IsNullOrWhiteSpace(Model.CoverImagePath))
+                                {
+                                    <div class="form-check mt-2">
+                                        <input class="form-check-input" type="checkbox" name="removeCoverImage" value="true" id="removeCoverImage" />
+                                        <label class="form-check-label small text-danger" for="removeCoverImage">Xóa ảnh bìa hiện tại</label>
+                                    </div>
+                                }
+                                <span asp-validation-for="CoverImagePath" class="text-danger small d-block mt-1"></span>
+                            </div>
+                        </div>
                     </div>
-                    <div class="mb-3"><label asp-for="CoverImagePath" class="academic-form-label">Đường dẫn ảnh bìa</label><input asp-for="CoverImagePath" maxlength="2048" class="academic-form-control" placeholder="/images/sach.jpg hoặc https://…" /><span asp-validation-for="CoverImagePath" class="text-danger small"></span></div>
+
+                    <!-- THÔNG TIN TÁC GIẢ (Dropdown tìm kiếm + Vùng tags đã chọn + Thêm nhanh) -->
+                    <div class="border rounded p-3 mb-4 bg-light bg-opacity-50">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 fw-bold mb-0">Thông tin tác giả (<span id="selectedAuthorsCount">@selectedAuthors.Count</span>)</h2>
+                        </div>
+                        <div id="authorIdsContainer"></div>
+                        <span asp-validation-for="AuthorIds" class="text-danger small d-block mb-2"></span>
+
+                        <!-- Vùng chứa tác giả đã thêm -->
+                        <div id="selectedAuthorsZone" class="d-flex flex-wrap gap-2 p-2 bg-white border rounded mb-3" style="min-height: 44px;"></div>
+
+                        <div class="row g-2 align-items-start">
+                            <!-- Dropdown chọn tác giả (có tìm kiếm) -->
+                            <div class="col-md-7 position-relative" id="authorPickerWrap">
+                                <button type="button" id="authorPickerToggle" class="form-select academic-form-control text-start d-flex justify-content-between align-items-center">
+                                    <span class="text-muted">Ấn để chọn tác giả từ danh sách…</span>
+                                </button>
+                                <div id="authorDropdown" class="dropdown-menu w-100 p-2 shadow-sm" style="display: none; position: absolute; z-index: 1050;">
+                                    <input type="text" id="authorSearchInput" class="form-control form-control-sm mb-2" placeholder="Tìm nhanh theo tên tác giả…" autocomplete="off" />
+                                    <div id="authorDropdownList" class="list-group list-group-flush" style="max-height: 220px; overflow-y: auto;">
+                                        @foreach (var a in allAuthors)
+                                        {
+                                            <button type="button"
+                                                    class="list-group-item list-group-item-action py-1 px-2 small picker-option"
+                                                    data-id="@a.AuthorId"
+                                                    data-name="@a.AuthorName">
+                                                @a.AuthorName
+                                            </button>
+                                        }
+                                    </div>
+                                    <div id="authorDropdownEmpty" class="small text-muted text-center py-2" style="display: none;">Không có tác giả phù hợp</div>
+                                </div>
+                            </div>
+
+                            <!-- Thêm nhanh tác giả -->
+                            <div class="col-md-5">
+                                <div class="input-group">
+                                    <input type="text" id="quickAuthorName" maxlength="200" class="form-control" placeholder="Nhập tên tác giả mới…" />
+                                    <button type="button" id="btnQuickAddAuthor" class="btn btn-outline-success">
+                                        <i class="bi bi-plus-lg"></i> Thêm nhanh
+                                    </button>
+                                </div>
+                                <div id="quickAuthorFeedback" class="small mt-1"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PHÂN LOẠI SÁCH (Dropdown tìm kiếm + Vùng tags đã chọn) -->
+                    <div class="border rounded p-3 mb-4 bg-light bg-opacity-50">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h2 class="h6 fw-bold mb-0">Phân loại sách (<span id="selectedCategoriesCount">@selectedCategories.Count</span>)</h2>
+                        </div>
+                        <div id="categoryIdsContainer"></div>
+                        <span asp-validation-for="CategoryIds" class="text-danger small d-block mb-2"></span>
+
+                        <!-- Vùng chứa phân loại đã thêm -->
+                        <div id="selectedCategoriesZone" class="d-flex flex-wrap gap-2 p-2 bg-white border rounded mb-3" style="min-height: 44px;"></div>
+
+                        <div class="position-relative" id="categoryPickerWrap">
+                            <button type="button" id="categoryPickerToggle" class="form-select academic-form-control text-start d-flex justify-content-between align-items-center">
+                                <span class="text-muted">Ấn để chọn phân loại từ danh sách…</span>
+                            </button>
+                            <div id="categoryDropdown" class="dropdown-menu w-100 p-2 shadow-sm" style="display: none; position: absolute; z-index: 1050;">
+                                <input type="text" id="categorySearchInput" class="form-control form-control-sm mb-2" placeholder="Tìm nhanh theo tên phân loại…" autocomplete="off" />
+                                <div id="categoryDropdownList" class="list-group list-group-flush" style="max-height: 220px; overflow-y: auto;">
+                                    @foreach (var c in allCategories)
+                                    {
+                                        <button type="button"
+                                                class="list-group-item list-group-item-action py-1 px-2 small picker-option"
+                                                data-id="@c.CategoryId"
+                                                data-name="@c.CategoryName">
+                                            @c.CategoryName
+                                        </button>
+                                    }
+                                </div>
+                                <div id="categoryDropdownEmpty" class="small text-muted text-center py-2" style="display: none;">Không có phân loại phù hợp</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="small text-muted">Trạng thái sử dụng được quản lý bằng chức năng Kích hoạt/Ngừng sử dụng hoặc Xóa mềm trên danh sách.</p>
+
                     <div class="d-flex align-items-center justify-content-end gap-2 pt-3 border-top">
                         <a asp-action="Index" class="btn-academic-secondary">Hủy bỏ</a>
                         <button type="submit" class="btn-academic-primary">
@@ -104,3 +226,227 @@
     </div>
 </div>
 
+@section Scripts {
+    <script>
+        (function () {
+            function setupSearchableTagPicker(opts) {
+                const wrap = document.getElementById(opts.wrapId);
+                const toggleBtn = document.getElementById(opts.toggleId);
+                const dropdown = document.getElementById(opts.dropdownId);
+                const searchInput = document.getElementById(opts.searchId);
+                const listEl = document.getElementById(opts.listId);
+                const emptyEl = document.getElementById(opts.emptyId);
+                const zoneEl = document.getElementById(opts.zoneId);
+                const hiddenContainer = document.getElementById(opts.hiddenContainerId);
+                const countEl = document.getElementById(opts.countId);
+
+                const selected = new Map();
+                opts.initialItems.forEach(item => selected.set(String(item.id), item.name));
+
+                function render() {
+                    zoneEl.innerHTML = '';
+                    hiddenContainer.innerHTML = '';
+
+                    if (selected.size === 0) {
+                        const emptyHint = document.createElement('span');
+                        emptyHint.className = 'text-muted small align-self-center px-1';
+                        emptyHint.textContent = opts.emptyText;
+                        zoneEl.appendChild(emptyHint);
+                    } else {
+                        selected.forEach((name, id) => {
+                            const chip = document.createElement('span');
+                            chip.className = 'badge bg-primary-subtle text-primary-emphasis border border-primary-subtle d-inline-flex align-items-center gap-2 px-2 py-1 fw-normal fs-6';
+                            chip.style.fontSize = '0.875rem';
+                            chip.textContent = name;
+
+                            const closeBtn = document.createElement('button');
+                            closeBtn.type = 'button';
+                            closeBtn.className = 'btn-close';
+                            closeBtn.style.fontSize = '0.55rem';
+                            closeBtn.setAttribute('aria-label', 'Xóa ' + name);
+                            closeBtn.addEventListener('click', () => {
+                                selected.delete(id);
+                                render();
+                            });
+
+                            chip.appendChild(closeBtn);
+                            zoneEl.appendChild(chip);
+
+                            const input = document.createElement('input');
+                            input.type = 'hidden';
+                            input.name = opts.fieldName;
+                            input.value = id;
+                            hiddenContainer.appendChild(input);
+                        });
+                    }
+
+                    countEl.textContent = selected.size;
+                    filterDropdown();
+                }
+
+                function filterDropdown() {
+                    const q = (searchInput.value || '').trim().toLowerCase();
+                    let visibleCount = 0;
+                    Array.from(listEl.querySelectorAll('.picker-option')).forEach(btn => {
+                        const id = btn.dataset.id;
+                        const name = (btn.dataset.name || '').toLowerCase();
+                        const isSelected = selected.has(id);
+                        const match = !isSelected && (!q || name.includes(q));
+                        btn.style.display = match ? '' : 'none';
+                        if (match) visibleCount++;
+                    });
+                    emptyEl.style.display = visibleCount === 0 ? '' : 'none';
+                }
+
+                function bindOption(btn) {
+                    btn.addEventListener('click', () => {
+                        selected.set(btn.dataset.id, btn.dataset.name);
+                        render();
+                        searchInput.focus();
+                    });
+                }
+
+                Array.from(listEl.querySelectorAll('.picker-option')).forEach(bindOption);
+
+                toggleBtn.addEventListener('click', () => {
+                    const isOpen = dropdown.style.display === 'block';
+                    dropdown.style.display = isOpen ? 'none' : 'block';
+                    if (!isOpen) {
+                        filterDropdown();
+                        searchInput.focus();
+                    }
+                });
+
+                searchInput.addEventListener('input', filterDropdown);
+
+                document.addEventListener('click', (e) => {
+                    if (!wrap.contains(e.target)) {
+                        dropdown.style.display = 'none';
+                    }
+                });
+
+                render();
+
+                return {
+                    addItem(id, name) {
+                        const key = String(id);
+                        if (!listEl.querySelector(`.picker-option[data-id="${key}"]`)) {
+                            const btn = document.createElement('button');
+                            btn.type = 'button';
+                            btn.className = 'list-group-item list-group-item-action py-1 px-2 small picker-option';
+                            btn.dataset.id = key;
+                            btn.dataset.name = name;
+                            btn.textContent = name;
+                            bindOption(btn);
+                            listEl.appendChild(btn);
+                        }
+                        selected.set(key, name);
+                        render();
+                    }
+                };
+            }
+
+            const authorPicker = setupSearchableTagPicker({
+                wrapId: 'authorPickerWrap',
+                toggleId: 'authorPickerToggle',
+                dropdownId: 'authorDropdown',
+                searchId: 'authorSearchInput',
+                listId: 'authorDropdownList',
+                emptyId: 'authorDropdownEmpty',
+                zoneId: 'selectedAuthorsZone',
+                hiddenContainerId: 'authorIdsContainer',
+                countId: 'selectedAuthorsCount',
+                fieldName: 'AuthorIds',
+                emptyText: 'Chưa chọn tác giả nào',
+                initialItems: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(selectedAuthors.Select(a => new { id = a.AuthorId, name = a.AuthorName })))
+            });
+
+            setupSearchableTagPicker({
+                wrapId: 'categoryPickerWrap',
+                toggleId: 'categoryPickerToggle',
+                dropdownId: 'categoryDropdown',
+                searchId: 'categorySearchInput',
+                listId: 'categoryDropdownList',
+                emptyId: 'categoryDropdownEmpty',
+                zoneId: 'selectedCategoriesZone',
+                hiddenContainerId: 'categoryIdsContainer',
+                countId: 'selectedCategoriesCount',
+                fieldName: 'CategoryIds',
+                emptyText: 'Chưa chọn phân loại nào',
+                initialItems: @Html.Raw(System.Text.Json.JsonSerializer.Serialize(selectedCategories.Select(c => new { id = c.CategoryId, name = c.CategoryName })))
+            });
+
+            const quickInput = document.getElementById('quickAuthorName');
+            const quickBtn = document.getElementById('btnQuickAddAuthor');
+            const quickFeedback = document.getElementById('quickAuthorFeedback');
+            const tokenInput = document.querySelector('#bookEditForm input[name="__RequestVerificationToken"]');
+
+            async function quickAddAuthor() {
+                const name = (quickInput.value || '').trim();
+                if (!name) {
+                    quickFeedback.className = 'small mt-1 text-danger';
+                    quickFeedback.textContent = 'Vui lòng nhập tên tác giả.';
+                    quickInput.focus();
+                    return;
+                }
+                quickBtn.disabled = true;
+                quickFeedback.className = 'small mt-1 text-muted';
+                quickFeedback.textContent = 'Đang thêm tác giả...';
+                try {
+                    const body = new URLSearchParams();
+                    body.append('authorName', name);
+                    if (tokenInput) body.append('__RequestVerificationToken', tokenInput.value);
+                    const res = await fetch('@Url.Action("QuickAddAuthor", "Book")', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' },
+                        body: body.toString()
+                    });
+                    const data = await res.json();
+                    if (!res.ok || !data.success) {
+                        quickFeedback.className = 'small mt-1 text-danger';
+                        quickFeedback.textContent = (data && data.message) || 'Không thể thêm tác giả.';
+                        return;
+                    }
+                    authorPicker.addItem(data.authorId, data.authorName);
+                    quickInput.value = '';
+                    quickFeedback.className = 'small mt-1 text-success';
+                    quickFeedback.textContent = 'Đã thêm và gán tác giả "' + data.authorName + '" cho sách.';
+                } catch {
+                    quickFeedback.className = 'small mt-1 text-danger';
+                    quickFeedback.textContent = 'Lỗi kết nối khi thêm tác giả.';
+                } finally {
+                    quickBtn.disabled = false;
+                }
+            }
+
+            quickBtn.addEventListener('click', quickAddAuthor);
+            quickInput.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    quickAddAuthor();
+                }
+            });
+
+            const coverInput = document.getElementById('coverImageFile');
+            const coverImg = document.getElementById('coverPreviewImg');
+            const coverEmpty = document.getElementById('coverPreviewEmpty');
+            const removeCoverChk = document.getElementById('removeCoverImage');
+
+            if (coverInput && coverImg && coverEmpty) {
+                coverInput.addEventListener('change', function () {
+                    const file = this.files && this.files[0];
+                    if (file) {
+                        const reader = new FileReader();
+                        reader.onload = function (ev) {
+                            coverImg.src = ev.target.result;
+                            coverImg.style.display = '';
+                            coverEmpty.style.display = 'none';
+                        };
+                        reader.readAsDataURL(file);
+                        if (removeCoverChk) removeCoverChk.checked = false;
+                    }
+                });
+            }
+        })();
+    </script>
+}

@@ -37,10 +37,8 @@ D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\staticwebasset
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\staticwebassets.build.endpoints.json
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\SLib23T1.5BEBBE17.Up2Date
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\SLib23T1080004.WebApp.dll
-D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\refint\SLib23T1080004.WebApp.dll
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\SLib23T1080004.WebApp.pdb
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\SLib23T1080004.WebApp.genruntimeconfig.cache
-D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\ref\SLib23T1080004.WebApp.dll
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\bin\Debug\net8.0\amd64\Microsoft.VC90.CRT\Microsoft.VC90.CRT.manifest
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\bin\Debug\net8.0\amd64\Microsoft.VC90.CRT\msvcr90.dll
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\bin\Debug\net8.0\amd64\sqlceca40.dll
@@ -147,3 +145,5 @@ D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\bin\Debug\net8.0\runtimes\win-x
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\bin\Debug\net8.0\runtimes\win-x86\native\sqlceme40.dll
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\bin\Debug\net8.0\runtimes\win-x86\native\sqlceqp40.dll
 D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\bin\Debug\net8.0\runtimes\win-x86\native\sqlcese40.dll
+D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\refint\SLib23T1080004.WebApp.dll
+D:\NAM4\Web\SLib23T1080004\SLib23T1080004.WebApp\obj\Debug\net8.0\ref\SLib23T1080004.WebApp.dll

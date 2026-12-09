@@ -1,0 +1,16 @@
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\bin\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.deps.json
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\bin\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.dll
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\bin\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.pdb
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\bin\AuthRoleCheck\net8.0\Slib23T1080004.Models.dll
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\bin\AuthRoleCheck\net8.0\Slib23T1080004.Models.pdb
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.csproj.AssemblyReference.cache
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.AssemblyInfoInputs.cache
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.AssemblyInfo.cs
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.csproj.CoreCompileInputs.cache
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.sourcelink.json
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1.F539EF8D.Up2Date
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.dll
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\SLib23T1080004.DataLayer.Interfaces.pdb
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\refint\SLib23T1080004.DataLayer.Interfaces.dll
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.DataLayer.Interfaces\obj\AuthRoleCheck\net8.0\ref\SLib23T1080004.DataLayer.Interfaces.dll

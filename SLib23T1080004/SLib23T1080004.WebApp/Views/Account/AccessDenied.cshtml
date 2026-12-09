@@ -1,0 +1,15 @@
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head><meta charset="utf-8" /><title>Không có quyền truy cập</title></head>
+<body>
+    <h1>Không có quyền truy cập</h1>
+    <p>Các chức năng hiện tại chỉ dành cho nhân viên (Role = 0).</p>
+    <a asp-controller="Home" asp-action="Index">Về trang chủ</a>
+    <form asp-controller="Account" asp-action="Logout" method="post">
+        <button type="submit">Đăng xuất</button>
+    </form>
+</body>
+</html>

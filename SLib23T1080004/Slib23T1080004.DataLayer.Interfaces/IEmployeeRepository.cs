@@ -3,6 +3,7 @@ using SLib23T1080004.Models.Entities;
 namespace SLib23T1080004.DataLayer.Interfaces;
 public interface IEmployeeRepository
 {
+    Task<Employee?> FindByEmailAsync(string email);
     Task<int> CountAsync(string? keyword, bool? isWorking);
     Task<IEnumerable<EmployeeDTO>> SearchAsync(string? keyword, bool? isWorking, int page, int pageSize);
     Task<EmployeeDTO?> GetAsync(int id);

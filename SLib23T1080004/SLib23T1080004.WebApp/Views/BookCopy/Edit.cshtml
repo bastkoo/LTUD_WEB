@@ -1,0 +1,89 @@
+@model SLib23T1080004.Models.Entities.BookCopy
+@using SLib23T1080004.Models.DTOs
+
+@{
+    var book = ViewBag.Book as BookDTO;
+    ViewData["Title"] = $"Chỉnh sửa bản sao - {book?.Title}";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div>
+                    <h1 class="academic-card-title mb-0">Chỉnh sửa bản sao <span class="code-tag">#@Model.BookCopyId</span></h1>
+                    <div class="small text-muted">Đầu sách: <strong>@book?.Title</strong></div>
+                </div>
+                <a asp-action="Index" asp-route-bookId="@Model.BookId" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách bản sao</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <form asp-action="Edit" asp-route-id="@Model.BookCopyId" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="BookCopyId" />
+                    <input type="hidden" asp-for="BookId" />
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="Barcode" class="academic-form-label">Mã vạch (Barcode) <span class="text-danger">*</span></label>
+                            <input asp-for="Barcode" maxlength="50" class="academic-form-control" required />
+                            <span asp-validation-for="Barcode" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="LocationId" class="academic-form-label">Vị trí lưu trữ</label>
+                            <select asp-for="LocationId" asp-items="ViewBag.Locations" class="form-select academic-form-control">
+                                <option value="">-- Chọn vị trí (không bắt buộc) --</option>
+                            </select>
+                            <span asp-validation-for="LocationId" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="AcquisitionDate" class="academic-form-label">Ngày nhập kho</label>
+                            <input asp-for="AcquisitionDate" type="date" class="academic-form-control" />
+                            <span asp-validation-for="AcquisitionDate" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="AcquisitionPrice" class="academic-form-label">Giá nhập (VNĐ)</label>
+                            <input asp-for="AcquisitionPrice" type="number" min="0" step="1000" class="academic-form-control" />
+                            <span asp-validation-for="AcquisitionPrice" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="CopyCondition" class="academic-form-label">Tình trạng</label>
+                            <select asp-for="CopyCondition" asp-items="ViewBag.Conditions" class="form-select academic-form-control"></select>
+                            <span asp-validation-for="CopyCondition" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="CopyStatus" class="academic-form-label">Trạng thái lưu thông</label>
+                            <select asp-for="CopyStatus" asp-items="ViewBag.Statuses" class="form-select academic-form-control"></select>
+                            <span asp-validation-for="CopyStatus" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="Notes" class="academic-form-label">Ghi chú</label>
+                        <textarea asp-for="Notes" maxlength="1000" rows="2" class="academic-form-control"></textarea>
+                        <span asp-validation-for="Notes" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" asp-route-bookId="@Model.BookId" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Cập nhật bản sao</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

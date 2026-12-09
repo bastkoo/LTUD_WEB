@@ -33,7 +33,7 @@ public class MemberService
         MemberStatus = "Active", Gender = "Male"
     };
 
-    public async Task<MemberSearchResult> SearchAsync(string? name = null, int? memberTypeId = null,
+    public async Task<MemberSearchResultDTO> SearchAsync(string? name = null, int? memberTypeId = null,
         string? status = null, int page = 1, int pageSize = 10)
     {
         name = Clean(name);
@@ -46,7 +46,7 @@ public class MemberService
         var totalPages = Math.Max(1, (int)Math.Ceiling(count / (double)pageSize));
         page = Math.Clamp(page, 1, totalPages);
         var items = await _memberRepository.SearchAsync(name, memberTypeId, status, page, pageSize);
-        return new MemberSearchResult { Items = items.ToList(), TotalCount = count, Page = page, PageSize = pageSize };
+        return new MemberSearchResultDTO { Items = items.ToList(), TotalCount = count, Page = page, PageSize = pageSize };
     }
 
     public async Task<MemberDTO?> GetAsync(int id)

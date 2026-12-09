@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CatalogValidationChecks")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38d700f5b02fa08adc6514a39c15bbbbe34b2d73")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cf9c65d2a5790af52b6381b3577a76b67363799a")]
 [assembly: System.Reflection.AssemblyProductAttribute("CatalogValidationChecks")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CatalogValidationChecks")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

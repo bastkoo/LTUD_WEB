@@ -7,6 +7,12 @@ D:\NAM4\Web\SLib23T1080004\Slib23T1080004.Models\obj\Release\net8.0\Slib23T10800
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.Models\obj\Release\net8.0\Slib23T1080004.Models.csproj.CoreCompileInputs.cache
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.Models\obj\Release\net8.0\Slib23T1080004.Models.sourcelink.json
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.Models\obj\Release\net8.0\Slib23T1080004.Models.dll
-D:\NAM4\Web\SLib23T1080004\Slib23T1080004.Models\obj\Release\net8.0\refint\Slib23T1080004.Models.dll
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.Models\obj\Release\net8.0\Slib23T1080004.Models.pdb
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.Models\obj\Release\net8.0\refint\Slib23T1080004.Models.dll
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.Models\obj\Release\net8.0\ref\Slib23T1080004.Models.dll
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\testout\Slib23T1080004.Models.deps.json
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\testout\Slib23T1080004.Models.dll
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\testout\Slib23T1080004.Models.pdb
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\webapp_out\Slib23T1080004.Models.deps.json
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\webapp_out\Slib23T1080004.Models.dll
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\webapp_out\Slib23T1080004.Models.pdb

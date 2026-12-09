@@ -3,7 +3,7 @@ using SLib23T1080004.Models.Entities;
 namespace SLib23T1080004.WebApp.Models;
 public class BookIndexViewModel
 {
-    public BookSearchFilter Filter { get; set; } = new();
+    public BookSearchFilterDTO Filter { get; set; } = new();
     public PagedResult<BookDTO> Result { get; set; } = new();
     public IEnumerable<Publisher> Publishers { get; set; } = Array.Empty<Publisher>();
     public IEnumerable<Language> Languages { get; set; } = Array.Empty<Language>();

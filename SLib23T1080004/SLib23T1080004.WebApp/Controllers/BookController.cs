@@ -6,7 +6,7 @@ using SLib23T1080004.Models.DTOs;
 using SLib23T1080004.WebApp.Models;
 using System.ComponentModel.DataAnnotations;
 namespace SLib23T1080004.WebApp.Controllers;
-[Authorize]
+[Authorize(Roles = WebUserRoles.Employee)]
 
 public class BookController : Controller
 {
@@ -24,7 +24,7 @@ public class BookController : Controller
         _authors = authors;
         _categories = categories;
     }
-    public async Task<IActionResult> Index([FromQuery] BookSearchFilter filter)
+    public async Task<IActionResult> Index([FromQuery] BookSearchFilterDTO filter)
     {
         var model = new BookIndexViewModel { Filter = filter };
         try
@@ -45,7 +45,13 @@ public class BookController : Controller
         if (id <= 0)
             return NotFound();
         var book = await _books.GetAsync(id);
-        return book == null ? NotFound() : View(book);
+        if (book == null)
+            return NotFound();
+        var copyService = HttpContext.RequestServices.GetService<BookCopyService>();
+        ViewBag.Copies = copyService != null
+            ? (await copyService.ListByBookAsync(id)).ToList()
+            : new List<BookCopyDTO>();
+        return View(book);
     }
     public async Task<IActionResult> Create()
     {
@@ -53,13 +59,23 @@ public class BookController : Controller
         return View(new BookDTO { IsActive = true, PublicationYear = (short)DateTime.Today.Year });
     }
     [HttpPost, ValidateAntiForgeryToken]
-    public async Task<IActionResult> Create([Bind(Fields)] BookDTO book)
+    public async Task<IActionResult> Create([Bind(Fields)] BookDTO book, string? submitAction = null)
     {
         ValidateInput(book);
         if (ModelState.IsValid)
             try
             {
-                await _books.AddAsync(book);
+                var id = await _books.AddAsync(book);
+                if (string.Equals(submitAction, "save_new", StringComparison.OrdinalIgnoreCase))
+                {
+                    TempData["SuccessMessage"] = "Thêm đầu sách thành công! Tiếp tục nhập đầu sách mới.";
+                    return RedirectToAction(nameof(Create));
+                }
+                if (string.Equals(submitAction, "save_edit", StringComparison.OrdinalIgnoreCase))
+                {
+                    TempData["SuccessMessage"] = "Thêm đầu sách thành công! Tiếp tục cập nhật thông tin chi tiết.";
+                    return RedirectToAction(nameof(Edit), new { id });
+                }
                 TempData["SuccessMessage"] = "Thêm đầu sách thành công!";
                 return RedirectToAction(nameof(Index));
             }
@@ -78,12 +94,46 @@ public class BookController : Controller
         return View(book);
     }
     [HttpPost, ValidateAntiForgeryToken]
-    public async Task<IActionResult> Edit(int id, [Bind("BookId," + Fields)] BookDTO book)
+    public async Task<IActionResult> Edit(int id, [Bind("BookId," + Fields)] BookDTO book, IFormFile? coverImageFile = null, bool removeCoverImage = false)
     {
         if (id <= 0 || id != book.BookId)
             return BadRequest();
-        if (await _books.GetAsync(id) == null)
+        var saved = await _books.GetAsync(id);
+        if (saved == null)
             return NotFound();
+
+        if (coverImageFile != null && coverImageFile.Length > 0)
+        {
+            var ext = Path.GetExtension(coverImageFile.FileName).ToLowerInvariant();
+            var allowedExts = new[] { ".jpg", ".jpeg", ".png", ".webp", ".gif" };
+            if (!allowedExts.Contains(ext))
+                ModelState.AddModelError(nameof(BookDTO.CoverImagePath), "Chỉ hỗ trợ ảnh định dạng .jpg, .jpeg, .png, .webp hoặc .gif.");
+            else if (coverImageFile.Length > 5 * 1024 * 1024)
+                ModelState.AddModelError(nameof(BookDTO.CoverImagePath), "Dung lượng ảnh bìa tối đa 5 MB.");
+            else
+            {
+                var env = HttpContext.RequestServices.GetService<IWebHostEnvironment>();
+                var webRoot = !string.IsNullOrWhiteSpace(env?.WebRootPath)
+                    ? env.WebRootPath
+                    : Path.Combine(Directory.GetCurrentDirectory(), "wwwroot");
+                var uploadDir = Path.Combine(webRoot, "uploads", "books");
+                Directory.CreateDirectory(uploadDir);
+                var fileName = $"{Guid.NewGuid():N}{ext}";
+                var filePath = Path.Combine(uploadDir, fileName);
+                await using (var stream = new FileStream(filePath, FileMode.Create))
+                    await coverImageFile.CopyToAsync(stream);
+                book.CoverImagePath = $"/uploads/books/{fileName}";
+            }
+        }
+        else if (removeCoverImage)
+        {
+            book.CoverImagePath = null;
+        }
+        else if (string.IsNullOrWhiteSpace(book.CoverImagePath))
+        {
+            book.CoverImagePath = saved.CoverImagePath;
+        }
+
         ValidateInput(book);
         if (ModelState.IsValid)
             try
@@ -135,11 +185,31 @@ public class BookController : Controller
             return BadRequest();
         try
         {
-            await _books.DeleteAsync(id);
-            TempData["SuccessMessage"] = "Xóa đầu sách thành công!";
+            await _books.SetActiveAsync(id, false);
+            TempData["SuccessMessage"] = "Đã xóa mềm đầu sách (ngừng sử dụng)!";
         }
         catch (Exception ex) { TempData["ErrorMessage"] = Friendly(ex); }
         return RedirectToAction(nameof(Index));
+    }
+    [HttpPost, ValidateAntiForgeryToken]
+    public async Task<IActionResult> QuickAddAuthor([FromForm] string? authorName)
+    {
+        var name = authorName?.Trim() ?? string.Empty;
+        if (string.IsNullOrWhiteSpace(name))
+            return BadRequest(new { success = false, message = "Vui lòng nhập tên tác giả." });
+        try
+        {
+            var id = await _authors.AddAsync(new SLib23T1080004.Models.Entities.Author
+            {
+                AuthorName = name,
+                IsActive = true
+            });
+            return Json(new { success = true, authorId = id, authorName = name });
+        }
+        catch (Exception ex)
+        {
+            return BadRequest(new { success = false, message = Friendly(ex) });
+        }
     }
     private void ValidateInput(BookDTO book)
     {
@@ -158,10 +228,14 @@ public class BookController : Controller
     private static string Friendly(Exception ex) => ex is InvalidOperationException or ValidationException ? ex.Message : "Không thể thực hiện thao tác. Vui lòng thử lại.";
     private async Task PrepareForm(BookDTO? book = null)
     {
+        var authors = (await _authors.ListAsync()).OrderBy(a => a.AuthorName).ToList();
+        var categories = (await _categories.ListAsync()).OrderBy(c => c.CategoryName).ToList();
         ViewBag.Publishers = new SelectList(await _publishers.ListAsync(), "PublisherId", "PublisherName", book?.PublisherId);
         ViewBag.Languages = new SelectList(await _languages.ListAsync(), "LanguageId", "LanguageName", book?.LanguageId);
-        ViewBag.Authors = new MultiSelectList(await _authors.ListAsync(), "AuthorId", "AuthorName", book?.AuthorIds);
-        ViewBag.Categories = new MultiSelectList(await _categories.ListAsync(), "CategoryId", "CategoryName", book?.CategoryIds);
+        ViewBag.Authors = new MultiSelectList(authors, "AuthorId", "AuthorName", book?.AuthorIds);
+        ViewBag.Categories = new MultiSelectList(categories, "CategoryId", "CategoryName", book?.CategoryIds);
+        ViewBag.AllAuthors = authors;
+        ViewBag.AllCategories = categories;
         if (book?.BookId > 0)
         {
             var saved = await _books.GetAsync(book.BookId);

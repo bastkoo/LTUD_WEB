@@ -19,12 +19,13 @@ public class BookRepository : IBookRepository
          FROM dbo.BookCategories bc JOIN dbo.Categories c ON c.CategoryId=bc.CategoryId WHERE bc.BookId=b.BookId) AS CategoryNames,
         (SELECT COUNT(1) FROM dbo.BookCopies cp WHERE cp.BookId=b.BookId) AS CopyCount,
         (SELECT COUNT(1) FROM dbo.BookCopies cp WHERE cp.BookId=b.BookId AND cp.CopyStatus='Available') AS AvailableCopyCount ";
-    private const string FilterSql = @" WHERE (@Keyword IS NULL OR b.Title LIKE @Keyword ESCAPE '~' OR b.ISBN LIKE @Keyword ESCAPE '~')
+    private const string FilterSql = @" WHERE (@Keyword IS NULL OR b.Title LIKE @Keyword ESCAPE '~' OR b.Subtitle LIKE @Keyword ESCAPE '~' OR b.ISBN LIKE @Keyword ESCAPE '~'
+            OR EXISTS(SELECT 1 FROM dbo.BookAuthors ba JOIN dbo.Authors a ON a.AuthorId=ba.AuthorId WHERE ba.BookId=b.BookId AND a.AuthorName LIKE @Keyword ESCAPE '~'))
         AND (@PublisherId IS NULL OR b.PublisherId=@PublisherId) AND (@LanguageId IS NULL OR b.LanguageId=@LanguageId)
         AND (@IsActive IS NULL OR b.IsActive=@IsActive)
         AND (@AuthorId IS NULL OR EXISTS(SELECT 1 FROM dbo.BookAuthors ba WHERE ba.BookId=b.BookId AND ba.AuthorId=@AuthorId))
         AND (@CategoryId IS NULL OR EXISTS(SELECT 1 FROM dbo.BookCategories bc WHERE bc.BookId=b.BookId AND bc.CategoryId=@CategoryId)) ";
-    private static object Parameters(BookSearchFilter f) => new
+    private static object Parameters(BookSearchFilterDTO f) => new
     {
         Keyword = string.IsNullOrWhiteSpace(f.Keyword) ? null : "%" + f.Keyword.Replace("~", "~~").Replace("%", "~%").Replace("_", "~_").Replace("[", "~[") + "%",
         f.PublisherId,
@@ -35,12 +36,12 @@ public class BookRepository : IBookRepository
         f.PageSize,
         Offset = ((long)f.Page - 1) * f.PageSize
     };
-    public async Task<int> CountAsync(BookSearchFilter f)
+    public async Task<int> CountAsync(BookSearchFilterDTO f)
     {
         using var db = _dbHelper.GetConnection();
         return await db.ExecuteScalarAsync<int>("SELECT COUNT(1)" + FromSql + FilterSql, Parameters(f));
     }
-    public async Task<IEnumerable<BookDTO>> SearchAsync(BookSearchFilter f)
+    public async Task<IEnumerable<BookDTO>> SearchAsync(BookSearchFilterDTO f)
     {
         using var db = _dbHelper.GetConnection();
         return await db.QueryAsync<BookDTO>(SelectSql + FromSql + FilterSql + " ORDER BY b.BookId DESC OFFSET @Offset ROWS FETCH NEXT @PageSize ROWS ONLY", Parameters(f));

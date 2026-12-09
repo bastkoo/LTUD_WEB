@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace SLib23T1080004.WebApp.Controllers
 {
-    [Authorize]
+    [Authorize(Roles = WebUserRoles.Employee)]
 
     public class CategoriesController : Controller
     {

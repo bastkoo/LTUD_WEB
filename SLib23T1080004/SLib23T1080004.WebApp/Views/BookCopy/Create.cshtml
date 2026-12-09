@@ -1,0 +1,192 @@
+@model SLib23T1080004.Models.Entities.BookCopy
+@using SLib23T1080004.Models.DTOs
+
+@{
+    var book = ViewBag.Book as BookDTO;
+    ViewData["Title"] = $"Thêm bản sao - {book?.Title}";
+    int quantity = ViewBag.Quantity is int q && q > 0 ? q : 1;
+    var rawBarcode = Model.Barcode ?? "BC0000001";
+    var bcMatch = System.Text.RegularExpressions.Regex.Match(rawBarcode, @"^([A-Za-z]*?)(\d+)$");
+    var initialPrefix = bcMatch.Success && !string.IsNullOrEmpty(bcMatch.Groups[1].Value) ? bcMatch.Groups[1].Value.ToUpperInvariant() : "BC";
+    var initialNumber = bcMatch.Success ? bcMatch.Groups[2].Value : "0000001";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="academic-card">
+            <div class="academic-card-header">
+                <div>
+                    <h1 class="academic-card-title mb-0">Thêm bản sao mới (Đơn lẻ hoặc Theo lô)</h1>
+                    <div class="small text-muted">Đầu sách: <strong>@book?.Title</strong></div>
+                </div>
+                <a asp-action="Index" asp-route-bookId="@Model.BookId" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách bản sao</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <form asp-action="Create" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" asp-for="BookId" />
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-8">
+                            <label for="barcodePrefixInput" class="academic-form-label">Mã vạch bắt đầu <span class="text-danger">*</span></label>
+                            <input type="hidden" asp-for="Barcode" id="barcodeFullInput" />
+                            <div class="input-group">
+                                <input type="text"
+                                       name="barcodePrefix"
+                                       id="barcodePrefixInput"
+                                       value="@initialPrefix"
+                                       maxlength="20"
+                                       class="form-control text-uppercase text-center fw-semibold"
+                                       style="max-width: 110px;"
+                                       placeholder="BC"
+                                       title="Chỉ được sửa tiền tố (để trống mặc định là BC)" />
+                                <input type="text"
+                                       id="barcodeNumberInput"
+                                       value="@initialNumber"
+                                       class="form-control bg-light text-muted"
+                                       readonly
+                                       tabindex="-1"
+                                       title="Phần số tự động tăng, không thể sửa" />
+                            </div>
+                            <span asp-validation-for="Barcode" class="text-danger small"></span>
+                            <div class="small text-muted mt-1">Chỉ nhập tiền tố ở ô bên trái (mặc định <code>BC</code>); phần số bên phải tự động tăng và bị khóa chỉnh sửa.</div>
+                        </div>
+                        <div class="col-md-4">
+                            <label for="quantityInput" class="academic-form-label">Số lượng bản sao <span class="text-danger">*</span></label>
+                            <input type="number" name="quantity" id="quantityInput" value="@quantity" min="1" max="500" class="academic-form-control" required />
+                            <div id="barcodeRangePreview" class="small text-primary mt-1"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="LocationId" class="academic-form-label">Vị trí lưu trữ</label>
+                        <select asp-for="LocationId" asp-items="ViewBag.Locations" class="form-select academic-form-control">
+                            <option value="">-- Chọn vị trí lưu trữ (không bắt buộc) --</option>
+                        </select>
+                        <span asp-validation-for="LocationId" class="text-danger small"></span>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="AcquisitionDate" class="academic-form-label">Ngày nhập kho</label>
+                            <input asp-for="AcquisitionDate" type="date" class="academic-form-control" />
+                            <span asp-validation-for="AcquisitionDate" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="AcquisitionPrice" class="academic-form-label">Giá nhập (VNĐ)</label>
+                            <input asp-for="AcquisitionPrice" type="number" min="0" step="1000" class="academic-form-control" placeholder="120000" />
+                            <span asp-validation-for="AcquisitionPrice" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="CopyCondition" class="academic-form-label">Tình trạng</label>
+                            <select asp-for="CopyCondition" asp-items="ViewBag.Conditions" class="form-select academic-form-control"></select>
+                            <span asp-validation-for="CopyCondition" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="CopyStatus" class="academic-form-label">Trạng thái lưu thông</label>
+                            <select asp-for="CopyStatus" asp-items="ViewBag.Statuses" class="form-select academic-form-control"></select>
+                            <span asp-validation-for="CopyStatus" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="Notes" class="academic-form-label">Ghi chú</label>
+                        <textarea asp-for="Notes" maxlength="1000" rows="2" class="academic-form-control"></textarea>
+                        <span asp-validation-for="Notes" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" asp-route-bookId="@Model.BookId" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Lưu bản sao</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        (function () {
+            const prefixInput = document.getElementById('barcodePrefixInput');
+            const numberInput = document.getElementById('barcodeNumberInput');
+            const fullInput = document.getElementById('barcodeFullInput');
+            const qtyInput = document.getElementById('quantityInput');
+            const preview = document.getElementById('barcodeRangePreview');
+            let prefixTimer = null;
+
+            function getEffectivePrefix() {
+                const raw = (prefixInput.value || '').replace(/[^a-zA-Z]/g, '').toUpperCase();
+                return raw || 'BC';
+            }
+
+            function syncFullAndPreview() {
+                const prefix = getEffectivePrefix();
+                const digits = (numberInput.value || '').replace(/\D/g, '');
+                if (numberInput.value !== digits) numberInput.value = digits;
+
+                fullInput.value = prefix + digits;
+
+                const qty = parseInt(qtyInput.value, 10) || 1;
+                if (!digits || qty < 1) {
+                    preview.textContent = '';
+                    return;
+                }
+                const width = Math.max(7, digits.length);
+                const start = parseInt(digits, 10);
+                const end = start + qty - 1;
+                const startCode = prefix + String(start).padStart(width, '0');
+                const endCode = prefix + String(end).padStart(width, '0');
+                preview.textContent = qty === 1
+                    ? 'Tạo 1 bản sao: ' + startCode
+                    : `Tạo ${qty} bản sao: ${startCode} → ${endCode}`;
+            }
+
+            async function fetchNextByPrefix() {
+                const clean = (prefixInput.value || '').replace(/[^a-zA-Z]/g, '').toUpperCase();
+                prefixInput.value = clean;
+                const effective = clean || 'BC';
+                try {
+                    const res = await fetch('@Url.Action("NextBarcode", "BookCopy")?prefix=' + encodeURIComponent(effective));
+                    if (!res.ok) return;
+                    const data = await res.json();
+                    if (data && data.nextBarcode) {
+                        const m = data.nextBarcode.match(/^[A-Z]+(\d+)$/i);
+                        if (m) {
+                            numberInput.value = m[1];
+                        }
+                        syncFullAndPreview();
+                    }
+                } catch { }
+            }
+
+            prefixInput.addEventListener('input', function () {
+                clearTimeout(prefixTimer);
+                syncFullAndPreview();
+                prefixTimer = setTimeout(fetchNextByPrefix, 220);
+            });
+
+            prefixInput.addEventListener('blur', function () {
+                if (!prefixInput.value.trim()) {
+                    prefixInput.value = 'BC';
+                    fetchNextByPrefix();
+                }
+            });
+
+            numberInput.addEventListener('input', syncFullAndPreview);
+            qtyInput.addEventListener('input', syncFullAndPreview);
+            syncFullAndPreview();
+        })();
+    </script>
+}

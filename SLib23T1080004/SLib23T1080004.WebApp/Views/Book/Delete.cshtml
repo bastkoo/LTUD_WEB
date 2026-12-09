@@ -22,18 +22,18 @@
             <div class="p-4">
                 @if (inUse)
                 {
-                    <div class="alert alert-warning d-flex align-items-center gap-3 mb-4">
-                        <i class="bi bi-shield-lock-fill fs-3 text-warning"></i>
+                    <div class="alert alert-info d-flex align-items-center gap-3 mb-4">
+                        <i class="bi bi-info-circle-fill fs-3 text-info"></i>
                         <div>
-                            <strong>Cảnh báo ràng buộc kho sách:</strong>
-                            Đầu sách này đã có bản sao trong thư viện nên <strong>không thể xóa</strong>. Bạn có thể ngừng sử dụng đầu sách.
+                            <strong>Xóa mềm đầu sách:</strong>
+                            Đầu sách này hiện có bản sao trong thư viện. Khi xác nhận xóa, đầu sách sẽ được chuyển sang trạng thái <strong>Ngừng sử dụng (IsActive = false)</strong> để giữ nguyên lịch sử và bản sao hiện có.
                         </div>
                     </div>
                 }
                 else
                 {
                     <p class="text-slate-700 mb-4">
-                        Bạn có chắc chắn muốn xóa đầu sách dưới đây khỏi cơ sở dữ liệu?
+                        Bạn có chắc chắn muốn xóa mềm đầu sách dưới đây (chuyển trạng thái sang <strong>Ngừng sử dụng</strong>)?
                     </p>
                 }
 
@@ -47,12 +47,9 @@
                     @Html.AntiForgeryToken()
                     <input type="hidden" asp-for="BookId" />
                     <a asp-action="Index" class="btn-academic-secondary">Quay lại danh sách</a>
-                    @if (!inUse)
-                    {
-                        <button type="submit" class="btn btn-danger px-4">
-                            <i class="bi bi-trash me-1"></i> Xóa vĩnh viễn
-                        </button>
-                    }
+                    <button type="submit" class="btn btn-danger px-4">
+                        <i class="bi bi-trash me-1"></i> Xác nhận xóa (Ngừng sử dụng)
+                    </button>
                 </form>
             </div>
         </div>

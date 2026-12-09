@@ -134,7 +134,5 @@ D:\NAM4\Web\SLib23T1080004\tests\BookEmployeeManagementChecks\obj\Debug\net8.0\B
 D:\NAM4\Web\SLib23T1080004\tests\BookEmployeeManagementChecks\obj\Debug\net8.0\BookEmployeeManagementChecks.sourcelink.json
 D:\NAM4\Web\SLib23T1080004\tests\BookEmployeeManagementChecks\obj\Debug\net8.0\BookEmpl.06313470.Up2Date
 D:\NAM4\Web\SLib23T1080004\tests\BookEmployeeManagementChecks\obj\Debug\net8.0\BookEmployeeManagementChecks.dll
-D:\NAM4\Web\SLib23T1080004\tests\BookEmployeeManagementChecks\obj\Debug\net8.0\refint\BookEmployeeManagementChecks.dll
 D:\NAM4\Web\SLib23T1080004\tests\BookEmployeeManagementChecks\obj\Debug\net8.0\BookEmployeeManagementChecks.pdb
 D:\NAM4\Web\SLib23T1080004\tests\BookEmployeeManagementChecks\obj\Debug\net8.0\BookEmployeeManagementChecks.genruntimeconfig.cache
-D:\NAM4\Web\SLib23T1080004\tests\BookEmployeeManagementChecks\obj\Debug\net8.0\ref\BookEmployeeManagementChecks.dll

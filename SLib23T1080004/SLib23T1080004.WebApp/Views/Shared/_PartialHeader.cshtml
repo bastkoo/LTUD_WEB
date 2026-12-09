@@ -1,3 +1,6 @@
+@{
+    var userData = User.GetUserData();
+}
 <!--begin::Header-->
 <nav class="app-header navbar navbar-expand">
     <div class="container-fluid d-flex align-items-center justify-content-between">
@@ -19,18 +22,22 @@
             <li class="nav-item dropdown user-menu">
                 <a href="#" class="nav-link dropdown-toggle d-flex align-items-center gap-2 p-1 pe-2 rounded border border-light-subtle" data-bs-toggle="dropdown">
                     <img src="~/lib/adminlte/assets/img/user2-160x160.jpg" class="rounded-circle" width="30" height="30" alt="Avatar" />
-                    <span class="d-none d-md-inline fw-semibold text-slate-800 fs-7">Nguyễn Quốc Đạt</span>
+                    <span class="d-none d-md-inline fw-semibold text-slate-800 fs-7">@userData?.DisplayName</span>
                     <i class="bi bi-chevron-down text-muted" style="font-size: 0.75rem;"></i>
                 </a>
                 <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 mt-2">
                     <li class="px-3 py-2 border-bottom">
-                        <div class="fw-semibold">Nguyễn Quốc Đạt</div>
-                        <div class="small text-muted">Thủ thư hệ thống</div>
+                        <div class="fw-semibold">@userData?.DisplayName</div>
+                        <div class="small text-muted">@(User.IsInRole(WebUserRoles.Employee) ? "Nhân viên" : "Quản lý") · @userData?.Email</div>
                     </li>
-                    <li><a class="dropdown-item py-2" href="#"><i class="bi bi-person me-2 text-muted"></i> Hồ sơ cá nhân</a></li>
-                    <li><a class="dropdown-item py-2" href="#"><i class="bi bi-key me-2 text-muted"></i> Đổi mật khẩu</a></li>
+                    <li><a class="dropdown-item py-2" asp-controller="Employee" asp-action="Details" asp-route-id="@userData?.UserId"><i class="bi bi-person me-2 text-muted"></i> Hồ sơ cá nhân</a></li>
+                    <li><a class="dropdown-item py-2" asp-controller="Employee" asp-action="ChangePassword" asp-route-id="@userData?.UserId"><i class="bi bi-key me-2 text-muted"></i> Đổi mật khẩu</a></li>
                     <li><hr class="dropdown-divider my-1"></li>
-                    <li><a class="dropdown-item py-2 text-danger" href="#"><i class="bi bi-box-arrow-right me-2"></i> Đăng xuất</a></li>
+                    <li>
+                        <form asp-controller="Account" asp-action="Logout" method="post">
+                            <button type="submit" class="dropdown-item py-2 text-danger"><i class="bi bi-box-arrow-right me-2"></i> Đăng xuất</button>
+                        </form>
+                    </li>
                 </ul>
             </li>
             <!--end::User Menu Dropdown-->

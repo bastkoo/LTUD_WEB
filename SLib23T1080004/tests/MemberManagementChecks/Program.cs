@@ -161,7 +161,21 @@ builder.Services.AddDataProtection().UseEphemeralDataProtectionProvider();
 builder.Services.AddControllersWithViews().AddApplicationPart(typeof(MemberController).Assembly);
 builder.Services.AddSingleton(service);
 builder.Services.AddSingleton(new MemberTypeService(typeRepository));
+builder.Services.AddAuthentication("Cookies").AddCookie();
+builder.Services.AddAuthorization();
 await using var app = builder.Build();
+app.UseAuthentication();
+// Member HTTP checks exercise an authenticated employee; login is covered by BookEmployeeManagementChecks.
+app.Use(async (context, next) =>
+{
+    context.User = new SLib23T1080004.WebApp.WebUserData
+    {
+        UserId = "1", UserName = "employee@example.com", DisplayName = "Nhân viên kiểm thử",
+        Roles = new List<string> { SLib23T1080004.WebApp.WebUserRoles.Employee }
+    }.CreatePrincipal();
+    await next();
+});
+app.UseAuthorization();
 app.MapControllerRoute("default", "{controller=Member}/{action=Index}/{id?}");
 await app.StartAsync();
 try

@@ -9,7 +9,7 @@ public class MemberIndexViewModel
     public int? MemberTypeId { get; set; }
     public string? Status { get; set; }
     public IEnumerable<MemberType> MemberTypes { get; set; } = Array.Empty<MemberType>();
-    public MemberSearchResult Result { get; set; } = new();
+    public MemberSearchResultDTO Result { get; set; } = new();
 }
 
 public class MemberStatusViewModel

@@ -2,8 +2,8 @@ using SLib23T1080004.Models.DTOs;
 namespace SLib23T1080004.DataLayer.Interfaces;
 public interface IBookRepository
 {
-    Task<int> CountAsync(BookSearchFilter filter);
-    Task<IEnumerable<BookDTO>> SearchAsync(BookSearchFilter filter);
+    Task<int> CountAsync(BookSearchFilterDTO filter);
+    Task<IEnumerable<BookDTO>> SearchAsync(BookSearchFilterDTO filter);
     Task<BookDTO?> GetAsync(int id);
     Task<bool> IsbnExistsAsync(string isbn, int excludedId = 0);
     Task<int> AddAsync(BookDTO book);

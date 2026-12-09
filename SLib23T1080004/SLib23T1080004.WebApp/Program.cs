@@ -21,6 +21,7 @@ builder.Services.AddScoped<ILanguageRepository, LanguageRepository>();
 builder.Services.AddScoped<ILocationRepository, LocationRepository>();
 builder.Services.AddScoped<IMemberTypeRepository, MemberTypeRepository>();
 builder.Services.AddScoped<IBookRepository, BookRepository>();
+builder.Services.AddScoped<IBookCopyRepository, BookCopyRepository>();
 builder.Services.AddScoped<IMemberRepository, MemberRepository>();
 builder.Services.AddScoped<IEmployeeRepository, EmployeeRepository>();
 
@@ -32,6 +33,7 @@ builder.Services.AddScoped<LanguageService>();
 builder.Services.AddScoped<LocationService>();
 builder.Services.AddScoped<MemberTypeService>();
 builder.Services.AddScoped<BookService>();
+builder.Services.AddScoped<BookCopyService>();
 builder.Services.AddScoped<MemberService>();
 builder.Services.AddScoped<EmployeeService>();
 
@@ -41,7 +43,7 @@ builder.Services
     .AddCookie(options =>
     {
         // Tên Cookie xác thực
-        options.Cookie.Name = "SLib.Auth";
+        options.Cookie.Name = "SLib.Auth.v2";
 
         // Không cho JavaScript đọc Cookie
         options.Cookie.HttpOnly = true;

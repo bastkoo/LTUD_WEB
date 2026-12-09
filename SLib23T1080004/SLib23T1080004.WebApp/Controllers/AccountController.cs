@@ -1,56 +1,59 @@
-﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Authorization;
+using SLib23T1080004.BussinesLayer;
 
-namespace SLib23T1080004.WebApp.Controllers
+namespace SLib23T1080004.WebApp.Controllers;
+
+[Authorize]
+public class AccountController : Controller
 {
-    [Authorize]   
-    public class AccountController : Controller
+    private readonly EmployeeService _employees;
+    public AccountController(EmployeeService employees) => _employees = employees;
+
+    [AllowAnonymous, HttpGet]
+    public IActionResult Login(string? returnUrl = null)
     {
-        [AllowAnonymous]
-        [HttpGet]
-        public IActionResult Login()
+        ViewData["ReturnUrl"] = returnUrl;
+        return View();
+    }
+
+    [AllowAnonymous, HttpPost, ValidateAntiForgeryToken]
+    public async Task<IActionResult> Login(string? username, string? password, string? returnUrl = null)
+    {
+        ViewData["ReturnUrl"] = returnUrl;
+        ViewData["Username"] = username;
+        var employee = await _employees.AuthenticateAsync(username, password);
+        if (employee == null)
         {
+            ModelState.AddModelError("", "Email hoặc mật khẩu không đúng, hoặc tài khoản không được phép đăng nhập.");
             return View();
         }
-        [AllowAnonymous]
-        [HttpPost]
-        public async Task<IActionResult> Login(string username, string password)
+        var userData = new WebUserData
         {
-            //TODO: Kiểm tra thông tin đăng nhập đúng hay không
-            //if (username != "admin")
-            //{
-            //    ModelState.AddModelError("Error", "Đăng nhập thất bại");
-            //    return View();
-            //}
+            UserId = employee.EmployeeId.ToString(),
+            UserName = employee.Email,
+            DisplayName = employee.FullName,
+            Email = employee.Email,
+            Roles = new List<string> { employee.Role == 0 ? WebUserRoles.Employee : WebUserRoles.Administrator }
+        };
+        await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, userData.CreatePrincipal());
+        if (Url.IsLocalUrl(returnUrl)) return LocalRedirect(returnUrl!);
+        return RedirectToAction("Index", "Home");
+    }
 
-            //Tạo thông tin của người dùng để ghi trong giấy chứng nhận
-            WebUserData userData = new WebUserData()
-            {
-                UserId = username,
-                UserName = username,
-                DisplayName = username,
-                Email = "admin@gmail.com",
-                Roles = new List<string>()
-                {
-                    WebUserRoles.Administrator,
-                    WebUserRoles.Employee
-                }
-            };
-
-            //Đăng nhập cấp giấy chứng nhận (cookie) cho người dùng
-            await HttpContext.SignInAsync(userData.CreatePrincipal());
-
-            //Quay về trang chủ
-            return RedirectToAction("Index", "Home");
-        }
-    
+    [HttpPost, ValidateAntiForgeryToken]
     public async Task<IActionResult> Logout()
-        {
-            //Xóa cookie xác thực
-            await HttpContext.SignOutAsync();
-            //Quay về trang đăng nhập
-            return RedirectToAction("Login");
-        }
+    {
+        await HttpContext.SignOutAsync(CookieAuthenticationDefaults.AuthenticationScheme);
+        return RedirectToAction(nameof(Login));
+    }
+
+    [HttpGet]
+    public IActionResult AccessDenied()
+    {
+        Response.StatusCode = StatusCodes.Status403Forbidden;
+        return View();
     }
 }

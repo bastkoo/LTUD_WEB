@@ -134,7 +134,5 @@ D:\NAM4\Web\SLib23T1080004\tests\MemberManagementChecks\obj\Debug\net8.0\MemberM
 D:\NAM4\Web\SLib23T1080004\tests\MemberManagementChecks\obj\Debug\net8.0\MemberManagementChecks.sourcelink.json
 D:\NAM4\Web\SLib23T1080004\tests\MemberManagementChecks\obj\Debug\net8.0\MemberMa.4EEBCB35.Up2Date
 D:\NAM4\Web\SLib23T1080004\tests\MemberManagementChecks\obj\Debug\net8.0\MemberManagementChecks.dll
-D:\NAM4\Web\SLib23T1080004\tests\MemberManagementChecks\obj\Debug\net8.0\refint\MemberManagementChecks.dll
 D:\NAM4\Web\SLib23T1080004\tests\MemberManagementChecks\obj\Debug\net8.0\MemberManagementChecks.pdb
 D:\NAM4\Web\SLib23T1080004\tests\MemberManagementChecks\obj\Debug\net8.0\MemberManagementChecks.genruntimeconfig.cache
-D:\NAM4\Web\SLib23T1080004\tests\MemberManagementChecks\obj\Debug\net8.0\ref\MemberManagementChecks.dll

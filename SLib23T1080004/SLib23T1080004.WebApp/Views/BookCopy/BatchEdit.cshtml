@@ -1,0 +1,150 @@
+@model SLib23T1080004.Models.Entities.BookCopy
+@using SLib23T1080004.Models.DTOs
+
+@{
+    var book = ViewBag.Book as BookDTO;
+    var selectedCopies = ViewBag.SelectedCopies as List<BookCopyDTO> ?? new List<BookCopyDTO>();
+    ViewData["Title"] = $"Sửa hàng loạt bản sao - {book?.Title}";
+}
+
+<div class="row justify-content-center">
+    <div class="col-lg-9">
+        <div class="academic-card">
+            <div class="academic-card-header flex-wrap gap-2">
+                <div>
+                    <h1 class="academic-card-title mb-0">Sửa hàng loạt bản sao (<span id="batchCountTitle">@selectedCopies.Count</span> bản)</h1>
+                    <div class="small text-muted">Đầu sách: <strong>@book?.Title</strong></div>
+                </div>
+                <a asp-action="Index" asp-route-bookId="@Model.BookId" class="btn-academic-secondary">
+                    <i class="bi bi-arrow-left"></i>
+                    <span>Danh sách bản sao</span>
+                </a>
+            </div>
+
+            <div class="p-4">
+                <div class="alert alert-info py-2 small mb-3">
+                    <i class="bi bi-info-circle me-1"></i>
+                    Các thông tin cập nhật bên dưới sẽ áp dụng cho <strong>toàn bộ bản sao đang chọn</strong> (mã vạch của từng bản sao được giữ nguyên). Bạn có thể bấm dấu <strong>×</strong> để loại bỏ bản sao không muốn sửa.
+                </div>
+
+                <div class="mb-4">
+                    <div class="academic-form-label mb-2">Danh sách mã vạch đang chọn:</div>
+                    <div id="batchSelectedZone" class="d-flex flex-wrap gap-2 p-2 bg-light border rounded" style="min-height: 44px;">
+                        @foreach (var item in selectedCopies)
+                        {
+                            <span class="badge bg-primary-subtle text-primary-emphasis border border-primary-subtle d-inline-flex align-items-center gap-2 px-2 py-1 batch-copy-chip"
+                                  data-id="@item.BookCopyId"
+                                  style="font-size: 0.875rem;">
+                                <span>@item.Barcode</span>
+                                <button type="button" class="btn-close btn-remove-chip" style="font-size: 0.55rem;" aria-label="Loại bỏ @item.Barcode"></button>
+                            </span>
+                        }
+                    </div>
+                    <div id="batchEmptyWarning" class="small text-danger mt-2" style="display: none;">
+                        Không còn bản sao nào được chọn để cập nhật. Vui lòng quay lại danh sách để chọn lại.
+                    </div>
+                </div>
+
+                <form asp-action="BatchEdit" method="post" id="batchEditForm">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="bookId" value="@Model.BookId" />
+                    <div id="batchIdsContainer">
+                        @foreach (var item in selectedCopies)
+                        {
+                            <input type="hidden" name="ids" value="@item.BookCopyId" />
+                        }
+                    </div>
+                    <div asp-validation-summary="All" class="alert alert-danger py-2 small mb-4"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="LocationId" class="academic-form-label">Vị trí lưu trữ</label>
+                        <select asp-for="LocationId" asp-items="ViewBag.Locations" class="form-select academic-form-control">
+                            <option value="">-- Chưa xếp vị trí --</option>
+                        </select>
+                        <span asp-validation-for="LocationId" class="text-danger small"></span>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="AcquisitionDate" class="academic-form-label">Ngày nhập kho</label>
+                            <input asp-for="AcquisitionDate" type="date" class="academic-form-control" />
+                            <span asp-validation-for="AcquisitionDate" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="AcquisitionPrice" class="academic-form-label">Giá nhập (VNĐ)</label>
+                            <input asp-for="AcquisitionPrice" type="number" min="0" step="1000" class="academic-form-control" />
+                            <span asp-validation-for="AcquisitionPrice" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label asp-for="CopyCondition" class="academic-form-label">Tình trạng</label>
+                            <select asp-for="CopyCondition" asp-items="ViewBag.Conditions" class="form-select academic-form-control"></select>
+                            <span asp-validation-for="CopyCondition" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-6">
+                            <label asp-for="CopyStatus" class="academic-form-label">Trạng thái lưu thông</label>
+                            <select asp-for="CopyStatus" asp-items="ViewBag.Statuses" class="form-select academic-form-control"></select>
+                            <span asp-validation-for="CopyStatus" class="text-danger small"></span>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label asp-for="Notes" class="academic-form-label">Ghi chú</label>
+                        <textarea asp-for="Notes" maxlength="1000" rows="2" class="academic-form-control"></textarea>
+                        <span asp-validation-for="Notes" class="text-danger small"></span>
+                    </div>
+
+                    <div class="d-flex justify-content-end gap-2 pt-3 border-top">
+                        <a asp-action="Index" asp-route-bookId="@Model.BookId" class="btn-academic-secondary">Hủy bỏ</a>
+                        <button type="submit" id="btnBatchSubmit" class="btn-academic-primary">
+                            <i class="bi bi-check-lg"></i>
+                            <span>Cập nhật <span id="batchCountBtn">@selectedCopies.Count</span> bản sao</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        (function () {
+            const zone = document.getElementById('batchSelectedZone');
+            const idsContainer = document.getElementById('batchIdsContainer');
+            const titleCount = document.getElementById('batchCountTitle');
+            const btnCount = document.getElementById('batchCountBtn');
+            const btnSubmit = document.getElementById('btnBatchSubmit');
+            const emptyWarn = document.getElementById('batchEmptyWarning');
+
+            function syncChips() {
+                const chips = Array.from(zone.querySelectorAll('.batch-copy-chip'));
+                idsContainer.innerHTML = '';
+                chips.forEach(chip => {
+                    const input = document.createElement('input');
+                    input.type = 'hidden';
+                    input.name = 'ids';
+                    input.value = chip.dataset.id;
+                    idsContainer.appendChild(input);
+                });
+                const count = chips.length;
+                titleCount.textContent = count;
+                btnCount.textContent = count;
+                btnSubmit.disabled = count === 0;
+                emptyWarn.style.display = count === 0 ? '' : 'none';
+            }
+
+            zone.addEventListener('click', function (e) {
+                const removeBtn = e.target.closest('.btn-remove-chip');
+                if (!removeBtn) return;
+                const chip = removeBtn.closest('.batch-copy-chip');
+                if (chip) {
+                    chip.remove();
+                    syncChips();
+                }
+            });
+        })();
+    </script>
+}

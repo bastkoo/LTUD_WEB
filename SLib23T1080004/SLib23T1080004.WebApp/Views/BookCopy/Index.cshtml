@@ -1,0 +1,225 @@
+@model IEnumerable<SLib23T1080004.Models.DTOs.BookCopyDTO>
+@using SLib23T1080004.Models.DTOs
+
+@{
+    var book = ViewBag.Book as BookDTO;
+    ViewData["Title"] = $"Quản lý bản sao - {book?.Title}";
+    var list = Model.ToList();
+    int totalCount = ViewBag.TotalCopyCount is int tc ? tc : list.Count;
+    string? keyword = ViewBag.Keyword as string;
+    string? copyCondition = ViewBag.CopyCondition as string;
+    string? copyStatus = ViewBag.CopyStatus as string;
+    bool hasFilter = !string.IsNullOrWhiteSpace(keyword) || !string.IsNullOrWhiteSpace(copyCondition) || !string.IsNullOrWhiteSpace(copyStatus);
+}
+
+<div class="academic-card">
+    <div class="academic-card-header flex-wrap gap-3">
+        <div>
+            <div class="small text-muted mb-1">
+                <a asp-controller="Book" asp-action="Index" class="text-decoration-none">Đầu sách</a> /
+                <a asp-controller="Book" asp-action="Details" asp-route-id="@book?.BookId" class="text-decoration-none">Chi tiết</a> /
+                Bản sao (Sách)
+            </div>
+            <div class="d-flex gap-2 align-items-center">
+                <h1 class="academic-card-title mb-0">@book?.Title</h1>
+                <span class="academic-badge-count">@(hasFilter ? $"{list.Count}/{totalCount}" : $"{list.Count}") bản</span>
+            </div>
+            @if (book != null)
+            {
+                <div class="small text-muted mt-1">
+                    ISBN: @(book.ISBN ?? "Chưa có") · NXB: @(book.PublisherName ?? "Chưa chọn") · Tác giả: @(book.AuthorNames ?? "Chưa chọn")
+                </div>
+            }
+        </div>
+        <div class="d-flex flex-wrap gap-2">
+            <button type="button" id="btnPrintBarcodes" class="btn-academic-secondary" title="In mã vạch hàng loạt (in các bản đã chọn, hoặc tất cả nếu chưa tick)">
+                <i class="bi bi-printer"></i>
+                <span>In barcode</span>
+            </button>
+            <button type="submit" form="copyBatchForm" id="btnBatchEdit" class="btn-academic-secondary" disabled>
+                <i class="bi bi-pencil-square"></i>
+                <span>Sửa đã chọn (<span id="selectedCount">0</span>)</span>
+            </button>
+            <a asp-controller="Book" asp-action="Details" asp-route-id="@book?.BookId" class="btn-academic-secondary">
+                <i class="bi bi-arrow-left"></i>
+                <span>Về chi tiết đầu sách</span>
+            </a>
+            <a asp-action="Create" asp-route-bookId="@book?.BookId" class="btn-academic-primary">
+                <i class="bi bi-plus-lg"></i>
+                <span>Thêm bản sao</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Bộ lọc 1 dòng cho danh sách BookCopy -->
+    <div class="p-3 border-bottom bg-light bg-opacity-50">
+        <form asp-action="Index" method="get" class="row g-2 align-items-end">
+            <input type="hidden" name="bookId" value="@book?.BookId" />
+            <div class="col-md-5">
+                <label for="copyKeyword" class="academic-form-label small mb-1">Tìm kiếm</label>
+                <input type="text" id="copyKeyword" name="keyword" value="@keyword" maxlength="100" class="academic-form-control form-control-sm" placeholder="Nhập mã vạch (Barcode), vị trí, ghi chú…" />
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <label for="copyConditionFilter" class="academic-form-label small mb-1">Tình trạng</label>
+                <select id="copyConditionFilter" name="copyCondition" class="form-select form-select-sm academic-form-control">
+                    <option value="">Tất cả tình trạng</option>
+                    <option value="New" selected="@(copyCondition == "New")">Mới</option>
+                    <option value="Good" selected="@(copyCondition == "Good")">Tốt</option>
+                    <option value="Fair" selected="@(copyCondition == "Fair")">Trung bình</option>
+                    <option value="Damaged" selected="@(copyCondition == "Damaged")">Hư hỏng</option>
+                </select>
+            </div>
+            <div class="col-md-2 col-sm-6">
+                <label for="copyStatusFilter" class="academic-form-label small mb-1">Trạng thái</label>
+                <select id="copyStatusFilter" name="copyStatus" class="form-select form-select-sm academic-form-control">
+                    <option value="">Tất cả trạng thái</option>
+                    <option value="Available" selected="@(copyStatus == "Available")">Có sẵn</option>
+                    <option value="OnLoan" selected="@(copyStatus == "OnLoan")">Đang cho mượn</option>
+                    <option value="Reserved" selected="@(copyStatus == "Reserved")">Đã đặt giữ</option>
+                    <option value="Withdrawn" selected="@(copyStatus == "Withdrawn")">Ngừng lưu hành</option>
+                    <option value="Lost" selected="@(copyStatus == "Lost")">Bị mất</option>
+                </select>
+            </div>
+            <div class="col-md-2 d-flex gap-1">
+                <button type="submit" class="btn-academic-primary btn-sm flex-grow-1 justify-content-center" title="Tìm kiếm / Lọc">
+                    <i class="bi bi-search" aria-hidden="true"></i>
+                    <span>Tìm</span>
+                </button>
+                <a asp-action="Index" asp-route-bookId="@book?.BookId" class="btn-academic-secondary btn-sm px-2" title="Xóa bộ lọc" aria-label="Xóa bộ lọc">
+                    <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+                </a>
+            </div>
+        </form>
+    </div>
+
+    <form asp-action="BatchEdit" method="get" id="copyBatchForm">
+        <input type="hidden" name="bookId" value="@book?.BookId" />
+        @if (!list.Any())
+        {
+            <div class="empty-state-box">
+                <div class="empty-state-title">@(hasFilter ? "Không tìm thấy bản sao phù hợp" : "Chưa có bản sao nào")</div>
+                <p class="empty-state-desc">@(hasFilter ? "Thay đổi từ khóa mã vạch hoặc bộ lọc để xem các bản sao khác." : "Thêm bản sao vật lý cho đầu sách này.")</p>
+            </div>
+        }
+        else
+        {
+            <div class="table-responsive">
+                <table class="academic-table">
+                    <thead>
+                        <tr>
+                            <th scope="col" style="width: 36px;">
+                                <input type="checkbox" class="form-check-input" id="selectAllCopies" title="Chọn tất cả" />
+                            </th>
+                            <th scope="col">Mã vạch</th>
+                            <th scope="col">Vị trí lưu trữ</th>
+                            <th scope="col">Ngày nhập / Giá</th>
+                            <th scope="col">Tình trạng</th>
+                            <th scope="col">Trạng thái</th>
+                            <th scope="col">Ghi chú</th>
+                            <th scope="col">Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in list)
+                        {
+                            <tr>
+                                <td>
+                                    <input type="checkbox" class="form-check-input copy-chk" name="ids" value="@item.BookCopyId" />
+                                </td>
+                                <td><span class="code-tag">@item.Barcode</span></td>
+                                <td>@item.LocationFullDisplay</td>
+                                <td>
+                                    <div>@(item.AcquisitionDate?.ToString("dd/MM/yyyy") ?? "—")</div>
+                                    <div class="small text-muted">@(item.AcquisitionPrice.HasValue ? $"{item.AcquisitionPrice.Value:N0} đ" : "—")</div>
+                                </td>
+                                <td>@BookCopyLabels.ConditionText(item.CopyCondition)</td>
+                                <td class="text-nowrap">
+                                    <span class="status-pill text-nowrap @(item.CopyStatus == "Available" ? "status-active" : "status-inactive")">@BookCopyLabels.StatusText(item.CopyStatus)</span>
+                                </td>
+                                <td class="small text-muted">@(item.Notes ?? "—")</td>
+                                <td>
+                                    <div class="d-flex gap-2">
+                                        @if (item.CopyStatus is not ("OnLoan" or "Reserved"))
+                                        {
+                                            <div class="dropdown d-inline-block">
+                                                <button type="button" class="btn-action btn-action-view" data-bs-toggle="dropdown" data-bs-popper-config='{"strategy":"fixed"}' aria-expanded="false" title="Đổi trạng thái">
+                                                    <i class="bi bi-arrow-repeat"></i>
+                                                </button>
+                                                <ul class="dropdown-menu dropdown-menu-end shadow-sm">
+                                                    @if (item.CopyStatus != "Available")
+                                                    {
+                                                        <li><button type="button" class="dropdown-item small" onclick="submitQuickStatus(@item.BookCopyId, 'Available')"><i class="bi bi-check-circle text-success me-2"></i>Có sẵn</button></li>
+                                                    }
+                                                    @if (item.CopyStatus != "Withdrawn")
+                                                    {
+                                                        <li><button type="button" class="dropdown-item small" onclick="submitQuickStatus(@item.BookCopyId, 'Withdrawn')"><i class="bi bi-pause-circle text-warning me-2"></i>Ngừng lưu hành</button></li>
+                                                    }
+                                                    @if (item.CopyStatus != "Lost")
+                                                    {
+                                                        <li><button type="button" class="dropdown-item small" onclick="submitQuickStatus(@item.BookCopyId, 'Lost')"><i class="bi bi-exclamation-triangle text-danger me-2"></i>Bị mất</button></li>
+                                                    }
+                                                </ul>
+                                            </div>
+                                        }
+                                        <a asp-action="Edit" asp-route-id="@item.BookCopyId" class="btn-action btn-action-edit" title="Chỉnh sửa"><i class="bi bi-pencil"></i></a>
+                                        <a asp-action="Delete" asp-route-id="@item.BookCopyId" class="btn-action btn-action-delete" title="Xóa"><i class="bi bi-trash"></i></a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </form>
+</div>
+
+<form id="quickStatusForm" asp-action="ChangeStatus" method="post" style="display:none;">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="id" id="quickStatusId" />
+    <input type="hidden" name="status" id="quickStatusValue" />
+</form>
+
+@section Scripts {
+    <script>
+        window.submitQuickStatus = function (id, status) {
+            document.getElementById('quickStatusId').value = id;
+            document.getElementById('quickStatusValue').value = status;
+            document.getElementById('quickStatusForm').submit();
+        };
+        (function () {
+            const selectAll = document.getElementById('selectAllCopies');
+            const checkboxes = Array.from(document.querySelectorAll('.copy-chk'));
+            const btnBatch = document.getElementById('btnBatchEdit');
+            const countSpan = document.getElementById('selectedCount');
+            if (!btnBatch) return;
+
+            function sync() {
+                const checked = checkboxes.filter(c => c.checked).length;
+                countSpan.textContent = checked;
+                btnBatch.disabled = checked === 0;
+                if (selectAll) {
+                    selectAll.checked = checkboxes.length > 0 && checked === checkboxes.length;
+                }
+            }
+
+            if (selectAll) {
+                selectAll.addEventListener('change', () => {
+                    checkboxes.forEach(c => c.checked = selectAll.checked);
+                    sync();
+                });
+            }
+            checkboxes.forEach(c => c.addEventListener('change', sync));
+
+            const btnPrint = document.getElementById('btnPrintBarcodes');
+            if (btnPrint) {
+                btnPrint.addEventListener('click', () => {
+                    const params = new URLSearchParams();
+                    params.append('bookId', '@book?.BookId');
+                    checkboxes.filter(c => c.checked).forEach(c => params.append('ids', c.value));
+                    window.location.href = '@Url.Action("PrintBarcodes", "BookCopy")?' + params.toString();
+                });
+            }
+        })();
+    </script>
+}

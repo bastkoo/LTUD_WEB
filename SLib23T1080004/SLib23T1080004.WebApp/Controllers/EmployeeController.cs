@@ -5,7 +5,7 @@ using SLib23T1080004.Models.Entities;
 using SLib23T1080004.WebApp.Models;
 using System.ComponentModel.DataAnnotations;
 namespace SLib23T1080004.WebApp.Controllers;
-[Authorize]
+[Authorize(Roles = WebUserRoles.Employee)]
 
 public class EmployeeController : Controller
 {

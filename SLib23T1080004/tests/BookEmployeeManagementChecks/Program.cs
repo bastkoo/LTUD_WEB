@@ -3,6 +3,9 @@ using System.Reflection;
 using System.Security.Cryptography;
 using System.Text.RegularExpressions;
 using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Authentication.Cookies;
+using Microsoft.AspNetCore.Authorization;
+using SLib23T1080004.WebApp;
 using Microsoft.AspNetCore.DataProtection;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Hosting.Server;
@@ -50,8 +53,8 @@ br.Stored=new BookDTO{BookId=1,Title="Sách mẫu",IsActive=false,CreatedAt=new 
 input=Book();input.BookId=1;input.IsActive=true;input.CreatedAt=DateTime.Now;await books.UpdateAsync(input);Check(!br.Saved!.IsActive&&br.Saved.CreatedAt.Year==2020&&br.Saved.UpdatedAt.HasValue,"Book edit preserves status creation date");
 var updates=br.Updates;await books.SetActiveAsync(1,true);Check(br.Active==true&&br.Updates==updates,"Dedicated book status method");
 br.InUse=true;await Reject(()=>books.DeleteAsync(1),"Cannot delete book with copies");Check(br.Deletes==0,"Copies block deletion");br.InUse=false;await books.DeleteAsync(1);Check(br.Deletes==1,"Unused book deletion");
-br.Count=25;var bf=new BookSearchFilter{Keyword=" Sách ",PublisherId=1,LanguageId=1,AuthorId=1,CategoryId=1,IsActive=false,Page=999,PageSize=10};var found=await books.SearchAsync(bf);Check(found.Page==3&&found.TotalPages==3&&br.Filter!.Keyword=="Sách"&&br.Filter.AuthorId==1&&br.Filter.CategoryId==1&&br.Filter.IsActive==false,"Book search and last-page clamp");
-await Reject(()=>books.SearchAsync(new BookSearchFilter{PublisherId=-1}),"Invalid book filter");
+br.Count=25;var bf=new BookSearchFilterDTO{Keyword=" Sách ",PublisherId=1,LanguageId=1,AuthorId=1,CategoryId=1,IsActive=false,Page=999,PageSize=10};var found=await books.SearchAsync(bf);Check(found.Page==3&&found.TotalPages==3&&br.Filter!.Keyword=="Sách"&&br.Filter.AuthorId==1&&br.Filter.CategoryId==1&&br.Filter.IsActive==false,"Book search and last-page clamp");
+await Reject(()=>books.SearchAsync(new BookSearchFilterDTO{PublisherId=-1}),"Invalid book filter");
 br.WriteResult=false;await Reject(()=>books.UpdateAsync(input),"Failed book update");await Reject(()=>books.SetActiveAsync(1,true),"Failed book status");await Reject(()=>books.DeleteAsync(1),"Failed book deletion");br.WriteResult=true;
 foreach(var(field,value)in new(string,object)[]{("FirstName"," "),("LastName"," "),("Email","aa"),("Email",new string('a',255)),("FirstName",new string('a',101)),("Phone","123"),("Phone",new string('1',16)),("Address",new string('a',501)),("DateOfBirth",DateOnly.FromDateTime(DateTime.Today.AddDays(1)))})
 {
@@ -71,18 +74,67 @@ er.Count=25;var staff=await employees.SearchAsync(" An ",false,999,10);Check(sta
 er.WriteResult=false;await Reject(()=>employees.UpdateAsync(employee),"Failed employee update");await Reject(()=>employees.SetWorkingAsync(1,true),"Failed working status");await Reject(()=>employees.DeleteAsync(1),"Failed employee deletion");er.WriteResult=true;
 foreach(var id in new[]{0,-1}){await Reject(()=>books.SetActiveAsync(id,true),"Invalid book status id");await Reject(()=>employees.SetWorkingAsync(id,true),"Invalid employee status id");}
 
+// Authentication checks use the same password format as the employee service.
+er.LoginEmployee = new Employee { EmployeeId=1, FirstName="An", LastName="Nguyễn Văn", Email="an@example.com", IsWorking=true, Role=0, Password=er.Hash };
+Check((await employees.AuthenticateAsync(" an@example.com ","new-secret")) is {Role:0, Password:null},"Authenticate from repository without exposing password");
+Check(await employees.AuthenticateAsync("an@example.com","wrong")==null,"Wrong password denied");
+Check(await employees.AuthenticateAsync("missing@example.com","new-secret")==null,"Unknown email denied");
+er.LoginEmployee.IsWorking=false;Check(await employees.AuthenticateAsync("an@example.com","new-secret")==null,"Inactive account denied");er.LoginEmployee.IsWorking=true;
+er.LoginEmployee.Role=2;Check(await employees.AuthenticateAsync("an@example.com","new-secret")==null,"Unknown role denied");er.LoginEmployee.Role=0;
+var originalHash=er.LoginEmployee.Password;er.LoginEmployee.Password="PBKDF2$600000$bad$hash";Check(await employees.AuthenticateAsync("an@example.com","new-secret")==null,"Malformed hash denied");er.LoginEmployee.Password=originalHash;
+er.LoginEmployee.Password="legacy-secret";
+var loginWrites=er.Writes;
+Check(await employees.AuthenticateAsync("an@example.com","wrong")==null&&er.Writes==loginWrites,"Wrong legacy password does not migrate");
+Check((await employees.AuthenticateAsync("an@example.com","legacy-secret"))?.Role==0&&er.Hash!.StartsWith("PBKDF2$600000$")&&er.Writes==loginWrites+1,"Legacy password authenticates and migrates to PBKDF2");
+er.LoginEmployee.Password=er.Hash;
+Check((await employees.AuthenticateAsync("an@example.com","legacy-secret"))?.Role==0&&er.Writes==loginWrites+1,"Migrated password authenticates without another write");
+er.LoginEmployee.Password="legacy-secret";er.WriteResult=false;
+Check(await employees.AuthenticateAsync("an@example.com","legacy-secret")==null,"Failed password migration denies login");
+er.WriteResult=true;er.LoginEmployee.Password=originalHash;
+Check(typeof(HomeController).GetCustomAttribute<AuthorizeAttribute>() is {Roles:null},"Home allows every authenticated role");
+foreach(var controller in typeof(BookController).Assembly.GetTypes().Where(t=>t.IsSubclassOf(typeof(Microsoft.AspNetCore.Mvc.Controller))&&t!=typeof(AccountController)&&t!=typeof(HomeController)))
+ Check(controller.GetCustomAttribute<AuthorizeAttribute>()?.Roles==WebUserRoles.Employee,"Employee authorization on "+controller.Name);
+
 // Use the real MVC pipeline and compiled Razor views with test repositories.
 var builder=WebApplication.CreateBuilder(new WebApplicationOptions{ApplicationName=typeof(BookController).Assembly.GetName().Name,ContentRootPath=Path.GetFullPath("SLib23T1080004.WebApp")});
 builder.WebHost.UseUrls("http://127.0.0.1:0");builder.Logging.ClearProviders();builder.Services.AddDataProtection().UseEphemeralDataProtectionProvider();
 builder.Services.AddControllersWithViews().AddApplicationPart(typeof(BookController).Assembly);
 builder.Services.AddSingleton(books);builder.Services.AddSingleton(employees);builder.Services.AddSingleton(new PublisherService(pr));builder.Services.AddSingleton(new LanguageService(lr));builder.Services.AddSingleton(new AuthorService(ar));builder.Services.AddSingleton(new CategoryService(cr));
-await using var app=builder.Build();app.MapControllerRoute("default","{controller=Book}/{action=Index}/{id?}");await app.StartAsync();
+builder.Services.AddAuthentication(CookieAuthenticationDefaults.AuthenticationScheme).AddCookie(o=>{o.LoginPath="/Account/Login";o.AccessDeniedPath="/Account/AccessDenied";});
+builder.Services.AddAuthorization();
+await using var app=builder.Build();app.UseAuthentication();app.UseAuthorization();app.MapControllerRoute("default","{controller=Book}/{action=Index}/{id?}");await app.StartAsync();
 try
 {
  var url=app.Services.GetRequiredService<IServer>().Features.Get<IServerAddressesFeature>()!.Addresses.Single();
  using var client=new HttpClient(new HttpClientHandler{AllowAutoRedirect=false}){BaseAddress=new Uri(url)};
  async Task<string> Get(string path){var response=await client.GetAsync(path);var html=await response.Content.ReadAsStringAsync();Check(response.IsSuccessStatusCode,"HTTP "+path);return System.Net.WebUtility.HtmlDecode(html);}
  string Token(string html)=>Regex.Match(html,@"name=""__RequestVerificationToken""[^>]*value=""([^""]+)""").Groups[1].Value;
+ Check((await client.GetAsync("/Book")).Headers.Location?.OriginalString.Contains("/Account/Login")==true,"Anonymous redirected to login");
+ var loginHtml=await Get("/Account/Login");
+ Check((await client.PostAsync("/Account/Login",new FormUrlEncodedContent(new Dictionary<string,string>{{"username","an@example.com"},{"password","new-secret"}}))).StatusCode==System.Net.HttpStatusCode.BadRequest,"Login requires CSRF token");
+ async Task<HttpResponseMessage> Login(string password,string returnUrl="") {
+  var page=await Get("/Account/Login");
+  return await client.PostAsync("/Account/Login",new FormUrlEncodedContent(new Dictionary<string,string>{{"__RequestVerificationToken",Token(page)},{"username","an@example.com"},{"password",password},{"returnUrl",returnUrl}}));
+ }
+ var loginResponse=await Login("wrong");Check(!loginResponse.Headers.Contains("Set-Cookie"),"Failed login issues no authentication cookie");
+ foreach(var blockedRole in new[]{2,-1})
+ {
+  er.LoginEmployee.Role=blockedRole;
+  var writesBeforeLogin=er.Writes;
+  loginResponse=await Login("new-secret");
+  var rejectedHtml=System.Net.WebUtility.HtmlDecode(await loginResponse.Content.ReadAsStringAsync());
+  Check(loginResponse.IsSuccessStatusCode&&loginResponse.Headers.Location==null&&rejectedHtml.Contains("tài khoản không được phép đăng nhập"),"Non-employee remains on login page: "+blockedRole);
+  Check(!loginResponse.Headers.Contains("Set-Cookie")&&er.Writes==writesBeforeLogin,"Non-employee gets no cookie or password update: "+blockedRole);
+  Check((await client.GetAsync("/Book")).Headers.Location?.OriginalString.Contains("/Account/Login")==true,"Non-employee remains unauthenticated: "+blockedRole);
+ }
+ er.LoginEmployee.Role=1;loginResponse=await Login("new-secret");
+ Check(loginResponse.Headers.Location?.OriginalString=="/Home"&&loginResponse.Headers.Contains("Set-Cookie"),"Manager receives cookie and redirects home");
+ var managerHome=await Get("/Home");Check(managerHome.Contains("Quản lý"),"Manager can open home with correct role");
+ foreach(var protectedPath in new[]{"/Book","/Employee","/Member","/Publisher","/Borrowing","/Returns"})
+  Check((await client.GetAsync(protectedPath)).Headers.Location?.OriginalString.Contains("/Account/AccessDenied")==true,"Manager denied employee page "+protectedPath);
+ var denied=await client.GetAsync("/Account/AccessDenied");Check(denied.StatusCode==System.Net.HttpStatusCode.Forbidden,"Denied page returns 403");
+ Check((await client.PostAsync("/Account/Logout",new FormUrlEncodedContent(new Dictionary<string,string>{{"__RequestVerificationToken",Token(managerHome)}}))).StatusCode==System.Net.HttpStatusCode.Redirect,"Manager can log out from home");
+ er.LoginEmployee.Role=0;loginResponse=await Login("new-secret","https://example.com");Check(loginResponse.Headers.Location?.OriginalString=="/Home","External return URL ignored");
  var html=await Get("/Book?keyword=Sách&publisherId=1&languageId=1&authorId=1&categoryId=1&isActive=false&page=2&pageSize=10");
  Check(html.Contains("Nguyễn Nhật Ánh")&&html.Contains("Văn học")&&html.Contains("Trang 2/3")&&html.Contains("publisherId=1")&&html.Contains("isActive=false"),"Book DTO and filtered pagination rendered");
  html=await Get("/Employee?keyword=An&isWorking=false&page=2&pageSize=10");Check(html.Contains("Nguyễn Văn An")&&html.Contains("Trang 2/3")&&html.Contains("isWorking=false"),"Employee DTO and pagination rendered");
@@ -106,16 +158,25 @@ try
  response=await client.PostAsync("/Employee/ChangePassword/1",new FormUrlEncodedContent(data));html=System.Net.WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());Check(response.IsSuccessStatusCode&&html.Contains("Mật khẩu phải từ 8 đến 128")&&!html.Contains("value=\"short\""),"Password errors are retained and password values cleared");
  data["Password"]="long-secret";data["ConfirmPassword"]="different";response=await client.PostAsync("/Employee/ChangePassword/1",new FormUrlEncodedContent(data));html=System.Net.WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());Check(html.Contains("Mật khẩu xác nhận không khớp"),"Password mismatch error");
  data["ConfirmPassword"]="long-secret";response=await client.PostAsync("/Employee/ChangePassword/1",new FormUrlEncodedContent(data));Check(response.StatusCode==System.Net.HttpStatusCode.Redirect&&er.Hash!.StartsWith("PBKDF2$600000$"),"HTTP password change uses dedicated hashed write");
+ var headerHtml=await Get("/Book");Check(headerHtml.Contains("Nguyễn Văn An")&&headerHtml.Contains("an@example.com"),"Header displays logged-in employee");
+ Check((await client.PostAsync("/Account/Logout",new FormUrlEncodedContent(new Dictionary<string,string>()))).StatusCode==System.Net.HttpStatusCode.BadRequest,"Logout requires CSRF token");
  Check((await client.GetAsync("/Book/ChangeStatus/1")).StatusCode==System.Net.HttpStatusCode.BadRequest&&(await client.GetAsync("/Employee/ChangeStatus/1")).StatusCode==System.Net.HttpStatusCode.BadRequest,"Missing intent cannot change statuses");
+ var logoutPage=await Get("/Book");
+ Check((await client.PostAsync("/Account/Logout",new FormUrlEncodedContent(new Dictionary<string,string>{{"__RequestVerificationToken",Token(logoutPage)}}))).StatusCode==System.Net.HttpStatusCode.Redirect,"Logout redirects");
+ Check((await client.GetAsync("/Book")).Headers.Location?.OriginalString.Contains("/Account/Login")==true,"Logout removes authenticated access");
+ er.LoginEmployee.Password="new-secret";
+ loginResponse=await Login("new-secret");
+ Check(loginResponse.StatusCode==System.Net.HttpStatusCode.Redirect&&loginResponse.Headers.Contains("Set-Cookie"),"Legacy login issues authentication cookie");
+ Check((await client.GetAsync("/Book")).IsSuccessStatusCode,"Legacy employee cookie grants protected access");
 }
 finally{await app.StopAsync();}
 Console.WriteLine($"Passed {passed} book and employee management checks.");
 
 public class BookStub:IBookRepository
 {
- public BookDTO? Stored{get;set;} public BookDTO? Saved{get;private set;} public bool Duplicate{get;set;} public bool InUse{get;set;} public bool WriteResult{get;set;}=true;public int Count{get;set;}public int Writes{get;private set;}public int Updates{get;private set;}public int Deletes{get;private set;}public bool? Active{get;private set;}public BookSearchFilter? Filter{get;private set;}
- public Task<int> CountAsync(BookSearchFilter f)=>Task.FromResult(Count);
- public Task<IEnumerable<BookDTO>> SearchAsync(BookSearchFilter f){Filter=f;return Task.FromResult<IEnumerable<BookDTO>>(Stored==null?Array.Empty<BookDTO>():new[]{Stored});}
+ public BookDTO? Stored{get;set;} public BookDTO? Saved{get;private set;} public bool Duplicate{get;set;} public bool InUse{get;set;} public bool WriteResult{get;set;}=true;public int Count{get;set;}public int Writes{get;private set;}public int Updates{get;private set;}public int Deletes{get;private set;}public bool? Active{get;private set;}public BookSearchFilterDTO? Filter{get;private set;}
+ public Task<int> CountAsync(BookSearchFilterDTO f)=>Task.FromResult(Count);
+ public Task<IEnumerable<BookDTO>> SearchAsync(BookSearchFilterDTO f){Filter=f;return Task.FromResult<IEnumerable<BookDTO>>(Stored==null?Array.Empty<BookDTO>():new[]{Stored});}
  public Task<BookDTO?> GetAsync(int id)=>Task.FromResult(Stored);
  public Task<bool> IsbnExistsAsync(string isbn,int excludedId=0)=>Task.FromResult(Duplicate);
  public Task<int> AddAsync(BookDTO b){Writes++;Saved=b;return Task.FromResult(1);}
@@ -126,6 +187,8 @@ public class BookStub:IBookRepository
 }
 public class EmployeeStub:IEmployeeRepository
 {
+ public Employee? LoginEmployee;
+ public Task<Employee?> FindByEmailAsync(string email)=>Task.FromResult(LoginEmployee?.Email == email ? LoginEmployee : null);
  public EmployeeDTO? Stored{get;set;} public Employee? Saved{get;private set;} public bool Duplicate{get;set;}public bool InUse{get;set;}public bool WriteResult{get;set;}=true;public int Count{get;set;}public int Writes{get;private set;}public int Updates{get;private set;}public int Deletes{get;private set;}public bool? Working{get;private set;}public string? Hash{get;private set;}public(string?,bool?,int,int)Search{get;private set;}
  public Task<int> CountAsync(string? k,bool? w)=>Task.FromResult(Count);
  public Task<IEnumerable<EmployeeDTO>> SearchAsync(string? k,bool? w,int p,int s){Search=(k,w,p,s);return Task.FromResult<IEnumerable<EmployeeDTO>>(Stored==null?Array.Empty<EmployeeDTO>():new[]{Stored});}
@@ -144,5 +207,3 @@ public class ReferenceStub<T>:DispatchProxy where T:class
  public static R Create<R>(T item)where R:class{var proxy=DispatchProxy.Create<R,ReferenceStub<T>>();((ReferenceStub<T>)(object)proxy).Item=item;return proxy;}
  protected override object? Invoke(MethodInfo? method,object?[]? args)=>method!.Name switch{"ListAsync"=>Task.FromResult<IEnumerable<T>>(new[]{Item}),"GetAsync"=>Task.FromResult((int)args![0]! == 1?Item:null),_=>throw new NotSupportedException(method.Name)};
 }
-
-

@@ -24,6 +24,8 @@ public class WebUserData
         {
             List<Claim> claims = new List<Claim>()
             {
+                new Claim(ClaimTypes.NameIdentifier, UserId ?? ""),
+                new Claim(ClaimTypes.Name, UserName ?? ""),
                 new Claim(nameof(UserId), UserId ?? ""),
                 new Claim(nameof(UserName), UserName ?? ""),
                 new Claim(nameof(DisplayName), DisplayName ?? ""),

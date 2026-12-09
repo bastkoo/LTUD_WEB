@@ -3,8 +3,144 @@
   "WorkspaceRootPath": "D:\\NAM4\\Web\\SLib23T1080004\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\bookcopy\\printbarcodes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\bookcopy\\printbarcodes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\bookcopy\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\bookcopy\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\bookcopycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\bookcopycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\appcodes\\barcodehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\appcodes\\barcodehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\shared\\partialfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\shared\\partialfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\dtos\\membersearchresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|solutionrelative:slib23t1080004.models\\dtos\\membersearchresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.businesslayer\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|solutionrelative:slib23t1080004.businesslayer\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\models\\memberindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\models\\memberindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\NAM4\\Web\\SLib23T1080004\\tests\\BookEmployeeManagementChecks\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:tests\\BookEmployeeManagementChecks\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\dtos\\booksearchfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|solutionrelative:slib23t1080004.models\\dtos\\booksearchfilterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3301F6B3-6219-4224-B8F0-49270C649446}|Slib23T1080004.DataLayer.SQLSever\\SLib23T1080004.DataLayer.SQLSever.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.datalayer.sqlsever\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3301F6B3-6219-4224-B8F0-49270C649446}|Slib23T1080004.DataLayer.SQLSever\\SLib23T1080004.DataLayer.SQLSever.csproj|solutionrelative:slib23t1080004.datalayer.sqlsever\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.datalayer.interfaces\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|solutionrelative:slib23t1080004.datalayer.interfaces\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.businesslayer\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|solutionrelative:slib23t1080004.businesslayer\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\models\\managementviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\models\\managementviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\dtos\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|solutionrelative:slib23t1080004.models\\dtos\\pagedresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|solutionrelative:slib23t1080004.models\\dtos\\bookdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\dtos\\bookcopydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|solutionrelative:slib23t1080004.models\\dtos\\bookcopydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.businesslayer\\bookcopyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|solutionrelative:slib23t1080004.businesslayer\\bookcopyservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\bookcopy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\bookcopy\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\appcodes\\bookcopylabels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\appcodes\\bookcopylabels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.businesslayer\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|solutionrelative:slib23t1080004.businesslayer\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3301F6B3-6219-4224-B8F0-49270C649446}|Slib23T1080004.DataLayer.SQLSever\\SLib23T1080004.DataLayer.SQLSever.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.datalayer.sqlsever\\bookcopyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3301F6B3-6219-4224-B8F0-49270C649446}|Slib23T1080004.DataLayer.SQLSever\\SLib23T1080004.DataLayer.SQLSever.csproj|solutionrelative:slib23t1080004.datalayer.sqlsever\\bookcopyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.datalayer.interfaces\\ibookcopyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|solutionrelative:slib23t1080004.datalayer.interfaces\\ibookcopyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\bookcopy\\batchedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\bookcopy\\batchedit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\bookcopy\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\bookcopy\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\shared\\_partialheader.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\shared\\_partialheader.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|solutionrelative:slib23t1080004.models\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\returnscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -31,28 +167,12 @@
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\languagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\borrowingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\borrowingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\controllers\\authorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -63,16 +183,8 @@
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\appcodes\\websecuritymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\appcodes\\websecuritymodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\dtos\\memberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|solutionrelative:slib23t1080004.models\\dtos\\memberdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\dtos\\membersearchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|solutionrelative:slib23t1080004.models\\dtos\\membersearchresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2B3ED01F-92F0-4EDF-A7C0-9F913F0C5C8B}|Slib23T1080004.Models\\Slib23T1080004.Models.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.models\\constants\\databasecontants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -107,10 +219,6 @@
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\book\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.datalayer.interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|solutionrelative:slib23t1080004.datalayer.interfaces\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -119,28 +227,12 @@
       "RelativeMoniker": "D:0:0:{3301F6B3-6219-4224-B8F0-49270C649446}|Slib23T1080004.DataLayer.SQLSever\\SLib23T1080004.DataLayer.SQLSever.csproj|solutionrelative:slib23t1080004.datalayer.sqlsever\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{3301F6B3-6219-4224-B8F0-49270C649446}|Slib23T1080004.DataLayer.SQLSever\\SLib23T1080004.DataLayer.SQLSever.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.datalayer.sqlsever\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{3301F6B3-6219-4224-B8F0-49270C649446}|Slib23T1080004.DataLayer.SQLSever\\SLib23T1080004.DataLayer.SQLSever.csproj|solutionrelative:slib23t1080004.datalayer.sqlsever\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.datalayer.interfaces\\imemberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|solutionrelative:slib23t1080004.datalayer.interfaces\\imemberrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.datalayer.interfaces\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EB69724D-231E-4B3C-851A-7F983FCF85F4}|Slib23T1080004.DataLayer.Interfaces\\SLib23T1080004.DataLayer.Interfaces.csproj|solutionrelative:slib23t1080004.datalayer.interfaces\\ibookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.businesslayer\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|solutionrelative:slib23t1080004.businesslayer\\memberservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.businesslayer\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|solutionrelative:slib23t1080004.businesslayer\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.businesslayer\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B75097B2-174E-4601-AA05-F0499C6608CD}|Slib23T1080004.BusinessLayer\\SLib23T1080004.BusinessLayer.csproj|solutionrelative:slib23t1080004.businesslayer\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\member\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -187,14 +279,6 @@
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\book\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\book\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\book\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -219,16 +303,8 @@
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\shared\\_partialsidebar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\shared\\_partialheader.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\shared\\_partialheader.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\shared\\partialfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|solutionrelative:slib23t1080004.webapp\\views\\shared\\partialfooter.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B78D1C60-F946-4696-9BC6-21003F5DE4AD}|SLib23T1080004.WebApp\\SLib23T1080004.WebApp.csproj|d:\\nam4\\web\\slib23t1080004\\slib23t1080004.webapp\\views\\publisher\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -318,12 +394,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 9,
+          "SelectedChildIndex": 4,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{8b6f3c64-44b4-4b53-9a3d-6b5832a8183c}"
@@ -337,164 +409,350 @@
               "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ReturnsController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\ReturnsController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\ReturnsController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\ReturnsController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\ReturnsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T07:54:07.642Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "LocationController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\LocationController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\LocationController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\LocationController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\LocationController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T14:46:36.577Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "LanguageController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\LanguageController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\LanguageController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\LanguageController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\LanguageController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T14:46:36.255Z",
+              "DocumentIndex": 0,
+              "Title": "PrintBarcodes.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\PrintBarcodes.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\BookCopy\\PrintBarcodes.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\PrintBarcodes.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\BookCopy\\PrintBarcodes.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T06:47:08.329Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "MemberController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\MemberController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\MemberController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\MemberController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\MemberController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Title": "BarcodeHelper.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\AppCodes\\BarcodeHelper.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\AppCodes\\BarcodeHelper.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\AppCodes\\BarcodeHelper.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\AppCodes\\BarcodeHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:34:59.362Z",
+              "WhenOpened": "2026-12-09T06:47:06.321Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "MemberTypeController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\MemberTypeController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\MemberTypeController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\MemberTypeController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\MemberTypeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Title": "BookCopyController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\BookCopyController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\BookCopyController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\BookCopyController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\BookCopyController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCAAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T14:46:37.075Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\AccountController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T07:24:36.324Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\HomeController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T07:53:23.32Z",
+              "WhenOpened": "2026-12-08T15:38:14.312Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "PublisherController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\PublisherController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\PublisherController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\PublisherController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\PublisherController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Details.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Book\\Details.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Details.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Book\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T15:35:00.51Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\Index.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\BookCopy\\Index.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\Index.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\BookCopy\\Index.cshtml",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAGQAAACRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T15:38:18.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MemberSearchResultDTO.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\MemberSearchResultDTO.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.Models\\DTOs\\MemberSearchResultDTO.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\MemberSearchResultDTO.cs",
+              "RelativeToolTip": "Slib23T1080004.Models\\DTOs\\MemberSearchResultDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T14:46:37.421Z",
+              "WhenOpened": "2026-12-09T05:31:33.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MemberService.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\MemberService.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.BusinessLayer\\MemberService.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\MemberService.cs",
+              "RelativeToolTip": "Slib23T1080004.BusinessLayer\\MemberService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:35:07.86Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 8,
-              "Title": "EmployeeController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\EmployeeController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\EmployeeController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\EmployeeController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\EmployeeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Title": "MemberIndexViewModel.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Models\\MemberIndexViewModel.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Models\\MemberIndexViewModel.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Models\\MemberIndexViewModel.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Models\\MemberIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:34:59.037Z",
+              "WhenOpened": "2026-12-09T05:31:32.747Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "CategoriesController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\CategoriesController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\CategoriesController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\CategoriesController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\CategoriesController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\tests\\BookEmployeeManagementChecks\\Program.cs",
+              "RelativeDocumentMoniker": "tests\\BookEmployeeManagementChecks\\Program.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\tests\\BookEmployeeManagementChecks\\Program.cs",
+              "RelativeToolTip": "tests\\BookEmployeeManagementChecks\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T14:25:29.445Z",
+              "WhenOpened": "2026-12-09T05:28:43.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PartialFooter.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\PartialFooter.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Shared\\PartialFooter.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\PartialFooter.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Shared\\PartialFooter.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T14:39:26.857Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "BorrowingController.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\BorrowingController.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\BorrowingController.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\BorrowingController.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\BorrowingController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Title": "BookSearchFilterDTO.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\BookSearchFilterDTO.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.Models\\DTOs\\BookSearchFilterDTO.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\BookSearchFilterDTO.cs",
+              "RelativeToolTip": "Slib23T1080004.Models\\DTOs\\BookSearchFilterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T14:35:00.86Z",
+              "WhenOpened": "2026-12-09T05:28:43.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ManagementViewModels.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Models\\ManagementViewModels.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Models\\ManagementViewModels.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Models\\ManagementViewModels.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Models\\ManagementViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:28:42.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\PagedResult.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.Models\\DTOs\\PagedResult.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\PagedResult.cs",
+              "RelativeToolTip": "Slib23T1080004.Models\\DTOs\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:23:45.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\BookService.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.BusinessLayer\\BookService.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\BookService.cs",
+              "RelativeToolTip": "Slib23T1080004.BusinessLayer\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwLoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:35:06.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IBookRepository.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IBookRepository.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.Interfaces\\IBookRepository.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IBookRepository.cs",
+              "RelativeToolTip": "Slib23T1080004.DataLayer.Interfaces\\IBookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:35:08.938Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\BookRepository.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.SQLSever\\BookRepository.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\BookRepository.cs",
+              "RelativeToolTip": "Slib23T1080004.DataLayer.SQLSever\\BookRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwBgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:35:11.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookDTO.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\BookDTO.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.Models\\DTOs\\BookDTO.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\BookDTO.cs",
+              "RelativeToolTip": "Slib23T1080004.Models\\DTOs\\BookDTO.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:24:12.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\Create.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\BookCopy\\Create.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\Create.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\BookCopy\\Create.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAADkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T15:38:17.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
               "Title": "BookController.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\BookController.cs",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\BookController.cs",
               "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\BookController.cs",
               "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\BookController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAAPoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-03T14:28:40.879Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 21,
+              "Title": "BookCopyLabels.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\AppCodes\\BookCopyLabels.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\AppCodes\\BookCopyLabels.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\AppCodes\\BookCopyLabels.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\AppCodes\\BookCopyLabels.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:38:12.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BookCopyService.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\BookCopyService.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.BusinessLayer\\BookCopyService.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\BookCopyService.cs",
+              "RelativeToolTip": "Slib23T1080004.BusinessLayer\\BookCopyService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAwwAwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:38:19.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BookCopyDTO.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\BookCopyDTO.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.Models\\DTOs\\BookCopyDTO.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\BookCopyDTO.cs",
+              "RelativeToolTip": "Slib23T1080004.Models\\DTOs\\BookCopyDTO.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:38:21.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Index.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Book\\Index.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Index.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Book\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T15:35:01.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.BusinessLayer\\CategoryService.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\CategoryService.cs",
+              "RelativeToolTip": "Slib23T1080004.BusinessLayer\\CategoryService.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T19:44:24.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookCopyRepository.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\BookCopyRepository.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.SQLSever\\BookCopyRepository.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\BookCopyRepository.cs",
+              "RelativeToolTip": "Slib23T1080004.DataLayer.SQLSever\\BookCopyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:38:20.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IBookCopyRepository.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IBookCopyRepository.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.Interfaces\\IBookCopyRepository.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IBookCopyRepository.cs",
+              "RelativeToolTip": "Slib23T1080004.DataLayer.Interfaces\\IBookCopyRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T15:38:20.294Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "AuthorController.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\AuthorController.cs",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\AuthorController.cs",
@@ -507,7 +765,215 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 27,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T07:24:36.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BatchEdit.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\BatchEdit.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\BookCopy\\BatchEdit.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\BatchEdit.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\BookCopy\\BatchEdit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T15:38:15.834Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\Delete.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\BookCopy\\Delete.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\BookCopy\\Delete.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\BookCopy\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T15:38:18.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Edit.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Book\\Edit.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Edit.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Book\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMQBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T15:35:00.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwDwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:34:59.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_PartialHeader.cshtml",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\_PartialHeader.cshtml",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Shared\\_PartialHeader.cshtml",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\_PartialHeader.cshtml",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Shared\\_PartialHeader.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-03T14:39:37.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T07:53:23.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "Slib23T1080004.Models\\Entities\\Employee.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\Entities\\Employee.cs",
+              "RelativeToolTip": "Slib23T1080004.Models\\Entities\\Employee.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T11:27:57.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MemberTypeController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\MemberTypeController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\MemberTypeController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\MemberTypeController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\MemberTypeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T14:46:37.075Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "MemberController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\MemberController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\MemberController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\MemberController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\MemberController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T15:34:59.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LocationController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\LocationController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\LocationController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\LocationController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\LocationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T14:46:36.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReturnsController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\ReturnsController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\ReturnsController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\ReturnsController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\ReturnsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-25T07:54:07.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LanguageController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\LanguageController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\LanguageController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\LanguageController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\LanguageController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T14:46:36.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PublisherController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\PublisherController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\PublisherController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\PublisherController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\PublisherController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T14:46:37.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\CategoriesController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T14:25:29.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "BorrowingController.cs",
+              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\BorrowingController.cs",
+              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Controllers\\BorrowingController.cs",
+              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Controllers\\BorrowingController.cs",
+              "RelativeToolTip": "SLib23T1080004.WebApp\\Controllers\\BorrowingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-03T14:35:00.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
               "Title": "Login.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Account\\Login.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Account\\Login.cshtml",
@@ -520,7 +986,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 44,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Program.cs",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Program.cs",
@@ -533,20 +999,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "WebSecurityModels.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\AppCodes\\WebSecurityModels.cs",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\AppCodes\\WebSecurityModels.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\AppCodes\\WebSecurityModels.cs",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\AppCodes\\WebSecurityModels.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAkwFMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-25T06:58:05.766Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 45,
               "Title": "MemberDTO.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\MemberDTO.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.Models\\DTOs\\MemberDTO.cs",
@@ -559,7 +1012,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 46,
               "Title": "DatabaseContants.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\Constants\\DatabaseContants.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.Models\\Constants\\DatabaseContants.cs",
@@ -567,23 +1020,12 @@
               "RelativeToolTip": "Slib23T1080004.Models\\Constants\\DatabaseContants.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T06:19:32.781Z"
+              "WhenOpened": "2026-11-24T06:19:32.781Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "MemberSearchResult.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\MemberSearchResult.cs",
-              "RelativeDocumentMoniker": "Slib23T1080004.Models\\DTOs\\MemberSearchResult.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.Models\\DTOs\\MemberSearchResult.cs",
-              "RelativeToolTip": "Slib23T1080004.Models\\DTOs\\MemberSearchResult.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T06:19:40.212Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 47,
               "Title": "LocationRepository.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\LocationRepository.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.SQLSever\\LocationRepository.cs",
@@ -591,11 +1033,12 @@
               "RelativeToolTip": "Slib23T1080004.DataLayer.SQLSever\\LocationRepository.cs",
               "ViewState": "AgIAACUAAAAAAAAAAAAkwC4AAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T05:43:11.1Z"
+              "WhenOpened": "2026-11-24T05:43:11.1Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 48,
               "Title": "AuthorRepository.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\AuthorRepository.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.SQLSever\\AuthorRepository.cs",
@@ -603,11 +1046,12 @@
               "RelativeToolTip": "Slib23T1080004.DataLayer.SQLSever\\AuthorRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-24T05:42:28.448Z"
+              "WhenOpened": "2026-11-24T05:42:28.448Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 49,
               "Title": "AuthorService.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\AuthorService.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.BusinessLayer\\AuthorService.cs",
@@ -615,11 +1059,12 @@
               "RelativeToolTip": "Slib23T1080004.BusinessLayer\\AuthorService.cs",
               "ViewState": "AgIAAF8AAAAAAAAAAAAwwJMAAAB0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-18T06:59:18.929Z"
+              "WhenOpened": "2026-11-18T06:59:18.929Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 56,
               "Title": "IMemberRepository.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IMemberRepository.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.Interfaces\\IMemberRepository.cs",
@@ -627,35 +1072,12 @@
               "RelativeToolTip": "Slib23T1080004.DataLayer.Interfaces\\IMemberRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:35:10.557Z"
+              "WhenOpened": "2026-11-03T15:35:10.557Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "IBookRepository.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IBookRepository.cs",
-              "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.Interfaces\\IBookRepository.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IBookRepository.cs",
-              "RelativeToolTip": "Slib23T1080004.DataLayer.Interfaces\\IBookRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:35:08.938Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Index.cshtml",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Book\\Index.cshtml",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Index.cshtml",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Book\\Index.cshtml",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHIAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:01.122Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 53,
               "Title": "appsettings.json",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\appsettings.json",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\appsettings.json",
@@ -663,11 +1085,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-11T07:10:14.178Z"
+              "WhenOpened": "2026-11-11T07:10:14.178Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 50,
               "Title": "site.css",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\wwwroot\\css\\site.css",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\wwwroot\\css\\site.css",
@@ -675,11 +1098,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\wwwroot\\css\\site.css",
               "ViewState": "AgIAADAAAAAAAAAAAAAAAEAAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-11-17T13:35:52.914Z"
+              "WhenOpened": "2026-11-17T13:35:52.914Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 52,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Author\\Edit.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Author\\Edit.cshtml",
@@ -687,11 +1111,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Author\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-11T08:18:13.975Z"
+              "WhenOpened": "2026-11-11T08:18:13.975Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 51,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Author\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Author\\Index.cshtml",
@@ -699,23 +1124,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Author\\Index.cshtml",
               "ViewState": "AgIAAGgAAAAAAAAAAAAQwGgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:39.581Z"
+              "WhenOpened": "2026-11-03T14:46:39.581Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "BookRepository.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\BookRepository.cs",
-              "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.SQLSever\\BookRepository.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\BookRepository.cs",
-              "RelativeToolTip": "Slib23T1080004.DataLayer.SQLSever\\BookRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:35:11.425Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 55,
               "Title": "EmployeeRepository.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.SQLSever\\EmployeeRepository.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.SQLSever\\EmployeeRepository.cs",
@@ -723,11 +1137,12 @@
               "RelativeToolTip": "Slib23T1080004.DataLayer.SQLSever\\EmployeeRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:35:12.409Z"
+              "WhenOpened": "2026-11-03T15:35:12.409Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 54,
               "Title": "IEmployeeRepository.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IEmployeeRepository.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.Interfaces\\IEmployeeRepository.cs",
@@ -735,23 +1150,12 @@
               "RelativeToolTip": "Slib23T1080004.DataLayer.Interfaces\\IEmployeeRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:35:09.692Z"
+              "WhenOpened": "2026-11-03T15:35:09.692Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "MemberService.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\MemberService.cs",
-              "RelativeDocumentMoniker": "Slib23T1080004.BusinessLayer\\MemberService.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\MemberService.cs",
-              "RelativeToolTip": "Slib23T1080004.BusinessLayer\\MemberService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:35:07.86Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 57,
               "Title": "EmployeeService.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\EmployeeService.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.BusinessLayer\\EmployeeService.cs",
@@ -759,23 +1163,12 @@
               "RelativeToolTip": "Slib23T1080004.BusinessLayer\\EmployeeService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:35:07.072Z"
+              "WhenOpened": "2026-11-03T15:35:07.072Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "BookService.cs",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\BookService.cs",
-              "RelativeDocumentMoniker": "Slib23T1080004.BusinessLayer\\BookService.cs",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.BusinessLayer\\BookService.cs",
-              "RelativeToolTip": "Slib23T1080004.BusinessLayer\\BookService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:35:06.296Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 58,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Member\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Member\\Index.cshtml",
@@ -783,11 +1176,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Member\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:05.356Z"
+              "WhenOpened": "2026-11-03T15:35:05.356Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 59,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Member\\Edit.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Member\\Edit.cshtml",
@@ -795,11 +1189,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Member\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:04.445Z"
+              "WhenOpened": "2026-11-03T15:35:04.445Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 60,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Member\\Details.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Member\\Details.cshtml",
@@ -807,11 +1202,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Member\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:03.977Z"
+              "WhenOpened": "2026-11-03T15:35:03.977Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 61,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Member\\Delete.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Member\\Delete.cshtml",
@@ -819,11 +1215,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Member\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:03.68Z"
+              "WhenOpened": "2026-11-03T15:35:03.68Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 62,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Member\\Create.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Member\\Create.cshtml",
@@ -831,11 +1228,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Member\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:03.264Z"
+              "WhenOpened": "2026-11-03T15:35:03.264Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 64,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Employee\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Employee\\Index.cshtml",
@@ -843,11 +1241,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Employee\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:02.89Z"
+              "WhenOpened": "2026-11-03T15:35:02.89Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 65,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Employee\\Edit.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Employee\\Edit.cshtml",
@@ -855,11 +1254,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Employee\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:02.564Z"
+              "WhenOpened": "2026-11-03T15:35:02.564Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 63,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Home\\Index.cshtml",
@@ -867,11 +1267,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:41.264Z"
+              "WhenOpened": "2026-11-03T14:46:41.264Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 66,
               "Title": "Details.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Employee\\Details.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Employee\\Details.cshtml",
@@ -879,11 +1280,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Employee\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:02.105Z"
+              "WhenOpened": "2026-11-03T15:35:02.105Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 67,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Employee\\Delete.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Employee\\Delete.cshtml",
@@ -891,11 +1293,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Employee\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:01.774Z"
+              "WhenOpened": "2026-11-03T15:35:01.774Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 68,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Employee\\Create.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Employee\\Create.cshtml",
@@ -903,35 +1306,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Employee\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:01.469Z"
+              "WhenOpened": "2026-11-03T15:35:01.469Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Edit.cshtml",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Book\\Edit.cshtml",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Edit.cshtml",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Book\\Edit.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:00.806Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 47,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Details.cshtml",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Book\\Details.cshtml",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Details.cshtml",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Book\\Details.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:00.51Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 69,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Delete.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Book\\Delete.cshtml",
@@ -939,11 +1319,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Book\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:35:00.124Z"
+              "WhenOpened": "2026-11-03T15:35:00.124Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 70,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Book\\Create.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Book\\Create.cshtml",
@@ -951,11 +1332,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Book\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T15:34:59.767Z"
+              "WhenOpened": "2026-11-03T15:34:59.767Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 71,
               "Title": "IAuthorRepository.cs",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Slib23T1080004.DataLayer.Interfaces\\IAuthorRepository.cs",
               "RelativeDocumentMoniker": "Slib23T1080004.DataLayer.Interfaces\\IAuthorRepository.cs",
@@ -963,11 +1345,12 @@
               "RelativeToolTip": "Slib23T1080004.DataLayer.Interfaces\\IAuthorRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-03T15:25:38.109Z"
+              "WhenOpened": "2026-11-03T15:25:38.109Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 73,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\MemberType\\Edit.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\MemberType\\Edit.cshtml",
@@ -975,11 +1358,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\MemberType\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:46.233Z"
+              "WhenOpened": "2026-11-03T14:46:46.233Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 72,
               "Title": "site.js",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\wwwroot\\js\\site.js",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\wwwroot\\js\\site.js",
@@ -987,11 +1371,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\wwwroot\\js\\site.js",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-11-03T14:46:49.901Z"
+              "WhenOpened": "2026-11-03T14:46:49.901Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 74,
               "Title": "_PartialSideBar.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\_PartialSideBar.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Shared\\_PartialSideBar.cshtml",
@@ -999,11 +1384,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Shared\\_PartialSideBar.cshtml",
               "ViewState": "AgIAAI8AAAAAAAAAAAAIwKIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:42:55.138Z"
+              "WhenOpened": "2026-11-03T14:42:55.138Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 75,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Shared\\_Layout.cshtml",
@@ -1011,23 +1397,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:49.072Z"
+              "WhenOpened": "2026-11-03T14:46:49.072Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
-              "Title": "_PartialHeader.cshtml",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\_PartialHeader.cshtml",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Shared\\_PartialHeader.cshtml",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\_PartialHeader.cshtml",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Shared\\_PartialHeader.cshtml",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:39:37.444Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 76,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Publisher\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Publisher\\Index.cshtml",
@@ -1035,11 +1410,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Publisher\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:48.495Z"
+              "WhenOpened": "2026-11-03T14:46:48.495Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 77,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Publisher\\Edit.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Publisher\\Edit.cshtml",
@@ -1047,23 +1423,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Publisher\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:48.165Z"
+              "WhenOpened": "2026-11-03T14:46:48.165Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
-              "Title": "PartialFooter.cshtml",
-              "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\PartialFooter.cshtml",
-              "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Shared\\PartialFooter.cshtml",
-              "ToolTip": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Shared\\PartialFooter.cshtml",
-              "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Shared\\PartialFooter.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:39:26.857Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 78,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Publisher\\Delete.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Publisher\\Delete.cshtml",
@@ -1071,11 +1436,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Publisher\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:47.309Z"
+              "WhenOpened": "2026-11-03T14:46:47.309Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 79,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Publisher\\Create.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Publisher\\Create.cshtml",
@@ -1083,11 +1449,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Publisher\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:46.956Z"
+              "WhenOpened": "2026-11-03T14:46:46.956Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 80,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\MemberType\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\MemberType\\Index.cshtml",
@@ -1095,11 +1462,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\MemberType\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:46.64Z"
+              "WhenOpened": "2026-11-03T14:46:46.64Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 81,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\MemberType\\Delete.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\MemberType\\Delete.cshtml",
@@ -1107,11 +1475,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\MemberType\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:45.573Z"
+              "WhenOpened": "2026-11-03T14:46:45.573Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 82,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\MemberType\\Create.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\MemberType\\Create.cshtml",
@@ -1119,11 +1488,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\MemberType\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:45.081Z"
+              "WhenOpened": "2026-11-03T14:46:45.081Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 83,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Location\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Location\\Index.cshtml",
@@ -1131,11 +1501,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Location\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:44.744Z"
+              "WhenOpened": "2026-11-03T14:46:44.744Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 84,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Location\\Edit.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Location\\Edit.cshtml",
@@ -1143,11 +1514,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Location\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:44.375Z"
+              "WhenOpened": "2026-11-03T14:46:44.375Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 85,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Location\\Delete.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Location\\Delete.cshtml",
@@ -1155,11 +1527,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Location\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:43.587Z"
+              "WhenOpened": "2026-11-03T14:46:43.587Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 86,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Location\\Create.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Location\\Create.cshtml",
@@ -1167,11 +1540,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Location\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:43.275Z"
+              "WhenOpened": "2026-11-03T14:46:43.275Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 87,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Language\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Language\\Index.cshtml",
@@ -1179,11 +1553,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Language\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:42.984Z"
+              "WhenOpened": "2026-11-03T14:46:42.984Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 88,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Language\\Edit.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Language\\Edit.cshtml",
@@ -1191,11 +1566,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Language\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:42.599Z"
+              "WhenOpened": "2026-11-03T14:46:42.599Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 89,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Language\\Delete.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Language\\Delete.cshtml",
@@ -1203,11 +1579,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Language\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:41.963Z"
+              "WhenOpened": "2026-11-03T14:46:41.963Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 90,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Language\\Create.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Language\\Create.cshtml",
@@ -1215,11 +1592,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Language\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:41.66Z"
+              "WhenOpened": "2026-11-03T14:46:41.66Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 91,
               "Title": "Index.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Categories\\Index.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Categories\\Index.cshtml",
@@ -1227,11 +1605,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Categories\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:40.95Z"
+              "WhenOpened": "2026-11-03T14:46:40.95Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 92,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Categories\\Edit.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Categories\\Edit.cshtml",
@@ -1239,11 +1618,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Categories\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:40.652Z"
+              "WhenOpened": "2026-11-03T14:46:40.652Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 93,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Categories\\Delete.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Categories\\Delete.cshtml",
@@ -1251,11 +1631,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Categories\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:39.979Z"
+              "WhenOpened": "2026-11-03T14:46:39.979Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 94,
               "Title": "Create.cshtml",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\SLib23T1080004.WebApp\\Views\\Categories\\Create.cshtml",
               "RelativeDocumentMoniker": "SLib23T1080004.WebApp\\Views\\Categories\\Create.cshtml",
@@ -1263,11 +1644,12 @@
               "RelativeToolTip": "SLib23T1080004.WebApp\\Views\\Categories\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-11-03T14:46:39.688Z"
+              "WhenOpened": "2026-11-03T14:46:39.688Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 95,
               "Title": "Directory.Build.props",
               "DocumentMoniker": "D:\\NAM4\\Web\\SLib23T1080004\\Directory.Build.props",
               "RelativeDocumentMoniker": "Directory.Build.props",
@@ -1275,7 +1657,8 @@
               "RelativeToolTip": "Directory.Build.props",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
-              "WhenOpened": "2026-11-03T14:46:35.188Z"
+              "WhenOpened": "2026-11-03T14:46:35.188Z",
+              "EditorCaption": ""
             }
           ]
         }

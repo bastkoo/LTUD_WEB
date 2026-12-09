@@ -1,0 +1,153 @@
+@model IEnumerable<SLib23T1080004.Models.DTOs.BookCopyDTO>
+@using SLib23T1080004.Models.DTOs
+
+@{
+    var book = ViewBag.Book as BookDTO;
+    var list = Model.ToList();
+    ViewData["Title"] = $"In mã vạch - {book?.Title}";
+}
+
+<style>
+    .barcode-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .barcode-label-card {
+        border: 1px dashed #cbd5e1;
+        border-radius: 6px;
+        background: #ffffff;
+        padding: 12px 14px;
+        text-align: center;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .barcode-book-title {
+        font-size: 0.78rem;
+        color: #475569;
+        margin-bottom: 6px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .barcode-svg-wrap {
+        max-width: 220px;
+        margin: 0 auto;
+    }
+
+    .barcode-code-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.95rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        color: #0f172a;
+        margin-top: 6px;
+    }
+
+    @@media (max-width: 768px) {
+        .barcode-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @@media print {
+        .app-header,
+        .app-sidebar,
+        .app-footer,
+        .no-print {
+            display: none !important;
+        }
+
+        .app-wrapper,
+        .app-main,
+        .app-content,
+        .container-fluid {
+            margin: 0 !important;
+            padding: 0 !important;
+            background: #ffffff !important;
+        }
+
+        .academic-card {
+            border: none !important;
+            box-shadow: none !important;
+        }
+
+        .barcode-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+
+        .barcode-label-card {
+            border: 1px dashed #94a3b8;
+            padding: 10px;
+        }
+    }
+</style>
+
+<div class="academic-card">
+    <div class="academic-card-header flex-wrap gap-2 no-print">
+        <div>
+            <h1 class="academic-card-title mb-0">In hàng loạt mã vạch (Barcode)</h1>
+            <div class="small text-muted">
+                Đầu sách: <strong>@book?.Title</strong> · Tổng số tem: <strong>@list.Count</strong>
+            </div>
+        </div>
+        <div class="d-flex flex-wrap align-items-center gap-3">
+            <div class="form-check mb-0">
+                <input class="form-check-input" type="checkbox" id="toggleBookTitle" checked />
+                <label class="form-check-label small" for="toggleBookTitle">Hiện tên sách trên tem</label>
+            </div>
+            <button type="button" class="btn-academic-primary" onclick="window.print()" @(list.Count == 0 ? "disabled" : null)>
+                <i class="bi bi-printer"></i>
+                <span>In ngay</span>
+            </button>
+            <a asp-action="Index" asp-route-bookId="@book?.BookId" class="btn-academic-secondary">
+                <i class="bi bi-arrow-left"></i>
+                <span>Quay lại</span>
+            </a>
+        </div>
+    </div>
+
+    <div class="p-4">
+        @if (!list.Any())
+        {
+            <div class="empty-state-box">
+                <div class="empty-state-title">Chưa có bản sao nào để in mã vạch</div>
+                <p class="empty-state-desc">Vui lòng thêm bản sao cho đầu sách này trước khi in.</p>
+            </div>
+        }
+        else
+        {
+            <div class="barcode-grid">
+                @foreach (var item in list)
+                {
+                    <div class="barcode-label-card">
+                        <div class="barcode-book-title" title="@book?.Title">@book?.Title</div>
+                        <div class="barcode-svg-wrap">
+                            @Html.Raw(BarcodeHelper.RenderCode128Svg(item.Barcode, 54))
+                        </div>
+                        <div class="barcode-code-text">@item.Barcode</div>
+                    </div>
+                }
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        (function () {
+            const toggle = document.getElementById('toggleBookTitle');
+            if (!toggle) return;
+            toggle.addEventListener('change', function () {
+                document.querySelectorAll('.barcode-book-title').forEach(el => {
+                    el.style.display = this.checked ? '' : 'none';
+                });
+            });
+        })();
+    </script>
+}
+

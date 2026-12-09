@@ -67,3 +67,5 @@ wwwroot\lib\overlay-scrollbars\overlayscrollbars.browser.es6.min.js
 wwwroot\lib\overlay-scrollbars\overlayscrollbars.min.css
 wwwroot\lib\popperjs\popper.min.js
 wwwroot\lib\source-sans-3\index.css
+wwwroot\uploads\books\19d4dec11cdc4f17989d2a9f2ab28b60.webp
+wwwroot\uploads\books\394d33b9f92f4d34b858b38549f905a7.jpg

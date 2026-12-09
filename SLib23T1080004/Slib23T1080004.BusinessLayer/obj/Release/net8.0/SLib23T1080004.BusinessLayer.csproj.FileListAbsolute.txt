@@ -13,6 +13,9 @@ D:\NAM4\Web\SLib23T1080004\Slib23T1080004.BusinessLayer\obj\Release\net8.0\SLib2
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.BusinessLayer\obj\Release\net8.0\SLib23T1080004.BusinessLayer.sourcelink.json
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.BusinessLayer\obj\Release\net8.0\SLib23T1.64F22E4B.Up2Date
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.BusinessLayer\obj\Release\net8.0\SLib23T1080004.BusinessLayer.dll
-D:\NAM4\Web\SLib23T1080004\Slib23T1080004.BusinessLayer\obj\Release\net8.0\refint\SLib23T1080004.BusinessLayer.dll
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.BusinessLayer\obj\Release\net8.0\SLib23T1080004.BusinessLayer.pdb
+D:\NAM4\Web\SLib23T1080004\Slib23T1080004.BusinessLayer\obj\Release\net8.0\refint\SLib23T1080004.BusinessLayer.dll
 D:\NAM4\Web\SLib23T1080004\Slib23T1080004.BusinessLayer\obj\Release\net8.0\ref\SLib23T1080004.BusinessLayer.dll
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\testout\SLib23T1080004.BusinessLayer.deps.json
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\testout\SLib23T1080004.BusinessLayer.dll
+C:\Users\LENOVO\.gemini\antigravity\brain\76ac7e54-ef11-4621-ac5a-159362d3a4b6\scratch\testout\SLib23T1080004.BusinessLayer.pdb

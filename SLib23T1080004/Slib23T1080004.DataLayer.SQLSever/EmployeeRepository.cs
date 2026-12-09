@@ -10,10 +10,16 @@ public class EmployeeRepository : IEmployeeRepository
     static EmployeeRepository() => SqlMapper.AddTypeHandler(new DateOnlyTypeHandler());
     public EmployeeRepository(DbHelper dbHelper) => _dbHelper = dbHelper;
     // Không đưa cột Password vào các DTO đọc/hiển thị.
-    private const string SelectSql = "SELECT EmployeeId,FirstName,LastName,DateOfBirth,Email,Phone,Address,IsWorking FROM dbo.Employees ";
+    private const string SelectSql = "SELECT EmployeeId,FirstName,LastName,DateOfBirth,Email,Phone,Address,IsWorking,Role FROM dbo.Employees ";
     private const string FilterSql = @" WHERE (@Keyword IS NULL OR (LastName+' '+FirstName) LIKE @Keyword ESCAPE '~' OR Email LIKE @Keyword ESCAPE '~')
         AND (@IsWorking IS NULL OR IsWorking=@IsWorking) ";
     private static string? Pattern(string? keyword) => string.IsNullOrWhiteSpace(keyword) ? null : "%" + keyword.Replace("~", "~~").Replace("%", "~%").Replace("_", "~_").Replace("[", "~[") + "%";
+    public async Task<Employee?> FindByEmailAsync(string email)
+    {
+        using var db = _dbHelper.GetConnection();
+        return await db.QuerySingleOrDefaultAsync<Employee>(
+            "SELECT EmployeeId,FirstName,LastName,Email,Password,IsWorking,Role FROM dbo.Employees WHERE Email=@Email AND Role IN (0,1)", new { Email = email });
+    }
     public async Task<int> CountAsync(string? keyword, bool? isWorking)
     {
         using var db = _dbHelper.GetConnection();
@@ -56,8 +62,8 @@ public class EmployeeRepository : IEmployeeRepository
         using var db = _dbHelper.GetConnection();
         try
         {
-            return await db.ExecuteScalarAsync<int>(@"INSERT dbo.Employees(FirstName,LastName,DateOfBirth,Email,Phone,Address,Password,IsWorking)
-            VALUES(@FirstName,@LastName,@DateOfBirth,@Email,@Phone,@Address,@Password,@IsWorking); SELECT CAST(SCOPE_IDENTITY() AS int);", employee);
+            return await db.ExecuteScalarAsync<int>(@"INSERT dbo.Employees(FirstName,LastName,DateOfBirth,Email,Phone,Address,Password,IsWorking,Role)
+            VALUES(@FirstName,@LastName,@DateOfBirth,@Email,@Phone,@Address,@Password,@IsWorking,@Role); SELECT CAST(SCOPE_IDENTITY() AS int);", employee);
         }
         catch (SqlException ex) when (ex.Number is 2601 or 2627) { throw new InvalidOperationException("Email nhân viên đã tồn tại.", ex); }
     }
